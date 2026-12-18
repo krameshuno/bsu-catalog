@@ -1,0 +1,69 @@
+{
+  "title": "Pan-African Studies Minor",
+  "degree": null,
+  "catalog_year": "2019-2020",
+  "catoid": 9,
+  "poid": 686,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=9&poid=686&returnto=852",
+  "scraped_at": "2026-12-18T20:35:42Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "This an interdisciplinary sequence of courses that enables students to focus on the role African people have played in shaping world civilizations. Pan-African studies offers vital training in methods and research in the social sciences. This training will prepare students for graduate and professional studies as well as careers in the public and private sectors."
+  ],
+  "courses": [
+    "ENGL 324",
+    "ENGL 326",
+    "GOVT 240",
+    "GOVT 251",
+    "GOVT 400"
+  ],
+  "sections": [
+    {
+      "heading": "Core Requirements (15 Semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "15",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "GOVT 240",
+          "title": "Black Politics in the United States",
+          "credits": "3",
+          "coid": "9665"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 251",
+          "title": "Africa in World Politics",
+          "credits": "3",
+          "coid": "9667"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 324",
+          "title": "African American Literature I to 1926",
+          "credits": "3",
+          "coid": "9585"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 326",
+          "title": "Literature of the Caribbean",
+          "credits": "3",
+          "coid": "9587"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 400",
+          "title": "Black Political Thought",
+          "credits": "3",
+          "coid": "9688"
+        }
+      ]
+    }
+  ]
+}

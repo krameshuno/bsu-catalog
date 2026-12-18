@@ -1,0 +1,52 @@
+{
+  "title": "Psychology Minor",
+  "degree": null,
+  "catalog_year": "2021-2022",
+  "catoid": 15,
+  "poid": 1362,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=15&poid=1362&returnto=1163",
+  "scraped_at": "2026-12-18T20:46:55Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality."
+  ],
+  "courses": [
+    "PSYC 101"
+  ],
+  "sections": [
+    {
+      "heading": "Core Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PSYC 101",
+          "title": "General Psychology",
+          "credits": "3",
+          "coid": "20476"
+        },
+        {
+          "type": "placeholder",
+          "text": "PSYC ___ Psychology Electives 15 Credits",
+          "credits": "15"
+        }
+      ]
+    },
+    {
+      "heading": "Total Semester Hours: 18",
+      "level": 3,
+      "path": [
+        "Core Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

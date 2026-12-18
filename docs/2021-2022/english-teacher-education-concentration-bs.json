@@ -1,0 +1,1001 @@
+{
+  "title": "English - Teacher Education Concentration, BS",
+  "degree": "BS",
+  "catalog_year": "2021-2022",
+  "catoid": 15,
+  "poid": 1303,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=15&poid=1303&returnto=1163",
+  "scraped_at": "2026-12-18T20:43:33Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "The English Education program is offered jointly by the Department of English and Modern Languages and the Department of Teaching, Learning, and Professional Development. Students in this Program are assigned an advisor in the Department of English and Modern Languages and in the Department of Teaching, Learning, and Professional Development. This Program is designed specifically to prepare students to teach English at the secondary school level. The curriculum exposes the student to those topics stressed in the National Council of the Teachers of English (NCATE) standards and meets the requirements for teacher certification in the State of Maryland."
+  ],
+  "courses": [
+    "ENGL 101",
+    "ENGL 102",
+    "ENGL 210",
+    "ENGL 236",
+    "ENGL 301",
+    "ENGL 302",
+    "ENGL 316",
+    "ENGL 317",
+    "ENGL 324",
+    "ENGL 325",
+    "ENGL 337",
+    "ENGL 345",
+    "ENGL 408",
+    "ENGL 417",
+    "ENGL 425",
+    "ENGL 438",
+    "ENGL 445",
+    "ENGL 446",
+    "ENGL 470",
+    "HIST 114",
+    "HIST 115"
+  ],
+  "sections": [
+    {
+      "heading": "General Education and Institutional Requirements for the Bachelor of Arts and Bachelor of Science Degrees*",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Special BA and BS Degree Requirements All English majors must: Pass the Bowie State University English Proficiency Examination immediately after completing ENGL 102, Argument and Research. Transfer students should take the English Proficiency Examination the first semester of matriculation. Effective Fall 2017, the English Proficiency Examination will no longer be a graduation requirement for students with the admit term of 2017. Take the Senior Comprehensive Examination. Present an original research-based paper, creative work, or investigative report at the Senior Symposium. English Composition (6 semester hours—two courses in English composition) ENGL 101 - Expository Writing 3 Credits ENGL 102 - Argument and Research 3 Credits Arts and Humanities (6 semester hours—one course in each of two disciplines) ____ ___ Arts and Humanities Elective 6 Credits Natural Sciences (7-8 semester hours—two science course, at least one of which shall be a laboratory ____ ___ Natural Sciences Electives 7/8 Credits Mathematics (3 semester hours—one course in mathematics at or above the college level) MATH ___ Mathematics Elective 3 Credits Social Sciences (6 semester hours—one course in each of two disciplines in social and behavioral sciences) HIST 114 - African American History to 1865 3 Credits or HIST 115 - African American History Since 1865 3 Credits ____ ___ Social Sciences Elective 3 Credits Technology (3 semester hours—one course in technology) ____ ___ Technology Elective 3 Credits Free General Education Electives (9 semester hours—chosen from any category within the General Education Course List) ____ ___ General Education Electives 9 Credits Institutional Requirements Freshman (6 semester hours) Health and Wellness ____ ____ Health and Wellness Elective 3 Credits Freshman Seminar/Information Literacy FRSE 101 - Freshman Seminar 3 Credits"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Special BA and BS Degree Requirements",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements for the Bachelor of Arts and Bachelor of Science Degrees*"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "All English majors must:"
+      ],
+      "items": [
+        {
+          "type": "note",
+          "text": "Pass the Bowie State University English Proficiency Examination immediately after completing ENGL 102, Argument and Research. Transfer students should take the English Proficiency Examination the first semester of matriculation. Effective Fall 2017, the English Proficiency Examination will no longer be a graduation requirement for students with the admit term of 2017."
+        },
+        {
+          "type": "note",
+          "text": "Take the Senior Comprehensive Examination."
+        },
+        {
+          "type": "note",
+          "text": "Present an original research-based paper, creative work, or investigative report at the Senior Symposium."
+        }
+      ]
+    },
+    {
+      "heading": "English Composition (6 semester hours—two courses in English composition)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements for the Bachelor of Arts and Bachelor of Science Degrees*"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "19782"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "19783"
+        }
+      ]
+    },
+    {
+      "heading": "Arts and Humanities (6 semester hours—one course in each of two disciplines)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements for the Bachelor of Arts and Bachelor of Science Degrees*"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ___ Arts and Humanities Elective 6 Credits",
+          "credits": "6"
+        }
+      ]
+    },
+    {
+      "heading": "Natural Sciences (7-8 semester hours—two science course, at least one of which shall be a laboratory",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements for the Bachelor of Arts and Bachelor of Science Degrees*"
+      ],
+      "credits": "7-8",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ___ Natural Sciences Electives 7/8 Credits",
+          "credits": "7/8"
+        }
+      ]
+    },
+    {
+      "heading": "Mathematics (3 semester hours—one course in mathematics at or above the college level)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements for the Bachelor of Arts and Bachelor of Science Degrees*"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "MATH ___ Mathematics Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Social Sciences (6 semester hours—one course in each of two disciplines in social and behavioral sciences)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements for the Bachelor of Arts and Bachelor of Science Degrees*"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "19920"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "19921"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Social Sciences Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Technology (3 semester hours—one course in technology)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements for the Bachelor of Arts and Bachelor of Science Degrees*"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ___ Technology Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Free General Education Electives (9 semester hours—chosen from any category within the General Education Course List)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements for the Bachelor of Arts and Bachelor of Science Degrees*"
+      ],
+      "credits": "9",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ___ General Education Electives 9 Credits",
+          "credits": "9"
+        }
+      ]
+    },
+    {
+      "heading": "Institutional Requirements Freshman (6 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements for the Bachelor of Arts and Bachelor of Science Degrees*"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [
+        "Health and Wellness"
+      ],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ____ Health and Wellness Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Freshman Seminar/Information Literacy",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements for the Bachelor of Arts and Bachelor of Science Degrees*"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "FRSE 101 - Freshman Seminar 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Special BS Degree Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "To be formally admitted to the education component of the Program, the student must apply to the Teacher Education Program, usually after completion of appropriate courses taken during the freshman/sophomore years. The application procedure requires the student to compile a brief portfolio, undergo an interview with a representative of the Admission and Retention Committee, and finalize arrangements to successfully complete PRAXIS I. In addition, to complete the Program successfully, the student must pass the appropriate sections of the Teacher Competency Exams (PRAXIS I and PRAXIS II). For further information, the student should consult his/her advisor in the Department of Teaching, Learning, and Professional Development.",
+        "BS majors must also:"
+      ],
+      "items": [
+        {
+          "type": "note",
+          "text": "Take ENGL 337 geared for teaching adolescent literature in secondary school."
+        },
+        {
+          "type": "note",
+          "text": "Take ENGL 470 the semester before student teaching."
+        },
+        {
+          "type": "note",
+          "text": "Apply for admission to the Teacher Education Program."
+        },
+        {
+          "type": "note",
+          "text": "Apply for Directed Teaching and Seminar the semester prior to being placed."
+        },
+        {
+          "type": "note",
+          "text": "Have results of PRAXIS I and II sent to the Department of Teaching, Learning, and Professional Development."
+        }
+      ]
+    },
+    {
+      "heading": "Core Requirements (39 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "39",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 210",
+          "title": "Introduction to English Grammar",
+          "credits": "3",
+          "coid": "19784"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 236",
+          "title": "Introduction to Literature",
+          "credits": "3",
+          "coid": "19788"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 301",
+          "title": "English Literature I",
+          "credits": "3",
+          "coid": "19798"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 302",
+          "title": "English Literature II",
+          "credits": "3",
+          "coid": "19799"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "ENGL 316",
+              "title": "American Literature I",
+              "credits": "3",
+              "coid": "19801"
+            },
+            {
+              "type": "course",
+              "code": "ENGL 317",
+              "title": "American Literature II",
+              "credits": "3",
+              "coid": "19802"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "ENGL 324",
+              "title": "African American Literature I to 1926",
+              "credits": "3",
+              "coid": "19805"
+            },
+            {
+              "type": "course",
+              "code": "ENGL 325",
+              "title": "African American Literature II, 1926 to the Present",
+              "credits": "3",
+              "coid": "19806"
+            },
+            {
+              "type": "course",
+              "code": "ENGL 337",
+              "title": "Literature for Adolescents",
+              "credits": "3",
+              "coid": "19812"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "ENGL 345",
+              "title": "Introduction to General Linguistics I",
+              "credits": "3",
+              "coid": "19814"
+            },
+            {
+              "type": "course",
+              "code": "ENGL 446",
+              "title": "History of the English Language",
+              "credits": "3",
+              "coid": "19842"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "ENGL 408",
+          "title": "Shakespeare and Film/New Media",
+          "credits": "3",
+          "coid": "19831"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 417",
+          "title": "Contemporary American Literature",
+          "credits": "3",
+          "coid": "19834"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 425",
+          "title": "Seminar in African American Literature",
+          "credits": "3",
+          "coid": "19837"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 438",
+          "title": "Seminar for Majors and Minors",
+          "credits": "3",
+          "coid": "19840"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 445",
+          "title": "Advanced Grammar",
+          "credits": "3",
+          "coid": "19841"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 470",
+          "title": "Methods of Teaching English",
+          "credits": "3",
+          "coid": "19846"
+        }
+      ]
+    },
+    {
+      "heading": "Total Core Requirements: 39",
+      "level": 3,
+      "path": [
+        "Core Requirements (39 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Total Professional Education Requirements: 34",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Total Requirements for Concentration: 73",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sample Four-Year Plan",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Sample Four-Year Plan"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Four-Year Plan",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "19868"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "19782"
+        },
+        {
+          "type": "course",
+          "code": "MATH 116",
+          "title": "Introduction to Math Ideas",
+          "credits": "3",
+          "coid": "20757"
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "19595"
+        },
+        {
+          "type": "placeholder",
+          "text": "_____ ___ Health and Wellness Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Four-Year Plan",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Four-Year Plan",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "19783"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "19920"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "19921"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "PHIL 103",
+          "title": "Introduction to the Principles of Reasoning",
+          "credits": "3",
+          "coid": "20444"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Technology Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Natural Sciences Elective 4 Credits",
+          "credits": "4"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Four-Year Plan",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Sample Four-Year Plan"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Four-Year Plan",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 210",
+          "title": "Introduction to English Grammar",
+          "credits": "3",
+          "coid": "19784"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 211",
+          "title": "Literatures of the World",
+          "credits": "3",
+          "coid": "19785"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 236",
+          "title": "Introduction to Literature",
+          "credits": "3",
+          "coid": "19788"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Social and Behavioral Sciences Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Natural Sciences Elective 4 Credits",
+          "credits": "4"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Four-Year Plan",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Four-Year Plan",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 345",
+          "title": "Introduction to General Linguistics I",
+          "credits": "3",
+          "coid": "19814"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 445",
+          "title": "Advanced Grammar",
+          "credits": "3",
+          "coid": "19841"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 101",
+          "title": "Introductionto Education",
+          "credits": "3",
+          "coid": "19749"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ General Education Electives 6 Credits",
+          "credits": "6"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Four-Year Plan",
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Sample Four-Year Plan"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Four-Year Plan",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 301",
+          "title": "English Literature I",
+          "credits": "3",
+          "coid": "19798"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "ENGL 316",
+              "title": "American Literature I",
+              "credits": "3",
+              "coid": "19801"
+            },
+            {
+              "type": "course",
+              "code": "ENGL 317",
+              "title": "American Literature II",
+              "credits": "3",
+              "coid": "19802"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "ENGL 408",
+          "title": "Shakespeare and Film/New Media",
+          "credits": "3",
+          "coid": "19831"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 201",
+          "title": "Human Grwth and Dvmt",
+          "credits": "3",
+          "coid": "19752"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 402",
+          "title": "Assessment & Measurement",
+          "credits": "3",
+          "coid": "19767"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Four-Year Plan",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [
+        "*Students must pass PRAXIS I before taking Practicum II"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Four-Year Plan",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 302",
+          "title": "English Literature II",
+          "credits": "3",
+          "coid": "19799"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 337",
+          "title": "Literature for Adolescents",
+          "credits": "3",
+          "coid": "19812"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 417",
+          "title": "Contemporary American Literature",
+          "credits": "3",
+          "coid": "19834"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 311",
+          "title": "Managing the Diverse Clsrm",
+          "credits": "3",
+          "coid": "19760"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 316",
+          "title": "Foundations of Education",
+          "credits": "3",
+          "coid": "19764"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Four-Year Plan",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Sample Four-Year Plan"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Four-Year Plan",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "ENGL 324",
+              "title": "African American Literature I to 1926",
+              "credits": "3",
+              "coid": "19805"
+            },
+            {
+              "type": "course",
+              "code": "ENGL 325",
+              "title": "African American Literature II, 1926 to the Present",
+              "credits": "3",
+              "coid": "19806"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "ENGL 425",
+          "title": "Seminar in African American Literature",
+          "credits": "3",
+          "coid": "19837"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 470",
+          "title": "Methods of Teaching English",
+          "credits": "3",
+          "coid": "19846"
+        },
+        {
+          "type": "course",
+          "code": "SCED 305",
+          "title": "Practicum III",
+          "credits": "1",
+          "coid": "20520"
+        },
+        {
+          "type": "course",
+          "code": "SCED 450",
+          "title": "Methods of Teaching Reading",
+          "credits": "3",
+          "coid": "20522"
+        },
+        {
+          "type": "course",
+          "code": "SPED 403",
+          "title": "Orientation to Sped",
+          "credits": "3",
+          "coid": "20590"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Four-Year Plan",
+        "Senior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [
+        "*Students must pass PRAXIS II during Practicum III"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Four-Year Plan",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 438",
+          "title": "Seminar for Majors and Minors",
+          "credits": "3",
+          "coid": "19840"
+        },
+        {
+          "type": "course",
+          "code": "SCED 401",
+          "title": "Dir Tchng & Seminar Sced",
+          "credits": "12",
+          "coid": "20521"
+        }
+      ]
+    }
+  ]
+}

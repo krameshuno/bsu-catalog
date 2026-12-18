@@ -1,0 +1,1446 @@
+{
+  "title": "History and Government - Government Concentration, BA/BS",
+  "degree": "BA/BS",
+  "catalog_year": "2026-2027",
+  "catoid": 35,
+  "poid": 4018,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=35&poid=4018&returnto=2417",
+  "scraped_at": "2026-12-18T21:15:42Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "Note* The BA in History and Goverment- Government Concentration is currently not admitting new students. Prospective students interested in this field are encouraged to apply to the BS in History and Goverment- Government Concentration​.",
+    "The Government Concentration is designed to enhance the student’s liberal arts education and also to nurture an understanding of the role of the government and the citizen in a polity. To this end, the program puts an emphasis on the core themes and subjects in three sub-fields. Students in the Government Concentration must successfully complete a minimum of forty-five semester hours in government courses. They will select at least two courses from each sub-field and these courses are to be taken sequentially and in accordance with the profile for the concentration. The choice of courses must be made in cooperation with a faculty advisor. Should the student wish to graduate with a Bachelor of Arts degree, rather than a Bachelor of Science degree, then, the student must satisfy a foreign language requirement, which can also be met by passing a Foreign Language Proficiency Examination. Students who wish to pursue graduate studies in government are strongly encouraged to take twelve hours of Foreign Language Electives and, thereby, to graduate with a BA."
+  ],
+  "courses": [
+    "COMM 101",
+    "ECON 211",
+    "ECON 212",
+    "ENGL 101",
+    "ENGL 102",
+    "ENGL 255",
+    "ENGL 361",
+    "FRSE 101",
+    "GEOG 101",
+    "GOVT 130",
+    "GOVT 140",
+    "GOVT 145",
+    "GOVT 150",
+    "GOVT 215",
+    "GOVT 231",
+    "GOVT 232",
+    "GOVT 235",
+    "GOVT 240",
+    "GOVT 250",
+    "GOVT 251",
+    "GOVT 283",
+    "GOVT 300",
+    "GOVT 301",
+    "GOVT 315",
+    "GOVT 316",
+    "GOVT 317",
+    "GOVT 318",
+    "GOVT 319",
+    "GOVT 320",
+    "GOVT 321",
+    "GOVT 327",
+    "GOVT 330",
+    "GOVT 338",
+    "GOVT 342",
+    "GOVT 348",
+    "GOVT 351",
+    "GOVT 355",
+    "GOVT 360",
+    "GOVT 391",
+    "GOVT 400",
+    "GOVT 460",
+    "GOVT 462",
+    "GOVT 463",
+    "GOVT 482",
+    "GOVT 483",
+    "HEED 102",
+    "HEED 200",
+    "HIST 111",
+    "HIST 114",
+    "HIST 115",
+    "IDIS 210",
+    "PHIL 101",
+    "PHIL 200",
+    "PHIL 207",
+    "PHIL 305",
+    "PSYC 204",
+    "SOCI 309"
+  ],
+  "sections": [
+    {
+      "heading": "Bachelor Of Arts/Bachelor Of Science History and Government Major",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "The Department of History and Government offers the Bachelor of Science (B.S.) degree in history and government. The B.S. degree in history and government require a minimum of forty-two semester hours for majors in the history concentration and forty-five semester hours for majors in the government concentration. The B.S. degree in history and government requires thirty-six semester hours for majors in the history education (social studies) concentration.",
+        "Students who wish to pursue a major or minor in history and government must earn a grade of “C” or higher in departmental courses.",
+        "General Education And Institutional Requirements English Composition (6 semester hours) ENGL 101 - Expository Writing 3 Credits ENGL 102 - Argument and Research 3 Credits Arts and Humanities (6 semester hours) PHIL 101 - Introduction to Philosophy 3 Credits COMM 101 - Oral Communication 3 Credits Sciences (Biology, chemistry, physics, physical science, 1 lab. course req.) ____ ___ Science Electives 7-8 Credits Mathematics 116 or above (3 semester hours ) MATH ___ Math Elective 3 Credits Social Sciences (6 semester hours) GEOG 101 - Elements of Geography 3 Credits HIST 114 - African American History to 1865 3 Credits or HIST 115 - African American History Since 1865 3 Credits Technology (3 semester hours) COSC ___ Computer Science Elective 3 Credits Institutional Requirements (6 semester hours) FRSE 101 - Freshman Seminar 3 Credits HEED 102 - Life and Health 3 Credits or HEED 200 - Fundamentals of Sex Education 3 Credits or IDIS 210 - Women’s Health Issues 3 Credits Other General (Free) Education Electives (9 semester hours) ____ ___ General Education Elective 3 Credits ____ ___ General Education Elective 3 Credits ____ ___ General Education Elective 3 Credits Note: See the full list of University General Education and Institutional Requirements for additional options. Students are encouraged to take SUMMER courses and attend MINI-SEMESTER in order to have a manageable semester load. Note: The Department reserves the right to specify suitable general education courses, in keeping with COMAR, for its majors."
+      ],
+      "items": []
+    },
+    {
+      "heading": "General Education And Institutional Requirements",
+      "level": 3,
+      "path": [
+        "Bachelor Of Arts/Bachelor Of Science History and Government Major"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "English Composition (6 semester hours)",
+      "level": 4,
+      "path": [
+        "Bachelor Of Arts/Bachelor Of Science History and Government Major",
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "54227"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "54228"
+        }
+      ]
+    },
+    {
+      "heading": "Arts and Humanities (6 semester hours)",
+      "level": 4,
+      "path": [
+        "Bachelor Of Arts/Bachelor Of Science History and Government Major",
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PHIL 101",
+          "title": "Introduction to Philosophy",
+          "credits": "3",
+          "coid": "54887"
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "54040"
+        }
+      ]
+    },
+    {
+      "heading": "Sciences (Biology, chemistry, physics, physical science, 1 lab. course req.)",
+      "level": 4,
+      "path": [
+        "Bachelor Of Arts/Bachelor Of Science History and Government Major",
+        "General Education And Institutional Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ___ Science Electives 7-8 Credits",
+          "credits": "7-8"
+        }
+      ]
+    },
+    {
+      "heading": "Mathematics 116 or above (3 semester hours )",
+      "level": 4,
+      "path": [
+        "Bachelor Of Arts/Bachelor Of Science History and Government Major",
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "MATH ___ Math Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Social Sciences (6 semester hours)",
+      "level": 4,
+      "path": [
+        "Bachelor Of Arts/Bachelor Of Science History and Government Major",
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "GEOG 101",
+          "title": "Elements of Geography",
+          "credits": "3",
+          "coid": "54314"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "54365"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "54366"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Technology (3 semester hours)",
+      "level": 4,
+      "path": [
+        "Bachelor Of Arts/Bachelor Of Science History and Government Major",
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "COSC ___ Computer Science Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Institutional Requirements (6 semester hours)",
+      "level": 4,
+      "path": [
+        "Bachelor Of Arts/Bachelor Of Science History and Government Major",
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "54313"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HEED 102",
+              "title": "Life and Health",
+              "credits": "3",
+              "coid": "54359"
+            },
+            {
+              "type": "course",
+              "code": "HEED 200",
+              "title": "Fundamentals of Sex Education",
+              "credits": "3",
+              "coid": "54360"
+            },
+            {
+              "type": "course",
+              "code": "IDIS 210",
+              "title": "Women’s Health Issues",
+              "credits": "3",
+              "coid": "54849"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Other General (Free) Education Electives (9 semester hours)",
+      "level": 4,
+      "path": [
+        "Bachelor Of Arts/Bachelor Of Science History and Government Major",
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "9",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ___ General Education Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ General Education Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ General Education Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 4,
+      "path": [
+        "Bachelor Of Arts/Bachelor Of Science History and Government Major",
+        "General Education And Institutional Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "See the full list of University General Education and Institutional Requirements for additional options.",
+        "Students are encouraged to take SUMMER courses and attend MINI-SEMESTER in order to have a manageable semester load.",
+        "Note: The Department reserves the right to specify suitable general education courses, in keeping with COMAR, for its majors."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Core Requirement for All Majors in History and Government (18 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "18",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "GOVT 130",
+          "title": "Introduction to Political Science",
+          "credits": "3",
+          "coid": "54322"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 231",
+          "title": "US National Government",
+          "credits": "3",
+          "coid": "54327"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 342",
+          "title": "International Relations",
+          "credits": "3",
+          "coid": "54347"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 462",
+          "title": "Capstone Seminar in Political Science",
+          "credits": "3",
+          "coid": "54355"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 463",
+          "title": "Capstone Seminar in Political Science II",
+          "credits": "3",
+          "coid": "54356"
+        },
+        {
+          "type": "course",
+          "code": "HIST 111",
+          "title": "World Civilization Since 1500",
+          "credits": "3",
+          "coid": "54364"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 18",
+      "level": 3,
+      "path": [
+        "Core Requirement for All Majors in History and Government (18 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Government Concentration Core Requirements (12 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "12",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "GOVT 140",
+          "title": "Introduction to Comparative Politics",
+          "credits": "3",
+          "coid": "54323"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 145",
+          "title": "Scope and Methods of Social Science",
+          "credits": "3",
+          "coid": "54324"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 315",
+          "title": "Early Political Philosophy",
+          "credits": "3",
+          "coid": "54336"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 391",
+          "title": "Research Methods in Political Science",
+          "credits": "3",
+          "coid": "54352"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 12",
+      "level": 3,
+      "path": [
+        "Government Concentration Core Requirements (12 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Related Requirements (12 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "12",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "ECON 211",
+              "title": "Prin of Macroeconomics",
+              "credits": "3",
+              "coid": "54171"
+            },
+            {
+              "type": "course",
+              "code": "ECON 212",
+              "title": "Prin of Microeconomics",
+              "credits": "3",
+              "coid": "54172"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "ENGL 255",
+              "title": "Advanced Composition",
+              "credits": "3",
+              "coid": "54236"
+            },
+            {
+              "type": "course",
+              "code": "ENGL 361",
+              "title": "Technical and Professional Writing",
+              "credits": "3",
+              "coid": "54266"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "PSYC 204",
+              "title": "Statistics I",
+              "credits": "3",
+              "coid": "54924"
+            },
+            {
+              "type": "course",
+              "code": "SOCI 309",
+              "title": "Elem Statistics in Soci",
+              "credits": "3",
+              "coid": "54978"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Total: 12",
+      "level": 3,
+      "path": [
+        "Related Requirements (12 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sub-Fields",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Students are required to take two courses from each of the following sub-fields: American Government, Comparative and International Politics, and Political Philosophy. At least one course from each sub-field has to be at or above the 300-level."
+      ],
+      "items": []
+    },
+    {
+      "heading": "American Government",
+      "level": 3,
+      "path": [
+        "Sub-Fields"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "American Government 2 Courses (one in 300 level)"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "GOVT 150",
+          "title": "Introduction to Public Policy",
+          "credits": "3",
+          "coid": "54325"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 232",
+          "title": "US State and Local Government",
+          "credits": "3",
+          "coid": "54328"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 235",
+          "title": "Legal Rights and Remedies",
+          "credits": "3",
+          "coid": "54329"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 240",
+          "title": "Black Politics in the United States",
+          "credits": "3",
+          "coid": "54330"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 283",
+          "title": "Policy Analysis and Social Justice",
+          "credits": "3",
+          "coid": "54333"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 317",
+          "title": "US Constitutional Law and History I",
+          "credits": "3",
+          "coid": "54338"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 318",
+          "title": "US Constitutional Law and History II",
+          "credits": "3",
+          "coid": "54339"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 319",
+          "title": "Law and Politics",
+          "credits": "3",
+          "coid": "54340"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 338",
+          "title": "US Foreign Policy",
+          "credits": "3",
+          "coid": "54346"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 348",
+          "title": "US Legislative Process",
+          "credits": "3",
+          "coid": "54348"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 351",
+          "title": "US Political Parties",
+          "credits": "3",
+          "coid": "54349"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 355",
+          "title": "Political Behavior",
+          "credits": "3",
+          "coid": "54350"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 483",
+          "title": "Independent Study in Political Science",
+          "credits": "3",
+          "coid": "54358"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 6",
+      "level": 4,
+      "path": [
+        "Sub-Fields",
+        "American Government"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Comparative/International Politics",
+      "level": 3,
+      "path": [
+        "Sub-Fields"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Comparative Politics & International Relations 2 Courses (one in 300 Level)"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "GOVT 215",
+          "title": "Political Geography",
+          "credits": "3",
+          "coid": "54326"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 250",
+          "title": "Government and Politics of Africa",
+          "credits": "3",
+          "coid": "54331"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 251",
+          "title": "Africa in World Politics",
+          "credits": "3",
+          "coid": "54332"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 300",
+          "title": "Women and Politics",
+          "credits": "3",
+          "coid": "54334"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 301",
+          "title": "International Organizations",
+          "credits": "3",
+          "coid": "54335"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 320",
+          "title": "International Law",
+          "credits": "3",
+          "coid": "54341"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 321",
+          "title": "Government and Politics of Western Europe",
+          "credits": "3",
+          "coid": "54342"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 327",
+          "title": "Government and Politics of the Middle East",
+          "credits": "3",
+          "coid": "54344"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 330",
+          "title": "Theories of Comparative Politics",
+          "credits": "3",
+          "coid": "54345"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 483",
+          "title": "Independent Study in Political Science",
+          "credits": "3",
+          "coid": "54358"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 6",
+      "level": 4,
+      "path": [
+        "Sub-Fields",
+        "Comparative/International Politics"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Political Philosophy",
+      "level": 3,
+      "path": [
+        "Sub-Fields"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Political Philosophy 2 Courses (one in 300 level)"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "GOVT 316",
+          "title": "Modern Political Philosophy",
+          "credits": "3",
+          "coid": "54337"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 400",
+          "title": "Black Political Thought",
+          "credits": "3",
+          "coid": "54353"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 200",
+          "title": "Women and Philosophy",
+          "credits": "3",
+          "coid": "54889"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 207",
+          "title": "Rhetoric of Black Americans",
+          "credits": "3",
+          "coid": "54893"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 305",
+          "title": "Ethics and Public Policy",
+          "credits": "3",
+          "coid": "54898"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 483",
+          "title": "Independent Study in Political Science",
+          "credits": "3",
+          "coid": "54358"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 6",
+      "level": 4,
+      "path": [
+        "Sub-Fields",
+        "Political Philosophy"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "General Government Electives",
+      "level": 3,
+      "path": [
+        "Sub-Fields"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "GOVT 360",
+          "title": "Fieldwork in Political Science",
+          "credits": "6",
+          "coid": "54351"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 460",
+          "title": "Advanced Fieldwork in Political Science",
+          "credits": "3",
+          "coid": "54354"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 482",
+          "title": "Honors Seminar in Politics",
+          "credits": "3",
+          "coid": "54357"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 483",
+          "title": "Independent Study in Political Science",
+          "credits": "3",
+          "coid": "54358"
+        }
+      ]
+    },
+    {
+      "heading": "Sample Program",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "GOVT 130",
+          "title": "Introduction to Political Science",
+          "credits": "3",
+          "coid": "54322"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "54227"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "54313"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "COMM 101",
+              "title": "Oral Communication",
+              "credits": "3",
+              "coid": "54040"
+            },
+            {
+              "type": "course",
+              "code": "COMM 103",
+              "title": "Public Speaking",
+              "credits": "3",
+              "coid": "54041"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "MATH 127",
+          "title": "Introduction to Mathematical Ideas",
+          "credits": "3",
+          "coid": "54417"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "54228"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 140",
+          "title": "Introduction to Comparative Politics",
+          "credits": "3",
+          "coid": "54323"
+        },
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "54359"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 101",
+          "title": "Introduction to Philosophy",
+          "credits": "3",
+          "coid": "54887"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "BIOL 101",
+              "title": "Biological Science",
+              "credits": "4",
+              "coid": "53955"
+            },
+            {
+              "type": "course",
+              "code": "PHSC 100",
+              "title": "Physical Science",
+              "credits": "4",
+              "coid": "54900"
+            },
+            {
+              "type": "course",
+              "code": "PHSC 101",
+              "title": "Earth Science I",
+              "credits": "4",
+              "coid": "54902"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "GOVT 231",
+          "title": "US National Government",
+          "credits": "3",
+          "coid": "54327"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 342",
+          "title": "International Relations",
+          "credits": "3",
+          "coid": "54347"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 315",
+          "title": "Early Political Philosophy",
+          "credits": "3",
+          "coid": "54336"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 145",
+          "title": "Scope and Methods of Social Science",
+          "credits": "3",
+          "coid": "54324"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "CTEC 111",
+              "title": "Cybersecurity for All",
+              "credits": "3",
+              "coid": "55276"
+            },
+            {
+              "type": "course",
+              "code": "COSC 110",
+              "title": "Computer Literacy/Application",
+              "credits": "3",
+              "coid": "54082"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "54365"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "54366"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "GOVT ___ Government Elective (GOVT 316) 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "ECON 211",
+              "title": "Prin of Macroeconomics",
+              "credits": "3",
+              "coid": "54171"
+            },
+            {
+              "type": "course",
+              "code": "ECON 212",
+              "title": "Prin of Microeconomics",
+              "credits": "3",
+              "coid": "54172"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "BIOL 203",
+          "title": "Oceanus",
+          "credits": "3",
+          "coid": "53962"
+        },
+        {
+          "type": "placeholder",
+          "text": "Elective: PHIL 103 or HIST 202 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 18",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "HIST 111",
+          "title": "World Civilization Since 1500",
+          "credits": "3",
+          "coid": "54364"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "PSYC 204",
+              "title": "Statistics I",
+              "credits": "3",
+              "coid": "54924"
+            },
+            {
+              "type": "course",
+              "code": "SOCI 309",
+              "title": "Elem Statistics in Soci",
+              "credits": "3",
+              "coid": "54978"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "GOVT ___ Sub-Field Elective 3 Credits (American Sub)",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "GOVT ___ Sub-Field Elective 3 Credits (IR/Comparative)",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Other Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "GOVT 391",
+          "title": "Research Methods in Political Science",
+          "credits": "3",
+          "coid": "54352"
+        },
+        {
+          "type": "placeholder",
+          "text": "GOVT ___ Sub-Field Elective 3 Credits (American sub)",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "GOVT ___ Sub-Field Elective 3 Credits (Pol Phil Sub)",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Other Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Other Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "GOVT 462",
+          "title": "Capstone Seminar in Political Science",
+          "credits": "3",
+          "coid": "54355"
+        },
+        {
+          "type": "placeholder",
+          "text": "GOVT ___ Sub-Field Elective 3 Credits (Pol Phil Sub)",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "GOVT ___ Sub-Field Elective 3 Credits (IR/Compartive Sub)",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Other Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Other Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "GOVT 463",
+          "title": "Capstone Seminar in Political Science II",
+          "credits": "3",
+          "coid": "54356"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Other Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Other Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

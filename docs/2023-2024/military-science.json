@@ -1,0 +1,181 @@
+{
+  "title": "Military Science",
+  "degree": null,
+  "catalog_year": "2023-2024",
+  "catoid": 20,
+  "poid": 1879,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=20&poid=1879&returnto=1430",
+  "scraped_at": "2026-12-18T20:59:54Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Basic course students do not receive monetary allowances unless on scholarship. The Department furnishes all textbooks and uniforms. Students will be required to reimburse the department/government for loss of uniform items or other equipment.",
+    "You (Juniors, Seniors, and Graduate Students) must:",
+    "A student who does not meet all of the above requirements should consult with the Department of Military Science to determine whether waivers can be granted.",
+    "Each cadet on scholarship or enrolled in the advanced course receives subsistence pay ranging from $300-$500 per month. Books and uniforms are furnished to all Cadets. Cadets are paid a travel allowance to and from the Leadership Development and Assessment Course (LDAC), and while at the LDAC , Cadets are paid approximately $900.00 per month. The stipend allowance is up to $5,000.00 per year.",
+    "Air Force Reserve Officer Training Corps (AFROTC) is available to Bowie State University students through an agreement with the University of Maryland College Park. AFROTC courses are scheduled so that Bowie State students can complete all AFROTC requirements during one morning per week (Thursdays) at the College Park campus. In addition, students are eligible to compete for AFROTC scholarships and flying programs. The four-, three-, and two-year scholarships pay tuition, books, fees, and a monthly stipend. After graduation from the University and successful completion of the AFROTC requirements at the University of Maryland College Park, students are commissioned as second lieutenants in the Air Force. Students interested in AROTC may contact:",
+    "AFROTC Det 330 University of Maryland College Park Cole Field House, Room 2126 College Park, MD 20742-4321 (301) 314-3242/7649; Afrotcdet330@umd.edu"
+  ],
+  "courses": [
+    "MISC 101",
+    "MISC 102",
+    "MISC 105",
+    "MISC 106",
+    "MISC 201",
+    "MISC 202",
+    "MISC 205",
+    "MISC 206",
+    "MISC 301",
+    "MISC 302",
+    "MISC 305",
+    "MISC 306",
+    "MISC 401",
+    "MISC 402",
+    "MISC 405",
+    "MISC 406"
+  ],
+  "sections": [
+    {
+      "heading": "Curriculum Courses",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MISC 101",
+          "title": "Leadership & Develop I",
+          "credits": "1",
+          "coid": "28385"
+        },
+        {
+          "type": "course",
+          "code": "MISC 102",
+          "title": "Leadership & Develop II",
+          "credits": "1",
+          "coid": "28386"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MISC 105",
+              "title": "Leadership Lab I",
+              "credits": "1",
+              "coid": "28387"
+            },
+            {
+              "type": "course",
+              "code": "MISC 106",
+              "title": "Leadership Lab I",
+              "credits": "1",
+              "coid": "28388"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MISC 205",
+              "title": "Leadership Lab II",
+              "credits": "1",
+              "coid": "28391"
+            },
+            {
+              "type": "course",
+              "code": "MISC 206",
+              "title": "Leadership Lab II",
+              "credits": "1",
+              "coid": "28392"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MISC 305",
+              "title": "Leadership Lab III",
+              "credits": "1",
+              "coid": "28395"
+            },
+            {
+              "type": "course",
+              "code": "MISC 306",
+              "title": "Leadership Lab III",
+              "credits": "1",
+              "coid": "28396"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MISC 405",
+              "title": "Leadership Lab IV",
+              "credits": "1",
+              "coid": "28399"
+            },
+            {
+              "type": "course",
+              "code": "MISC 406",
+              "title": "Leadership Lab IV",
+              "credits": "1",
+              "coid": "28400"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "MISC 201",
+          "title": "Foundations of Leadership I",
+          "credits": "2",
+          "coid": "28389"
+        },
+        {
+          "type": "course",
+          "code": "MISC 202",
+          "title": "Foundations of Leadership II",
+          "credits": "2",
+          "coid": "28390"
+        },
+        {
+          "type": "course",
+          "code": "MISC 301",
+          "title": "Adaptive Team Leadership",
+          "credits": "3",
+          "coid": "28393"
+        },
+        {
+          "type": "course",
+          "code": "MISC 302",
+          "title": "Applied Team Leadership",
+          "credits": "3",
+          "coid": "28394"
+        },
+        {
+          "type": "course",
+          "code": "MISC 401",
+          "title": "Mission Command and The Professional of Arms",
+          "credits": "3",
+          "coid": "28397"
+        },
+        {
+          "type": "course",
+          "code": "MISC 402",
+          "title": "Mission Command and The Company Grade Officer",
+          "credits": "3",
+          "coid": "28398"
+        }
+      ]
+    }
+  ]
+}

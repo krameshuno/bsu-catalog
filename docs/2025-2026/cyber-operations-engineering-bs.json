@@ -1,0 +1,1037 @@
+{
+  "title": "Cyber Operations Engineering, BS",
+  "degree": "BS",
+  "catalog_year": "2025-2026",
+  "catoid": 29,
+  "poid": 3367,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=29&poid=3367&returnto=2081",
+  "scraped_at": "2026-12-18T21:07:17Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "2. Apply engineering design to produce solutions that meet specified needs with consideration of public health, safety, and welfare and global, cultural, social, environmental, and economic factors.",
+    "3. Communicate effectively with a range of audiences.",
+    "4. Recognize ethical and professional responsibilities in engineering situations and make informed judgments, considering the impact of engineering solutions in global, economic, environmental, and societal contexts.",
+    "5. Function effectively on a team whose members provide leadership, create a collaborative and inclusive environment, establish goals, plan tasks, and meet objectives.",
+    "6. Develop and conduct appropriate experimentation, analyze and interpret data, and use engineering judgment to conclude.",
+    "7. Use appropriate learning strategies to Acquire and apply new knowledge as needed."
+  ],
+  "courses": [
+    "COMM 101",
+    "COSC 112",
+    "COSC 113",
+    "COSC 208",
+    "COSC 212",
+    "COSC 214",
+    "COSC 215",
+    "COSC 245",
+    "COSC 284",
+    "COSC 315",
+    "COSC 330",
+    "COSC 332",
+    "COSC 335",
+    "COSC 369",
+    "COSC 410",
+    "COSC 414",
+    "COSC 415",
+    "COSC 435",
+    "COSC 437",
+    "COSC 442",
+    "COSC 445",
+    "COSC 446",
+    "COSC 480",
+    "COSC 484",
+    "COSC 488",
+    "COSC 492",
+    "COSC 497",
+    "COSC 498",
+    "ENGL 101",
+    "ENGL 102",
+    "ENGL 362",
+    "FRSE 101",
+    "HEED 102",
+    "HEED 200",
+    "HIST 114",
+    "HIST 115",
+    "IDIS 210",
+    "MATH 155",
+    "MATH 225",
+    "MATH 226",
+    "MATH 228",
+    "MATH 305",
+    "MATH 499"
+  ],
+  "sections": [
+    {
+      "heading": "Cyber Operations Engineering Major Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Core Required Courses (57 credits)",
+      "level": 3,
+      "path": [
+        "Cyber Operations Engineering Major Requirements"
+      ],
+      "credits": "57",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "45176"
+        },
+        {
+          "type": "course",
+          "code": "COSC 113",
+          "title": "Computer Science II",
+          "credits": "4",
+          "coid": "45177"
+        },
+        {
+          "type": "course",
+          "code": "COSC 212",
+          "title": "Assembly Language Programming",
+          "credits": "3",
+          "coid": "45180"
+        },
+        {
+          "type": "course",
+          "code": "COSC 214",
+          "title": "Data Structures and Algorithms",
+          "credits": "4",
+          "coid": "45181"
+        },
+        {
+          "type": "course",
+          "code": "COSC 215",
+          "title": "Introduction to Programmable Logic",
+          "credits": "3",
+          "coid": "46467"
+        },
+        {
+          "type": "course",
+          "code": "COSC 245",
+          "title": "Cybersecurity Fundamentals",
+          "credits": "3",
+          "coid": "46434"
+        },
+        {
+          "type": "course",
+          "code": "COSC 315",
+          "title": "Microcontroller Architecture",
+          "credits": "3",
+          "coid": "46501"
+        },
+        {
+          "type": "course",
+          "code": "COSC 330",
+          "title": "Systems Programming I",
+          "credits": "3",
+          "coid": "45183"
+        },
+        {
+          "type": "course",
+          "code": "COSC 332",
+          "title": "Software Reverse Engineering",
+          "credits": "3",
+          "coid": "46458"
+        },
+        {
+          "type": "course",
+          "code": "COSC 335",
+          "title": "Social Engineering",
+          "credits": "3",
+          "coid": "46459"
+        },
+        {
+          "type": "course",
+          "code": "COSC 410",
+          "title": "Data Communications and Networks",
+          "credits": "3",
+          "coid": "45205"
+        },
+        {
+          "type": "course",
+          "code": "COSC 414",
+          "title": "Operating Systems",
+          "credits": "3",
+          "coid": "45192"
+        },
+        {
+          "type": "course",
+          "code": "COSC 415",
+          "title": "Embedded and SCADA Systems",
+          "credits": "3",
+          "coid": "46460"
+        },
+        {
+          "type": "course",
+          "code": "COSC 369",
+          "title": "Software Engineering",
+          "credits": "3",
+          "coid": "45203"
+        },
+        {
+          "type": "course",
+          "code": "COSC 435",
+          "title": "Foundations of Computer and Network Security",
+          "credits": "3",
+          "coid": "45184"
+        },
+        {
+          "type": "course",
+          "code": "COSC 442",
+          "title": "Cybersecurity and Society",
+          "credits": "3",
+          "coid": "46435"
+        },
+        {
+          "type": "course",
+          "code": "COSC 480",
+          "title": "Senior Capstone",
+          "credits": "3",
+          "coid": "45204"
+        },
+        {
+          "type": "course",
+          "code": "COSC 484",
+          "title": "Cellular and Mobile Networks",
+          "credits": "3",
+          "coid": "46475"
+        }
+      ]
+    },
+    {
+      "heading": "Cyber Operations Engineering Electives (6 credits)",
+      "level": 3,
+      "path": [
+        "Cyber Operations Engineering Major Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [
+        "Select 3 courses as electives (6 credits)"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 284",
+          "title": "Computer Architecture and Organization",
+          "credits": "3",
+          "coid": "46404"
+        },
+        {
+          "type": "course",
+          "code": "COSC 437",
+          "title": "Wireless Networks and Security",
+          "credits": "3",
+          "coid": "46457"
+        },
+        {
+          "type": "course",
+          "code": "COSC 445",
+          "title": "Fundamentals of Cryptography and Applications",
+          "credits": "3",
+          "coid": "45198"
+        },
+        {
+          "type": "course",
+          "code": "COSC 446",
+          "title": "Incident Response and Digital Forensics",
+          "credits": "3",
+          "coid": "46405"
+        },
+        {
+          "type": "course",
+          "code": "COSC 488",
+          "title": "Cyber Operations",
+          "credits": "3",
+          "coid": "46462"
+        },
+        {
+          "type": "course",
+          "code": "COSC 497",
+          "title": "Software Engineering Capstone I",
+          "credits": "3",
+          "coid": "46476"
+        },
+        {
+          "type": "course",
+          "code": "COSC 498",
+          "title": "Software Engineering Capstone II",
+          "credits": "3",
+          "coid": "46464"
+        },
+        {
+          "type": "course",
+          "code": "COSC 492",
+          "title": "CO-OP",
+          "credits": "3",
+          "coid": "45208"
+        }
+      ]
+    },
+    {
+      "heading": "Supporting Courses (32 credits)",
+      "level": 3,
+      "path": [
+        "Cyber Operations Engineering Major Requirements"
+      ],
+      "credits": "32",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 155",
+          "title": "Introduction to Probability & Statistics",
+          "credits": "3",
+          "coid": "45523"
+        },
+        {
+          "type": "course",
+          "code": "MATH 225",
+          "title": "Calculus I",
+          "credits": "4",
+          "coid": "45519"
+        },
+        {
+          "type": "course",
+          "code": "MATH 226",
+          "title": "Calculus II",
+          "credits": "4",
+          "coid": "45520"
+        },
+        {
+          "type": "course",
+          "code": "COSC 208",
+          "title": "Discrete Structures",
+          "credits": "3",
+          "coid": "45179"
+        },
+        {
+          "type": "course",
+          "code": "MATH 228",
+          "title": "Linear Algebra",
+          "credits": "3",
+          "coid": "45521"
+        },
+        {
+          "type": "course",
+          "code": "MATH 305",
+          "title": "Prelude to Advanced Math",
+          "credits": "3",
+          "coid": "45527"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 362",
+          "title": "Tech & Report Writing",
+          "credits": "3",
+          "coid": "45359"
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ___ A Life Science and a Physical Science which science majors take, each with a lab 7 credits",
+          "credits": "7"
+        },
+        {
+          "type": "course",
+          "code": "MATH 499",
+          "title": "Senior Seminar",
+          "credits": "2",
+          "coid": "45552"
+        }
+      ]
+    },
+    {
+      "heading": "General Education and Institutional Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Institutional Requirements (6 semester hours) Freshman Seminar (3 semester hours) FRSE 101 - Freshman Seminar 3 Credits Health and Wellness (3 semester hours) Choose one of the following: HEED 102 - Life and Health 3 Credits HEED 200 - Fundamentals of Sex Education 3 Credits IDIS 210 - Women’s Health Issues 3 Credits General Education Requirements English Composition (6 semester hours) ENGL 101 - Expository Writing 3 Credits ENGL 102 - Argument and Research 3 Credits Arts and Humanities (6 Semester hours) Choose from designated General Education courses in art, literature, modern languages, music, philosophy, and theater. (The Arts and Humanities Elective must be in a discipline other than COMM). COMM 101 - Oral Communication 3 Credits ___ ___ Arts and Humanities Elective 3 credits Social Science ( 6 semester hours) Choose from designated General Education courses in anthropology, economics, geography, political science, psychology, social work, sociology, or interdisciplinary social science. (The Social Sciences Elective must be in a discipline other than HIST.) ____ ___ Social Sciences Elective 3 Credits HIST 114 - African American History to 1865 3 Credits or HIST 115 - African American History Since 1865 3 Credits Note: Science (7-8 semester hours), Mathematics (3 semester hours), and Technology (3 semester hours) General Education Requirements are satisfied by taking required courses. Free General Education Electives (9 semester hours) Free General Education Electives are usually satisfied by courses in Technology, courses in Mathematics, and courses in Science. Additional Free General Education Electives, if needed, are chosen, with Department advisement, from designated General Education courses in any category. General Electives The remaining credits needed to make the total at least 120 should be chosen by the student in consultation with a Department advisor."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Institutional Requirements (6 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Seminar (3 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements",
+        "Institutional Requirements (6 semester hours)"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "45405"
+        }
+      ]
+    },
+    {
+      "heading": "Health and Wellness (3 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements",
+        "Institutional Requirements (6 semester hours)"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [
+        "Choose one of the following:"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "45451"
+        },
+        {
+          "type": "course",
+          "code": "HEED 200",
+          "title": "Fundamentals of Sex Education",
+          "credits": "3",
+          "coid": "45452"
+        },
+        {
+          "type": "course",
+          "code": "IDIS 210",
+          "title": "Women’s Health Issues",
+          "credits": "3",
+          "coid": "45941"
+        }
+      ]
+    },
+    {
+      "heading": "General Education Requirements",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "English Composition (6 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements",
+        "General Education Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "45319"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "45320"
+        }
+      ]
+    },
+    {
+      "heading": "Arts and Humanities (6 Semester hours)",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements",
+        "General Education Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [
+        "Choose from designated General Education courses in art, literature, modern languages, music, philosophy, and theater. (The Arts and Humanities Elective must be in a discipline other than COMM)."
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "45132"
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ___ Arts and Humanities Elective 3 credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Social Science ( 6 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements",
+        "General Education Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [
+        "Choose from designated General Education courses in anthropology, economics, geography, political science, psychology, social work, sociology, or interdisciplinary social science. (The Social Sciences Elective must be in a discipline other than HIST.)"
+      ],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ___ Social Sciences Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "45457"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "45458"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements",
+        "General Education Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Science (7-8 semester hours), Mathematics (3 semester hours), and Technology (3 semester hours) General Education Requirements are satisfied by taking required courses."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Free General Education Electives (9 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements",
+        "General Education Requirements"
+      ],
+      "credits": "9",
+      "sample_plan": false,
+      "notes": [
+        "Free General Education Electives are usually satisfied by courses in Technology, courses in Mathematics, and courses in Science. Additional Free General Education Electives, if needed, are chosen, with Department advisement, from designated General Education courses in any category."
+      ],
+      "items": []
+    },
+    {
+      "heading": "General Electives",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements",
+        "General Education Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "The remaining credits needed to make the total at least 120 should be chosen by the student in consultation with a Department advisor."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Sample Program",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [
+        "This is a sample only. Most students will not follow the sample exactly as shown. It is very important that students consult regularly with their departmental advisor, to determine their best program."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester (14 semester hours)",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": "14",
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "45176"
+        },
+        {
+          "type": "course",
+          "code": "MATH 225",
+          "title": "Calculus I",
+          "credits": "4",
+          "coid": "45519"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "45319"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "45405"
+        }
+      ]
+    },
+    {
+      "heading": "Second Semester (17 semester hours)",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": "17",
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 113",
+          "title": "Computer Science II",
+          "credits": "4",
+          "coid": "45177"
+        },
+        {
+          "type": "course",
+          "code": "MATH 226",
+          "title": "Calculus II",
+          "credits": "4",
+          "coid": "45520"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "45320"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "45457"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "45458"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "45132"
+        }
+      ]
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester (16 Semester hours)",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": "16",
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 208",
+          "title": "Discrete Structures",
+          "credits": "3",
+          "coid": "45179"
+        },
+        {
+          "type": "course",
+          "code": "COSC 214",
+          "title": "Data Structures and Algorithms",
+          "credits": "4",
+          "coid": "45181"
+        },
+        {
+          "type": "course",
+          "code": "COSC 212",
+          "title": "Assembly Language Programming",
+          "credits": "3",
+          "coid": "45180"
+        },
+        {
+          "type": "course",
+          "code": "MATH 155",
+          "title": "Introduction to Probability & Statistics",
+          "credits": "3",
+          "coid": "45523"
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ___Social /Behavioral Science Gen Ed Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Second Semester (16 semester hours)",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": "16",
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 245",
+          "title": "Cybersecurity Fundamentals",
+          "credits": "3",
+          "coid": "46434"
+        },
+        {
+          "type": "course",
+          "code": "MATH 228",
+          "title": "Linear Algebra",
+          "credits": "3",
+          "coid": "45521"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 102",
+          "title": "Introductory Biology",
+          "credits": "4",
+          "coid": "45048"
+        },
+        {
+          "type": "course",
+          "code": "COSC 215",
+          "title": "Introduction to Programmable Logic",
+          "credits": "3",
+          "coid": "46467"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Health and Wellness Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester (16 semester hours)",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": "16",
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 315",
+          "title": "Microcontroller Architecture",
+          "credits": "3",
+          "coid": "46501"
+        },
+        {
+          "type": "course",
+          "code": "COSC 332",
+          "title": "Software Reverse Engineering",
+          "credits": "3",
+          "coid": "46458"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 107",
+          "title": "General Chemistry I",
+          "credits": "4",
+          "coid": "45117"
+        },
+        {
+          "type": "course",
+          "code": "COSC 335",
+          "title": "Social Engineering",
+          "credits": "3",
+          "coid": "46459"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 362",
+          "title": "Tech & Report Writing",
+          "credits": "3",
+          "coid": "45359"
+        }
+      ]
+    },
+    {
+      "heading": "Second Semester (15 semester hours)",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": "15",
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 414",
+          "title": "Operating Systems",
+          "credits": "3",
+          "coid": "45192"
+        },
+        {
+          "type": "course",
+          "code": "COSC 369",
+          "title": "Software Engineering",
+          "credits": "3",
+          "coid": "45203"
+        },
+        {
+          "type": "course",
+          "code": "COSC 410",
+          "title": "Data Communications and Networks",
+          "credits": "3",
+          "coid": "45205"
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ___ Arts and Humanities Gen Ed Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "COSC 442",
+          "title": "Cybersecurity and Society",
+          "credits": "3",
+          "coid": "46435"
+        }
+      ]
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester (12 semester hours)",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": "12",
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 402",
+          "title": "Software and Operating System Security",
+          "credits": "3",
+          "coid": "45191"
+        },
+        {
+          "type": "course",
+          "code": "COSC 415",
+          "title": "Embedded and SCADA Systems",
+          "credits": "3",
+          "coid": "46460"
+        },
+        {
+          "type": "course",
+          "code": "COSC 435",
+          "title": "Foundations of Computer and Network Security",
+          "credits": "3",
+          "coid": "45184"
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ___Cyber Operations Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Second Semester (14 semester hours)",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": "14",
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 484",
+          "title": "Cellular and Mobile Networks",
+          "credits": "3",
+          "coid": "46475"
+        },
+        {
+          "type": "course",
+          "code": "MATH 499",
+          "title": "Senior Seminar",
+          "credits": "2",
+          "coid": "45552"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MATH 305",
+              "title": "Prelude to Advanced Math",
+              "credits": "3",
+              "coid": "45527"
+            },
+            {
+              "type": "course",
+              "code": "MATH 252",
+              "title": "Computational Methods",
+              "credits": "3",
+              "coid": "45524"
+            },
+            {
+              "type": "course",
+              "code": "MATH 265",
+              "title": "Introduction to Engineering",
+              "credits": "3",
+              "coid": "45525"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ___Cyber Operations Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "COSC 480",
+          "title": "Senior Capstone",
+          "credits": "3",
+          "coid": "45204"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Note: The Department reserves the right to specify suitable General Education courses, in keeping with COMAR, for its majors."
+      ],
+      "items": []
+    }
+  ]
+}

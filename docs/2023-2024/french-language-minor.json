@@ -1,0 +1,107 @@
+{
+  "title": "French Language Minor",
+  "degree": null,
+  "catalog_year": "2023-2024",
+  "catoid": 20,
+  "poid": 1895,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=20&poid=1895&returnto=1430",
+  "scraped_at": "2026-12-18T20:57:50Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "The French minor is a 21-credit-hour program that offers the students learning experiences that help them understand, speak, read, write, and listen in the target language with a high level of proficiency. The French language minor will enable students to compete in area businesses and industries with international branches.",
+    "Recommendations: FREN 201, 202, 301, and 302 should be taken in sequence before proceeding to other courses. A maximum of six transfer credits will be accepted provided they were completed during the two-year period preceding enrollment at Bowie State University."
+  ],
+  "courses": [
+    "FREN 201",
+    "FREN 202",
+    "FREN 301",
+    "FREN 302",
+    "FREN 303",
+    "FREN 304",
+    "FREN 326",
+    "FREN 327",
+    "FREN 340"
+  ],
+  "sections": [
+    {
+      "heading": "Core Requirements (21 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "21",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FREN 201",
+          "title": "Second -Year French I",
+          "credits": "3",
+          "coid": "28199"
+        },
+        {
+          "type": "course",
+          "code": "FREN 202",
+          "title": "Second-Year French II",
+          "credits": "3",
+          "coid": "28200"
+        },
+        {
+          "type": "course",
+          "code": "FREN 301",
+          "title": "French Conversation I",
+          "credits": "3",
+          "coid": "28202"
+        },
+        {
+          "type": "course",
+          "code": "FREN 302",
+          "title": "French Conversation",
+          "credits": "3",
+          "coid": "28203"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "FREN 303",
+              "title": "Introduction to French Literature",
+              "credits": "3",
+              "coid": "28204"
+            },
+            {
+              "type": "course",
+              "code": "FREN 304",
+              "title": "Introduction to French Literature II",
+              "credits": "3",
+              "coid": "28205"
+            },
+            {
+              "type": "course",
+              "code": "FREN 326",
+              "title": "Francophone Cultures and Literatures",
+              "credits": "3",
+              "coid": "28208"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "FREN 327",
+          "title": "French Culture and Civilization",
+          "credits": "3",
+          "coid": "28209"
+        },
+        {
+          "type": "course",
+          "code": "FREN 340",
+          "title": "French for Business",
+          "credits": "3",
+          "coid": "28210"
+        }
+      ]
+    }
+  ]
+}

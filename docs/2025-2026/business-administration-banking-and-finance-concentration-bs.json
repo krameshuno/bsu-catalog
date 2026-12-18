@@ -1,0 +1,1391 @@
+{
+  "title": "Business Administration - Banking and Finance Concentration, BS",
+  "degree": "BS",
+  "catalog_year": "2025-2026",
+  "catoid": 29,
+  "poid": 3310,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=29&poid=3310&returnto=2081",
+  "scraped_at": "2026-12-18T21:06:30Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality."
+  ],
+  "courses": [
+    "ACCT 211",
+    "ACCT 212",
+    "ACCT 315",
+    "ACCT 316",
+    "ACCT 416",
+    "BIOL 101",
+    "BIOL 203",
+    "BUAD 350",
+    "BUIS 260",
+    "BUIS 360",
+    "CHEM 107",
+    "COMM 101",
+    "COMM 103",
+    "DANL 280",
+    "ECON 211",
+    "ECON 212",
+    "ECON 321",
+    "ECON 341",
+    "ECON 351",
+    "ECON 422",
+    "ECON 423",
+    "ECON 483",
+    "ENGL 101",
+    "ENGL 102",
+    "ENGL 361",
+    "FINA 222",
+    "FINA 320",
+    "FINA 323",
+    "FINA 421",
+    "FINA 422",
+    "FINA 424",
+    "FRSE 101",
+    "HEED 102",
+    "HEED 200",
+    "HIST 114",
+    "HIST 115",
+    "IDIS 210",
+    "MATH 118",
+    "MATH 125",
+    "MATH 127",
+    "MATH 141",
+    "MATH 150",
+    "MATH 215",
+    "MGMT 101",
+    "MGMT 241",
+    "MGMT 344",
+    "MGMT 356",
+    "MGMT 358",
+    "MGMT 440",
+    "MGMT 480",
+    "MKTG 231",
+    "PHIL 103",
+    "PHSC 100",
+    "PHSC 101",
+    "PHYS 271",
+    "PHYS 272"
+  ],
+  "sections": [
+    {
+      "heading": "General Education and Institutional Requirements (46-47 Semester Hours)",
+      "level": 2,
+      "path": [],
+      "credits": "46-47",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "One course in each of two disciplines in arts and humanities (6 Semester Hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements (46-47 Semester Hours)"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PHIL 103",
+          "title": "Introduction to the Principles of Reasoning",
+          "credits": "3",
+          "coid": "45980"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Arts and Humanities Elective (COMM 101 or 103 recommended) 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Discipline/Courses:",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements (46-47 Semester Hours)",
+        "One course in each of two disciplines in arts and humanities (6 Semester Hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Communications, Theatre, Art, Music and Modern Language"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "45132"
+        },
+        {
+          "type": "course",
+          "code": "COMM 103",
+          "title": "Public Speaking",
+          "credits": "3",
+          "coid": "45133"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 5,
+      "path": [
+        "General Education and Institutional Requirements (46-47 Semester Hours)",
+        "One course in each of two disciplines in arts and humanities (6 Semester Hours)",
+        "Discipline/Courses:"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "*Accounting majors should take PHIL-305, Ethics and Public Policy"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Two science courses, at least one of which shall be a laboratory course (7-8 Semester Hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements (46-47 Semester Hours)"
+      ],
+      "credits": "7-8",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ___ Science Elective I 3/4 Credits",
+          "credits": "3/4"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Science Elective II 3/4 Credits",
+          "credits": "3/4"
+        }
+      ]
+    },
+    {
+      "heading": "Discipline/Courses:",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements (46-47 Semester Hours)",
+        "Two science courses, at least one of which shall be a laboratory course (7-8 Semester Hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Biology, Chemistry, Physics, and Physical Science Courses"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 101",
+          "title": "Biological Science",
+          "credits": "4",
+          "coid": "45047"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 203",
+          "title": "Oceanus",
+          "credits": "3",
+          "coid": "45054"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 107",
+          "title": "General Chemistry I",
+          "credits": "4",
+          "coid": "45117"
+        },
+        {
+          "type": "course",
+          "code": "PHYS 271",
+          "title": "General Physics I",
+          "credits": "4",
+          "coid": "46000"
+        },
+        {
+          "type": "course",
+          "code": "PHYS 272",
+          "title": "General Physics II",
+          "credits": "4",
+          "coid": "46001"
+        },
+        {
+          "type": "course",
+          "code": "PHSC 100",
+          "title": "Physical Science",
+          "credits": "4",
+          "coid": "45992"
+        },
+        {
+          "type": "course",
+          "code": "PHSC 101",
+          "title": "Earth Science I",
+          "credits": "4",
+          "coid": "45994"
+        }
+      ]
+    },
+    {
+      "heading": "One course in mathematics at or above the level of college algebra (3 Semester Hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements (46-47 Semester Hours)"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 125",
+          "title": "College Algebra",
+          "credits": "3",
+          "coid": "45511"
+        }
+      ]
+    },
+    {
+      "heading": "Discipline/Courses:",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements (46-47 Semester Hours)",
+        "One course in mathematics at or above the level of college algebra (3 Semester Hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 127",
+          "title": "Introduction to Mathematical Ideas",
+          "credits": "3",
+          "coid": "45509"
+        },
+        {
+          "type": "course",
+          "code": "MATH 118",
+          "title": "Finite Mathematics",
+          "credits": "3",
+          "coid": "45510"
+        },
+        {
+          "type": "course",
+          "code": "MATH 125",
+          "title": "College Algebra",
+          "credits": "3",
+          "coid": "45511"
+        },
+        {
+          "type": "course",
+          "code": "MATH 141",
+          "title": "Precalculus I",
+          "credits": "3",
+          "coid": "45514"
+        },
+        {
+          "type": "course",
+          "code": "MATH 150",
+          "title": "Comprehensive Precalculus",
+          "credits": "4",
+          "coid": "45516"
+        },
+        {
+          "type": "course",
+          "code": "MATH 215",
+          "title": "Elements of Calculus",
+          "credits": "4",
+          "coid": "45518"
+        }
+      ]
+    },
+    {
+      "heading": "Two courses in English composition (6 Semester Hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements (46-47 Semester Hours)"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "45319"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "45320"
+        }
+      ]
+    },
+    {
+      "heading": "One course in each of two disciplines in social and behavioral sciences (6 Semester Hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements (46-47 Semester Hours)"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "45457"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "45458"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Discipline/Courses:",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements (46-47 Semester Hours)",
+        "One course in each of two disciplines in social and behavioral sciences (6 Semester Hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Economics, History, Anthropology, Political Science Sociology, Psychology, Geography, Social Work or Interdisciplinary Social Sci."
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "ECON 211",
+          "title": "Prin of Macroeconomics",
+          "credits": "3",
+          "coid": "45263"
+        },
+        {
+          "type": "course",
+          "code": "ECON 212",
+          "title": "Prin of Microeconomics",
+          "credits": "3",
+          "coid": "45264"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 5,
+      "path": [
+        "General Education and Institutional Requirements (46-47 Semester Hours)",
+        "One course in each of two disciplines in social and behavioral sciences (6 Semester Hours)",
+        "Discipline/Courses:"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Free General Education Electives (6 Semester Hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements (46-47 Semester Hours)"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FINA 222",
+          "title": "Personal Finance",
+          "credits": "3",
+          "coid": "45385"
+        },
+        {
+          "type": "course",
+          "code": "DANL 280",
+          "title": "Fundamentals of Data Science and Analytics",
+          "credits": "3",
+          "coid": "46399"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements (46-47 Semester Hours)",
+        "Free General Education Electives (6 Semester Hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "*Students who satisfied Principles of Macro/Microeconomics are encouraged to take COMM 103, ENGL 211, 212, 213 or MATH 141, 215"
+      ],
+      "items": []
+    },
+    {
+      "heading": "One course in technology (3 Semester Hours)",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements (46-47 Semester Hours)",
+        "Free General Education Electives (6 Semester Hours)"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BUIS 260",
+          "title": "Computer App In Business",
+          "credits": "3",
+          "coid": "45091"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 5,
+      "path": [
+        "General Education and Institutional Requirements (46-47 Semester Hours)",
+        "Free General Education Electives (6 Semester Hours)",
+        "One course in technology (3 Semester Hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "BUIS 260 is a technology requirement for Gen-ed and COB students require a minimum of a C to pass this course."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Institutional Requirements (6 Semester Hours)",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements (46-47 Semester Hours)",
+        "Free General Education Electives (6 Semester Hours)"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HEED 102",
+              "title": "Life and Health",
+              "credits": "3",
+              "coid": "45451"
+            },
+            {
+              "type": "course",
+              "code": "HEED 200",
+              "title": "Fundamentals of Sex Education",
+              "credits": "3",
+              "coid": "45452"
+            },
+            {
+              "type": "course",
+              "code": "IDIS 210",
+              "title": "Women’s Health Issues",
+              "credits": "3",
+              "coid": "45941"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "45405"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 5,
+      "path": [
+        "General Education and Institutional Requirements (46-47 Semester Hours)",
+        "Free General Education Electives (6 Semester Hours)",
+        "Institutional Requirements (6 Semester Hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Students are encouraged to take SUMMER courses and attend MINI-SEMESTER in order to have a manageable semester load.",
+        "In keeping with COMAR, the College of Business reserves the right to specify suitable general education courses for all majors."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Core School Requirements (48/51 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "48/51",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ACCT 211",
+          "title": "Principles of Accounting I",
+          "credits": "3",
+          "coid": "44945"
+        },
+        {
+          "type": "course",
+          "code": "ACCT 212",
+          "title": "Principles of Accounting II",
+          "credits": "3",
+          "coid": "44946"
+        },
+        {
+          "type": "course",
+          "code": "BUAD 350",
+          "title": "Business Law",
+          "credits": "3",
+          "coid": "45084"
+        },
+        {
+          "type": "course",
+          "code": "BUIS 360",
+          "title": "Information Systems for Management",
+          "credits": "3",
+          "coid": "45093"
+        },
+        {
+          "type": "course",
+          "code": "ECON 321",
+          "title": "Money, Banking and Financial Markets",
+          "credits": "3",
+          "coid": "45268"
+        },
+        {
+          "type": "course",
+          "code": "ECON 351",
+          "title": "Bus/Econ Stat I",
+          "credits": "3",
+          "coid": "45272"
+        },
+        {
+          "type": "course",
+          "code": "ECON 483",
+          "title": "Quantitative Methods Dm",
+          "credits": "3",
+          "coid": "45283"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 361",
+          "title": "Technical and Professional Writing",
+          "credits": "3",
+          "coid": "45358"
+        },
+        {
+          "type": "course",
+          "code": "FINA 320",
+          "title": "Principles of Finance",
+          "credits": "3",
+          "coid": "45386"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 101",
+          "title": "Introduction to Business",
+          "credits": "3",
+          "coid": "45555"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 241",
+          "title": "Principles of Management",
+          "credits": "3",
+          "coid": "45558"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 344",
+          "title": "Organizational Behavior",
+          "credits": "3",
+          "coid": "45560"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 356",
+          "title": "Professional Development I",
+          "credits": "2",
+          "coid": "46264"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 358",
+          "title": "Professional Development II",
+          "credits": "1",
+          "coid": "46265"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 440",
+          "title": "Business Strategy & Pol",
+          "credits": "3",
+          "coid": "45569"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 480",
+          "title": "Production and Oper Mgmt",
+          "credits": "3",
+          "coid": "45577"
+        },
+        {
+          "type": "course",
+          "code": "MKTG 231",
+          "title": "Principles of Marketing",
+          "credits": "3",
+          "coid": "45595"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 3,
+      "path": [
+        "Core School Requirements (48/51 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "****Accounting students must take BUAD 351 (Business Law II), instead of BUIS 360."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Banking and Finance Concentration",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Core Requirement (12 semester hours)",
+      "level": 3,
+      "path": [
+        "Banking and Finance Concentration"
+      ],
+      "credits": "12",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FINA 424",
+          "title": "Commercial Banking",
+          "credits": "3",
+          "coid": "45390"
+        },
+        {
+          "type": "course",
+          "code": "FINA 421",
+          "title": "Corp Finance",
+          "credits": "3",
+          "coid": "45388"
+        },
+        {
+          "type": "course",
+          "code": "FINA 422",
+          "title": "Investments",
+          "credits": "3",
+          "coid": "45389"
+        },
+        {
+          "type": "course",
+          "code": "ACCT 416",
+          "title": "Managerial Accounting",
+          "credits": "3",
+          "coid": "44953"
+        }
+      ]
+    },
+    {
+      "heading": "Required Electives (6 semester hours- select any two of the following)",
+      "level": 3,
+      "path": [
+        "Banking and Finance Concentration"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ACCT 315",
+          "title": "Income Tax Accounting",
+          "credits": "3",
+          "coid": "44950"
+        },
+        {
+          "type": "course",
+          "code": "ACCT 316",
+          "title": "Corp & Partnership Acct",
+          "credits": "3",
+          "coid": "44951"
+        },
+        {
+          "type": "course",
+          "code": "FINA 323",
+          "title": "Small Business Finance",
+          "credits": "3",
+          "coid": "45387"
+        },
+        {
+          "type": "course",
+          "code": "ECON 341",
+          "title": "International Trade and Finance",
+          "credits": "3",
+          "coid": "45270"
+        },
+        {
+          "type": "course",
+          "code": "ECON 422",
+          "title": "Public Finance and Budgeting",
+          "credits": "3",
+          "coid": "45280"
+        },
+        {
+          "type": "course",
+          "code": "ECON 423",
+          "title": "Monetary and Fiscal Policy",
+          "credits": "3",
+          "coid": "45281"
+        }
+      ]
+    },
+    {
+      "heading": "Other Electives (9 Semester hours)",
+      "level": 3,
+      "path": [
+        "Banking and Finance Concentration"
+      ],
+      "credits": "9",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ___ College of Business Elective (300-400) 6 Credits",
+          "credits": "6"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Free Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Sample Program",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "45319"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "45405"
+        },
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "45451"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MATH 141",
+              "title": "Precalculus I",
+              "credits": "3",
+              "coid": "45514"
+            },
+            {
+              "type": "course",
+              "code": "MATH 125",
+              "title": "College Algebra",
+              "credits": "3",
+              "coid": "45511"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "45132"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "45320"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "45457"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "45458"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "BIOL 203",
+          "title": "Oceanus",
+          "credits": "3",
+          "coid": "45054"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 101",
+          "title": "Introduction to Business",
+          "credits": "3",
+          "coid": "45555"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 103",
+          "title": "Introduction to the Principles of Reasoning",
+          "credits": "3",
+          "coid": "45980"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ACCT 211",
+          "title": "Principles of Accounting I",
+          "credits": "3",
+          "coid": "44945"
+        },
+        {
+          "type": "course",
+          "code": "MKTG 231",
+          "title": "Principles of Marketing",
+          "credits": "3",
+          "coid": "45595"
+        },
+        {
+          "type": "course",
+          "code": "BUIS 260",
+          "title": "Computer App In Business",
+          "credits": "3",
+          "coid": "45091"
+        },
+        {
+          "type": "course",
+          "code": "FINA 222",
+          "title": "Personal Finance",
+          "credits": "3",
+          "coid": "45385"
+        },
+        {
+          "type": "course",
+          "code": "ECON 211",
+          "title": "Prin of Macroeconomics",
+          "credits": "3",
+          "coid": "45263"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ACCT 212",
+          "title": "Principles of Accounting II",
+          "credits": "3",
+          "coid": "44946"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "PHSC 100",
+              "title": "Physical Science",
+              "credits": "4",
+              "coid": "45992"
+            },
+            {
+              "type": "course",
+              "code": "ENGL 361",
+              "title": "Technical and Professional Writing",
+              "credits": "3",
+              "coid": "45358"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "PHSC 101",
+          "title": "Earth Science I",
+          "credits": "4",
+          "coid": "45994"
+        },
+        {
+          "type": "course",
+          "code": "ECON 212",
+          "title": "Prin of Microeconomics",
+          "credits": "3",
+          "coid": "45264"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 241",
+          "title": "Principles of Management",
+          "credits": "3",
+          "coid": "45558"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FINA 320",
+          "title": "Principles of Finance",
+          "credits": "3",
+          "coid": "45386"
+        },
+        {
+          "type": "course",
+          "code": "DANL 340",
+          "title": "Visualization and Visual Analytics",
+          "credits": "3",
+          "coid": "46400"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 344",
+          "title": "Organizational Behavior",
+          "credits": "3",
+          "coid": "45560"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 256",
+          "title": "Professional Development and Ethics",
+          "credits": "3",
+          "coid": "46516"
+        },
+        {
+          "type": "course",
+          "code": "ECON 351",
+          "title": "Bus/Econ Stat I",
+          "credits": "3",
+          "coid": "45272"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BUAD 350",
+          "title": "Business Law",
+          "credits": "3",
+          "coid": "45084"
+        },
+        {
+          "type": "course",
+          "code": "BUIS 360",
+          "title": "Information Systems for Management",
+          "credits": "3",
+          "coid": "45093"
+        },
+        {
+          "type": "course",
+          "code": "ECON 483",
+          "title": "Quantitative Methods Dm",
+          "credits": "3",
+          "coid": "45283"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Required Econ Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Required Econ Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MGMT 480",
+          "title": "Production and Oper Mgmt",
+          "credits": "3",
+          "coid": "45577"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Required FINA Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Required FINA Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Required FINA Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MGMT 440",
+          "title": "Business Strategy & Pol",
+          "credits": "3",
+          "coid": "45569"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ COB Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ COB Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ __ GenED Elective - RMI 225 3 credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ____ Free Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Note:",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [
+        "Students must complete 3 credits hours of College of Business elective, recommended course is : BUIS 458 or BUIS 400. You may take 300-400 level courses from the following subject areas; ACCT, BUAD, BUIS, ECON, FINA, MGMT OR MKTG. A min. of 6 hours of calculus and computer language."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Note:",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "COB students require a minimum of a C to pass these courses.",
+        "*Students who satisfied Principles of Macro/Microeconomics are encouraged to take COMM 103, ENGL 211, 212, 213 or MATH 141, 215"
+      ],
+      "items": []
+    }
+  ]
+}

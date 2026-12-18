@@ -1,0 +1,140 @@
+{
+  "title": "Music Technology Minor",
+  "degree": null,
+  "catalog_year": "2026-2027",
+  "catoid": 35,
+  "poid": 4068,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=35&poid=4068&returnto=2417",
+  "scraped_at": "2026-12-18T21:17:25Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "A minor is Music Technology, which provides an overview of the technology tools and software utilized in music production and performance. The following required course of study is recommended for a Minor in Music Technology Concentration. All MUTE students must meet with the Program Advisor to prepare the appropriate course of study to complete the degree requirements for Music Technology. It requires passing with 18 or 19 credits of selected music technology courses with a grade of “C” or better.",
+    "COURSE REQUIREMENTS",
+    "Courses in music theory and music give a broad background in the understanding of music styles and genres. A course in business rounds out the curriculum and allows for the understanding of law as it applies to contracts, copyright, and electronic media. A Performance Senior Project is required to complete the concentration. In addition to the 28 semester hours of the Music Technology Concentration, students must successfully complete 93 semester hours of General Education and Fine Arts Requirements. It is suggested that all students enroll in an applied lesson each semester of enrollment and participate in one of the several performance opportunities."
+  ],
+  "courses": [
+    "MUSA 292",
+    "MUSA 293",
+    "MUSA 411",
+    "MUSC 110",
+    "MUSC 111",
+    "MUSC 156",
+    "MUSC 211",
+    "MUSC 212",
+    "MUSC 408",
+    "MUSC 410",
+    "MUSC 499"
+  ],
+  "sections": [
+    {
+      "heading": "Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MUSA 292",
+              "title": "Class Piano",
+              "credits": "2",
+              "coid": "54788"
+            },
+            {
+              "type": "course",
+              "code": "MUSA 293",
+              "title": "Class Piano",
+              "credits": "2",
+              "coid": "54789"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "MUSA 411",
+          "title": "Recital",
+          "credits": "0",
+          "coid": "54559"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 110",
+          "title": "Introduction to Electronic Music",
+          "credits": "3",
+          "coid": "54805"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MUSC 111",
+              "title": "Keyboard Technology 1",
+              "credits": "2",
+              "coid": "54806"
+            },
+            {
+              "type": "course",
+              "code": "MUSC 211",
+              "title": "Keyboard & Computer Sequencing",
+              "credits": "3",
+              "coid": "54816"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "MUSC 156",
+          "title": "Intermediate Music Theory (Theory II)",
+          "credits": "3",
+          "coid": "54811"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 212",
+          "title": "Computer Notations",
+          "credits": "3",
+          "coid": "54817"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 408",
+          "title": "Business of Music",
+          "credits": "3",
+          "coid": "54841"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 410",
+          "title": "Multimedia Recording and Production I",
+          "credits": "2",
+          "coid": "54842"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 499",
+          "title": "Independent Study",
+          "credits": "3",
+          "coid": "55311"
+        }
+      ]
+    },
+    {
+      "heading": "Total Semester Hours: 21-22 semester hours",
+      "level": 3,
+      "path": [
+        "Requirements"
+      ],
+      "credits": "21-22",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

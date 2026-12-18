@@ -1,0 +1,86 @@
+{
+  "title": "International Studies Minor",
+  "degree": null,
+  "catalog_year": "2020-2021",
+  "catoid": 10,
+  "poid": 784,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=10&poid=784&returnto=893",
+  "scraped_at": "2026-12-18T20:40:46Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "This is an interdisciplinary sequence of courses in International Studies. However, emphasis will be placed on Africa and its interaction with its diaspora and world. The curriculum is dynamic enough and designed to prepare students for graduate school and careers in government, business and international organizations. It should also provide students with a multicultural education as well as enhance their language and communication skills so that they can become effective citizens in an interdependent world. In essence, this concentration aims to provide the requisite training that would enable the student to become a competent professional in the field of international affairs.",
+    "The courses within the International Studies minor focus on international political economy, area and comparative studies and international politics."
+  ],
+  "courses": [
+    "ECON 341",
+    "GOVT 251",
+    "GOVT 301",
+    "GOVT 320",
+    "GOVT 342"
+  ],
+  "sections": [
+    {
+      "heading": "Related Requirements (12 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "12",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ECON 341",
+          "title": "International Trade and Finance",
+          "credits": "3",
+          "coid": "10967"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 251",
+          "title": "Africa in World Politics",
+          "credits": "3",
+          "coid": "11121"
+        },
+        {
+          "type": "placeholder",
+          "text": "or Any other Area Course/Elective",
+          "credits": null
+        },
+        {
+          "type": "course",
+          "code": "GOVT 301",
+          "title": "International Organizations",
+          "credits": "3",
+          "coid": "11124"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 320",
+          "title": "International Law",
+          "credits": "3",
+          "coid": "11130"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 342",
+          "title": "International Relations",
+          "credits": "3",
+          "coid": "11136"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 12",
+      "level": 3,
+      "path": [
+        "Related Requirements (12 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

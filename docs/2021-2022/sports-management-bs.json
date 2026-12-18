@@ -1,0 +1,758 @@
+{
+  "title": "Sports Management, BS",
+  "degree": "BS",
+  "catalog_year": "2021-2022",
+  "catoid": 15,
+  "poid": 1350,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=15&poid=1350&returnto=1163",
+  "scraped_at": "2026-12-18T20:44:19Z",
+  "parser_version": 1,
+  "total_credits": 121,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "The Bachelor of Science Degree in Sport Management is designed to address current deficiencies specific to the growing needs of the Sport Management Industry. The program is designed to provide opportunities for students to attain specific foundational training in the area of managing sports in society and also specialize in areas of concentrations associated with Sport Management. Bowie State University’s program is also designed to produce sport managers who will contribute to the expansion of Maryland’s competitiveness in the growing sporting industry. Furthermore, the management of sport programs is constructed to provide a comprehensive education with enrichment experiences that will enable students to develop the proper skills and necessary competencies needed for the public as well as the private work force sector settings.",
+    "The undergraduate course of study will require four academic years to complete. The total numbers of hours for completion of the degree will be 120/121 semester hours.",
+    "Students who transfer into the Sport Management program from other institutions or from majors within the University should expect to complete at least 54 - 60 hours of work within the Department, depending on the track, in addition to any unfulfilled University requirements."
+  ],
+  "courses": [
+    "PSYC 312",
+    "SPM 101",
+    "SPM 203",
+    "SPM 210",
+    "SPM 303",
+    "SPM 305",
+    "SPM 310",
+    "SPM 313",
+    "SPM 315",
+    "SPM 325",
+    "SPM 405",
+    "SPM 410",
+    "SPM 451"
+  ],
+  "sections": [
+    {
+      "heading": "Detailed Requirements (120/121 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "120/121",
+      "sample_plan": false,
+      "notes": [
+        "Students are required to earn 120/121 semester hours in three knowledge areas, general education (46 semester hours), Sport Management (47 semester hours) and a Concentration (27 semester hours). Students choose their concentration in consultation with their advisor."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Sport Management Courses",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SPM 101",
+          "title": "Introductionto Sport Management",
+          "credits": "3",
+          "coid": "20595"
+        },
+        {
+          "type": "course",
+          "code": "SPM 210",
+          "title": "Role of Sport in the Society",
+          "credits": "3",
+          "coid": "20597"
+        },
+        {
+          "type": "course",
+          "code": "SPM 203",
+          "title": "Ethics in Sport Management",
+          "credits": "3",
+          "coid": "20596"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 312",
+          "title": "Sport Psychology",
+          "credits": "3",
+          "coid": "20491"
+        },
+        {
+          "type": "course",
+          "code": "SPM 303",
+          "title": "Sport Marketing and Promotion",
+          "credits": "3",
+          "coid": "20598"
+        },
+        {
+          "type": "course",
+          "code": "SPM 305",
+          "title": "Facility Management and Design",
+          "credits": "3",
+          "coid": "20599"
+        },
+        {
+          "type": "course",
+          "code": "SPM 313",
+          "title": "Independent Research/Study in Sport Management",
+          "credits": "2",
+          "coid": "20601"
+        },
+        {
+          "type": "course",
+          "code": "SPM 310",
+          "title": "Governance in Sport",
+          "credits": "3",
+          "coid": "20600"
+        },
+        {
+          "type": "course",
+          "code": "SPM 410",
+          "title": "Diversity in Sport Management",
+          "credits": "3",
+          "coid": "20605"
+        },
+        {
+          "type": "course",
+          "code": "SPM 315",
+          "title": "Legal Aspect of Sports",
+          "credits": "3",
+          "coid": "20602"
+        },
+        {
+          "type": "course",
+          "code": "SPM 405",
+          "title": "Organization and Adm of Sports",
+          "credits": "3",
+          "coid": "20604"
+        },
+        {
+          "type": "course",
+          "code": "SPM 325",
+          "title": "Finance and Economics of Sport",
+          "credits": "3",
+          "coid": "20603"
+        },
+        {
+          "type": "course",
+          "code": "SPM 451",
+          "title": "Internship in Sport Management",
+          "credits": "12",
+          "coid": "20606"
+        }
+      ]
+    },
+    {
+      "heading": "Sample Profile",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Sample Profile"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Profile",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "19868"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "19782"
+        },
+        {
+          "type": "course",
+          "code": "SPM 101",
+          "title": "Introductionto Sport Management",
+          "credits": "3",
+          "coid": "20595"
+        },
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "19914"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "COMM 101",
+              "title": "Oral Communication",
+              "credits": "3",
+              "coid": "19595"
+            },
+            {
+              "type": "course",
+              "code": "COMM 103",
+              "title": "Public Speaking",
+              "credits": "3",
+              "coid": "19596"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Profile",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Profile",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SPM 210",
+          "title": "Role of Sport in the Society",
+          "credits": "3",
+          "coid": "20597"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "19783"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MATH 125",
+              "title": "College Algebra",
+              "credits": "3",
+              "coid": "19975"
+            },
+            {
+              "type": "course",
+              "code": "MATH 127",
+              "title": "Introduction to Mathematical Ideas",
+              "credits": "3",
+              "coid": "19973"
+            },
+            {
+              "type": "course",
+              "code": "MATH 141",
+              "title": "Precalculus I",
+              "credits": "3",
+              "coid": "19978"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "COSC 110",
+              "title": "Computer Literacy and Applications",
+              "credits": "3",
+              "coid": "19637"
+            },
+            {
+              "type": "course",
+              "code": "COSC 111",
+              "title": "Fundamentals of Computer Science and Data Concepts",
+              "credits": "3",
+              "coid": "19638"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Concentration Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Profile",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Sample Profile"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Profile",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SPM 203",
+          "title": "Ethics in Sport Management",
+          "credits": "3",
+          "coid": "20596"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "19920"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "19921"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Concentration Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "PHIL 101",
+              "title": "Introduction to Philosophy",
+              "credits": "3",
+              "coid": "20443"
+            },
+            {
+              "type": "course",
+              "code": "PHIL 103",
+              "title": "Introduction to the Principles of Reasoning",
+              "credits": "3",
+              "coid": "20444"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "ECON 211",
+          "title": "Prin of Macroeconomics",
+          "credits": "3",
+          "coid": "19726"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Profile",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Profile",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SPM 303",
+          "title": "Sport Marketing and Promotion",
+          "credits": "3",
+          "coid": "20598"
+        },
+        {
+          "type": "course",
+          "code": "SPM 305",
+          "title": "Facility Management and Design",
+          "credits": "3",
+          "coid": "20599"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 312",
+          "title": "Sport Psychology",
+          "credits": "3",
+          "coid": "20491"
+        },
+        {
+          "type": "course",
+          "code": "ECON 212",
+          "title": "Prin of Microeconomics",
+          "credits": "3",
+          "coid": "19727"
+        },
+        {
+          "type": "course",
+          "code": "ART 299",
+          "title": "Art Survey",
+          "credits": "3",
+          "coid": "19440"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Profile",
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Sample Profile"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Profile",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SPM 310",
+          "title": "Governance in Sport",
+          "credits": "3",
+          "coid": "20600"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "PSYC 101",
+              "title": "General Psychology",
+              "credits": "3",
+              "coid": "20476"
+            },
+            {
+              "type": "course",
+              "code": "SOCI 101",
+              "title": "Introduction to Sociology",
+              "credits": "3",
+              "coid": "20523"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "CHEM 107",
+              "title": "General Chemistry I",
+              "credits": "4",
+              "coid": "19580"
+            },
+            {
+              "type": "course",
+              "code": "BIOL 101",
+              "title": "Biological Science",
+              "credits": "4",
+              "coid": "19510"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Concentration Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Concentration Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Profile",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Profile",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SPM 410",
+          "title": "Diversity in Sport Management",
+          "credits": "3",
+          "coid": "20605"
+        },
+        {
+          "type": "course",
+          "code": "SPM 315",
+          "title": "Legal Aspect of Sports",
+          "credits": "3",
+          "coid": "20602"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Concentration Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Concentration Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "PHSC 100",
+              "title": "Physical Science",
+              "credits": "4",
+              "coid": "20456"
+            },
+            {
+              "type": "course",
+              "code": "PHSC 101",
+              "title": "Earth Science I",
+              "credits": "4",
+              "coid": "20458"
+            },
+            {
+              "type": "course",
+              "code": "PHYS 251",
+              "title": "Principles of Physics I",
+              "credits": "4",
+              "coid": "20462"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Profile",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Sample Profile"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Profile",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SPM 325",
+          "title": "Finance and Economics of Sport",
+          "credits": "3",
+          "coid": "20603"
+        },
+        {
+          "type": "course",
+          "code": "SPM 405",
+          "title": "Organization and Adm of Sports",
+          "credits": "3",
+          "coid": "20604"
+        },
+        {
+          "type": "course",
+          "code": "SPM 313",
+          "title": "Independent Research/Study in Sport Management",
+          "credits": "2",
+          "coid": "20601"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Concentration Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Concentration Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Concentration Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 17",
+      "level": 5,
+      "path": [
+        "Sample Profile",
+        "Senior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Profile",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SPM 451",
+          "title": "Internship in Sport Management",
+          "credits": "12",
+          "coid": "20606"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 12",
+      "level": 5,
+      "path": [
+        "Sample Profile",
+        "Senior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "title": "Chemistry Minor",
+  "degree": null,
+  "catalog_year": "2025-2026",
+  "catoid": 29,
+  "poid": 3358,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=29&poid=3358&returnto=2081",
+  "scraped_at": "2026-12-18T21:09:50Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality."
+  ],
+  "courses": [
+    "CHEM 107",
+    "CHEM 108",
+    "CHEM 201",
+    "CHEM 202",
+    "CHEM 301",
+    "CHEM 302",
+    "CHEM 305",
+    "CHEM 311",
+    "CHEM 401",
+    "CHEM 402",
+    "CHEM 406",
+    "CHEM 410",
+    "CHEM 412",
+    "CHEM 464"
+  ],
+  "sections": [
+    {
+      "heading": "Core Courses (One course must be taken)",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CHEM 107",
+          "title": "General Chemistry I",
+          "credits": "4",
+          "coid": "45117"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 108",
+          "title": "General Chemistry II",
+          "credits": "4",
+          "coid": "45118"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 201",
+          "title": "Organic Chemistry I",
+          "credits": "4",
+          "coid": "45119"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 202",
+          "title": "Organic Chemistry II",
+          "credits": "4",
+          "coid": "45120"
+        }
+      ]
+    },
+    {
+      "heading": "Additional Courses (Select 15 Credits)",
+      "level": 2,
+      "path": [],
+      "credits": "15",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CHEM 301",
+          "title": "Quantitative Analysis",
+          "credits": "3",
+          "coid": "45121"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 302",
+          "title": "Instrumental Analysis",
+          "credits": "4",
+          "coid": "45122"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 305",
+          "title": "Inorganic Chemistry",
+          "credits": "4",
+          "coid": "46359"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 311",
+          "title": "Quantitative Anal",
+          "credits": "2",
+          "coid": "45124"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 401",
+          "title": "Physical Chemistry I",
+          "credits": "3",
+          "coid": "45126"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 402",
+          "title": "Physical Chemistry II",
+          "credits": "3",
+          "coid": "45127"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 406",
+          "title": "Research in Chemistry",
+          "credits": "1-3",
+          "coid": "45129"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 410",
+          "title": "Physical Chemistry I",
+          "credits": "2",
+          "coid": "45130"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 412",
+          "title": "Biochemistry II",
+          "credits": "3",
+          "coid": "45131"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 464",
+          "title": "Biochemistry Laboratory",
+          "credits": "1",
+          "coid": "46275"
+        }
+      ]
+    }
+  ]
+}

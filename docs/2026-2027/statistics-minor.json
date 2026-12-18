@@ -1,0 +1,118 @@
+{
+  "title": "Statistics Minor",
+  "degree": null,
+  "catalog_year": "2026-2027",
+  "catoid": 35,
+  "poid": 4086,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=35&poid=4086&returnto=2417",
+  "scraped_at": "2026-12-18T21:17:48Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality."
+  ],
+  "courses": [
+    "COSC 208",
+    "CTEC 128",
+    "CTEC 298",
+    "DANL 480",
+    "ECON 351",
+    "ECON 483",
+    "MATH 232",
+    "MATH 342",
+    "MATH 344",
+    "MATH 440"
+  ],
+  "sections": [
+    {
+      "heading": "Core Courses (10 Semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "10",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 232",
+          "title": "Multivariable Calculus",
+          "credits": "4",
+          "coid": "54430"
+        },
+        {
+          "type": "course",
+          "code": "MATH 342",
+          "title": "Mathematical Probability",
+          "credits": "3",
+          "coid": "54438"
+        },
+        {
+          "type": "course",
+          "code": "MATH 344",
+          "title": "Math Statistics",
+          "credits": "3",
+          "coid": "54439"
+        }
+      ]
+    },
+    {
+      "heading": "Electives (9-10 Semester hours) - Choose three from below:",
+      "level": 2,
+      "path": [],
+      "credits": "9-10",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 440",
+          "title": "Introductionto Optimization Theory",
+          "credits": "3",
+          "coid": "54449"
+        },
+        {
+          "type": "course",
+          "code": "ECON 351",
+          "title": "Bus/Econ Stat I",
+          "credits": "3",
+          "coid": "54180"
+        },
+        {
+          "type": "course",
+          "code": "ECON 483",
+          "title": "Quantitative Methods Dm",
+          "credits": "3",
+          "coid": "54191"
+        },
+        {
+          "type": "course",
+          "code": "COSC 208",
+          "title": "Discrete Structures",
+          "credits": "3",
+          "coid": "54087"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 128",
+          "title": "Discrete Structures using Big Data",
+          "credits": "3",
+          "coid": "55280"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 298",
+          "title": "Symbolic Computation using Big Data",
+          "credits": "3",
+          "coid": "54135"
+        },
+        {
+          "type": "course",
+          "code": "DANL 480",
+          "title": "Big Data Analytics",
+          "credits": "3",
+          "coid": "55309"
+        }
+      ]
+    }
+  ]
+}

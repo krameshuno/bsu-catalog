@@ -1,0 +1,75 @@
+{
+  "title": "English to Speakers of Other Languages (ESOL) Certificate Program",
+  "degree": null,
+  "catalog_year": "2026-2027",
+  "catoid": 35,
+  "poid": 4097,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=35&poid=4097&returnto=2417",
+  "scraped_at": "2026-12-18T21:18:49Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Demonstrate how a wide range of curricular materials and instructional strategies can be used with linguistically diverse learners at different stages of reading and writing development.",
+    "Identify effective strategies, appropriate materials, and useful resources to plan lessons and support instruction in ESOL and mainstream classroom settings.",
+    "Develop practices to identify the characteristics of individual students (e.g., interests, motivations, strengths, needs) and their families (e.g., language use, home literacy practices) to inform instruction.",
+    "Plan and devise instruction that integrates content-area reading, writing, listening and speaking skills for English language learners at different ages and ability levels.",
+    "Construct valid, reliable and appropriate language assessment measures for English language learners of different language abilities.",
+    "Evaluate the emerging uses of technology in language teaching/learning and ways it can be used to foster student learning."
+  ],
+  "courses": [
+    "ESOL 308",
+    "ESOL 317",
+    "ESOL 322",
+    "ESOL 343",
+    "ESOL 356"
+  ],
+  "sections": [
+    {
+      "heading": "Required Courses for ESOL Certificate",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Completion of the ESOL Certificate Program requires fifteen semester hours of credit. Courses for this program are only offered over the summer. Following completion of the program, a workshop will be provided to support candidates in taking the ESOL Praxis test. The following 3-credit courses are offered through an online synchronous format that provides an interactive classroom environment to discuss, practice, and analyze specific concepts and practices:"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "ESOL 308",
+          "title": "Understanding the Language of English Learners",
+          "credits": "3",
+          "coid": "55483"
+        },
+        {
+          "type": "course",
+          "code": "ESOL 317",
+          "title": "Theories & Principles in Teaching English Language Learners",
+          "credits": "3",
+          "coid": "55484"
+        },
+        {
+          "type": "course",
+          "code": "ESOL 322",
+          "title": "Teaching in Culturally & Linguistically Diverse Classrooms",
+          "credits": "3",
+          "coid": "55485"
+        },
+        {
+          "type": "course",
+          "code": "ESOL 343",
+          "title": "Methods and Materials for ESOL teachers",
+          "credits": "3",
+          "coid": "55486"
+        },
+        {
+          "type": "course",
+          "code": "ESOL 356",
+          "title": "Assessing English Language Learners",
+          "credits": "3",
+          "coid": "55487"
+        }
+      ]
+    }
+  ]
+}

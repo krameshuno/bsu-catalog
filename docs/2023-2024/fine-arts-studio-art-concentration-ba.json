@@ -1,0 +1,1283 @@
+{
+  "title": "Fine Arts - Studio Art Concentration, BA",
+  "degree": "BA",
+  "catalog_year": "2023-2024",
+  "catoid": 20,
+  "poid": 1898,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=20&poid=1898&returnto=1430",
+  "scraped_at": "2026-12-18T20:59:31Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Students are expected to participate in DFPA, Studio Art and/or VCDMA (campus) related activities including theatrical/musical/dance performances, lectures, film screenings, exhibitions, workshops, conferences, recitals, etc. as well as off-campus events such as field trips, conferences, studio/museums/gallery visits, and more, that further enrich the academic and artistic experience.",
+    "TRANSFER STUDENTS",
+    "Transfer students must submit a portfolio during their first semester in the program, for review by the Studio Art coordinator/advisor for review. Students who transfer in with 12 credit hours or more are not required to take Freshman Seminar.",
+    "ART CONCENTRATION MINOR",
+    "Students may minor in Studio Art, or Museum Studies and Visual Culture by consulting with the Studio Art advisor/coordinator.",
+    "A minor in Studio Art consists of 21 CREDIT hours; six (6 studio and 1 art history course). Classes normally consist of foundation and introductory courses and one or more advanced courses. See below for the requirements for Museum Studies and Visual Culture."
+  ],
+  "courses": [
+    "ART 101",
+    "ART 102",
+    "ART 110",
+    "ART 111",
+    "ART 200",
+    "ART 250",
+    "ART 301",
+    "ART 302",
+    "ART 312",
+    "ART 320",
+    "ART 402",
+    "ART 404",
+    "ART 405",
+    "ART 412",
+    "ART 491",
+    "ART 498",
+    "COSC 110",
+    "COSC 111",
+    "COSC 112",
+    "COSC 113",
+    "CTEC 111",
+    "ENGL 101",
+    "ENGL 102",
+    "FREN 101",
+    "FREN 102",
+    "FREN 201",
+    "FREN 202",
+    "FRSE 101",
+    "HEED 102",
+    "HEED 200",
+    "HIST 114",
+    "HIST 115",
+    "IDIS 210",
+    "MATH 125",
+    "MATH 127",
+    "MUSC 302",
+    "MUSC 345",
+    "SPAN 101",
+    "SPAN 201",
+    "SPAN 202",
+    "THEA 100",
+    "THEA 105",
+    "THEA 215",
+    "THEA 221",
+    "THEA 331",
+    "VCDM 230",
+    "VCDM 231",
+    "VCDM 408",
+    "VCDM 470"
+  ],
+  "sections": [
+    {
+      "heading": "General Education and Institutional Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "English Composition (6 semester hours) ENGL 101 - Expository Writing 3 Credits ENGL 102 - Argument and Research 3 Credits Art and Humanities (6 semester hours) Arts and Humanities Elective (ART 101) 3 Credits Arts and Humanities Elective (non-art humanities course) 3 Credits Social and Behavioral Sciences (6 semester hours) HIST 114 - African American History to 1865 3 Credits or HIST 115 - African American History Since 1865 3 Credits Social/Behavioral Elective 3 Credits Science (7-8 semester hours; at least one of which shall be a laboratory course) Science Elective 3 Credits Science Elective w/laboratory course 4 Credits Mathematics (3 semester hours) MATH 125 - College Algebra 3 Credits or MATH 127 - Introduction to Mathematical Ideas 3 Credits or other approved course above Math 99 Technology (3 semester hours) COSC 110 - Computer Literacy and Applications 3 Credits or COSC 111 - Fundamentals of Computer Science and Data Concepts 3 Credits or COSC 112 - Computer Science I 4 Credits or COSC 113 - Computer Science II 4 Credits or CTEC 111 - Cybersecurity for All 3 Credits Health and Wellness (3 semester hours) HEED 102 - Life and Health 3 Credits or HEED 200 - Fundamentals of Sex Education 3 Credits or IDIS 210 - Women’s Health Issues 3 Credits Freshman Seminar (3 semester hours) FRSE 101 - Freshman Seminar 3 Credits Substitute course if transferring more than 12 credits Free General Education Electives (9 semester Hours) Selected courses chosen from any category within the General Education Course List (100-200 level). See advisor and refer to catalog for approved courses. Note: Total General Education Requirements: 46-48 semester hours Fine Arts, BA: Foreign Language Requirement (4 courses, 12 credit hours) SPAN or FREN 101,102,201,202 Usually Spanish or French, can include Sign Language and other languages when offered. All Fine Arts, Theatre Arts and VCDMA majors in the DFPA must pass all major courses (ART, ENGL, VCDM, THEA, COMM, MGMT, MKTG, MUSC & THEA as applicable) w/grade of “C” or better; maintain a 2.0 GPA in major. *Transfer students bringing in 12 credits or more can substitute the Freshman Seminar requirement with another (3) credit course not being used."
+      ],
+      "items": []
+    },
+    {
+      "heading": "English Composition (6 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "28125"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "28126"
+        }
+      ]
+    },
+    {
+      "heading": "Art and Humanities (6 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "Arts and Humanities Elective (ART 101) 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Arts and Humanities Elective (non-art humanities course) 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Social and Behavioral Sciences (6 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "28263"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "28264"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "Social/Behavioral Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Science (7-8 semester hours; at least one of which shall be a laboratory course)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "7-8",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "Science Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Science Elective w/laboratory course 4 Credits",
+          "credits": "4"
+        }
+      ]
+    },
+    {
+      "heading": "Mathematics (3 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MATH 125",
+              "title": "College Algebra",
+              "credits": "3",
+              "coid": "28317"
+            },
+            {
+              "type": "course",
+              "code": "MATH 127",
+              "title": "Introduction to Mathematical Ideas",
+              "credits": "3",
+              "coid": "28315"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "text": "other approved course above Math 99"
+        }
+      ]
+    },
+    {
+      "heading": "Technology (3 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "COSC 110",
+              "title": "Computer Literacy and Applications",
+              "credits": "3",
+              "coid": "27980"
+            },
+            {
+              "type": "course",
+              "code": "COSC 111",
+              "title": "Fundamentals of Computer Science and Data Concepts",
+              "credits": "3",
+              "coid": "27981"
+            },
+            {
+              "type": "course",
+              "code": "COSC 112",
+              "title": "Computer Science I",
+              "credits": "4",
+              "coid": "27982"
+            },
+            {
+              "type": "course",
+              "code": "COSC 113",
+              "title": "Computer Science II",
+              "credits": "4",
+              "coid": "27983"
+            },
+            {
+              "type": "course",
+              "code": "CTEC 111",
+              "title": "Cybersecurity for All",
+              "credits": "3",
+              "coid": "29174"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Health and Wellness (3 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HEED 102",
+              "title": "Life and Health",
+              "credits": "3",
+              "coid": "28257"
+            },
+            {
+              "type": "course",
+              "code": "HEED 200",
+              "title": "Fundamentals of Sex Education",
+              "credits": "3",
+              "coid": "28258"
+            },
+            {
+              "type": "course",
+              "code": "IDIS 210",
+              "title": "Women’s Health Issues",
+              "credits": "3",
+              "coid": "28747"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Freshman Seminar (3 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "28211"
+        },
+        {
+          "type": "placeholder",
+          "text": "Substitute course if transferring more than 12 credits",
+          "credits": "12"
+        }
+      ]
+    },
+    {
+      "heading": "Free General Education Electives (9 semester Hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "9",
+      "sample_plan": false,
+      "notes": [
+        "Selected courses chosen from any category within the General Education Course List (100-200 level). See advisor and refer to catalog for approved courses."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Note:",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Fine Arts, BA: Foreign Language Requirement (4 courses, 12 credit hours) SPAN or FREN 101,102,201,202 Usually Spanish or French, can include Sign Language and other languages when offered. All Fine Arts, Theatre Arts and VCDMA majors in the DFPA must pass all major courses (ART, ENGL, VCDM, THEA, COMM, MGMT, MKTG, MUSC & THEA as applicable) w/grade of “C” or better; maintain a 2.0 GPA in major.",
+        "*Transfer students bringing in 12 credits or more can substitute the Freshman Seminar requirement with another (3) credit course not being used."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Language Requirements for the B.A. Degree* (12 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "12",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "note",
+          "text": "Note: *The language requirement is for BA majors only. Students must pursue 12 hours in either French or Spanish"
+        },
+        {
+          "type": "course",
+          "code": "FREN 101",
+          "title": "First-Year French I",
+          "credits": "3",
+          "coid": "28197"
+        },
+        {
+          "type": "course",
+          "code": "FREN 102",
+          "title": "First-Year French II",
+          "credits": "3",
+          "coid": "28198"
+        },
+        {
+          "type": "course",
+          "code": "FREN 201",
+          "title": "Second -Year French I",
+          "credits": "3",
+          "coid": "28199"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "FREN 202",
+              "title": "Second-Year French II",
+              "credits": "3",
+              "coid": "28200"
+            },
+            {
+              "type": "course",
+              "code": "SPAN 101",
+              "title": "First-Year Spanish I",
+              "credits": "3",
+              "coid": "28910"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "SPAN 201",
+          "title": "Second-Year Spanish I",
+          "credits": "3",
+          "coid": "28912"
+        },
+        {
+          "type": "course",
+          "code": "SPAN 202",
+          "title": "Second-Year Spanish II",
+          "credits": "3",
+          "coid": "28913"
+        },
+        {
+          "type": "note",
+          "text": "Students are encouraged to take SUMMER courses and attend MINI-SEMESTER in order to have a manageable semester load and still graduate in four years. Note: The Department reserves the right to specify suitable general education courses for its majors, in keeping with COMAR."
+        }
+      ]
+    },
+    {
+      "heading": "Fine Arts Core Requirements (18 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "18",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "note",
+          "text": "Two ART courses required"
+        },
+        {
+          "type": "course",
+          "code": "ART 102",
+          "title": "3D Design",
+          "credits": "3",
+          "coid": "27770"
+        },
+        {
+          "type": "course",
+          "code": "ART 405",
+          "title": "African American Art History",
+          "credits": "3",
+          "coid": "27803"
+        },
+        {
+          "type": "note",
+          "text": "Two MUSC courses (by advisement)"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 302",
+          "title": "Introduction to Music",
+          "credits": "3",
+          "coid": "28724"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 345",
+          "title": "Black American Music",
+          "credits": "3",
+          "coid": "28730"
+        },
+        {
+          "type": "note",
+          "text": "Two THEA courses (by advisement)"
+        },
+        {
+          "type": "course",
+          "code": "THEA 100",
+          "title": "Acting (For Non Majors)",
+          "credits": "3",
+          "coid": "28949"
+        },
+        {
+          "type": "course",
+          "code": "THEA 105",
+          "title": "Introduction to Theatre",
+          "credits": "3",
+          "coid": "28953"
+        },
+        {
+          "type": "course",
+          "code": "THEA 221",
+          "title": "Stagecraft I",
+          "credits": "3",
+          "coid": "28966"
+        },
+        {
+          "type": "course",
+          "code": "THEA 331",
+          "title": "Stage Make-Up",
+          "credits": "3",
+          "coid": "28987"
+        },
+        {
+          "type": "course",
+          "code": "THEA 215",
+          "title": "Survey of Theatrical Music",
+          "credits": "3",
+          "coid": "28965"
+        }
+      ]
+    },
+    {
+      "heading": "Art Course Scheme",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Art History Requirements (9 semester hours)",
+      "level": 3,
+      "path": [
+        "Art Course Scheme"
+      ],
+      "credits": "9",
+      "sample_plan": false,
+      "notes": [
+        "History Electives (choose three of the following by advisement)",
+        "Note: Students majoring in Studio Art cannot use ART 299 - Art Survey as an art history course towards this requirement."
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "ART 200",
+          "title": "African Art: Past and Present",
+          "credits": "3",
+          "coid": "29013"
+        },
+        {
+          "type": "course",
+          "code": "Art 253 - History of Photography",
+          "title": "",
+          "credits": "3",
+          "coid": "29111"
+        },
+        {
+          "type": "course",
+          "code": "ART 301",
+          "title": "Art History I (Prehistoric through Gothic)",
+          "credits": "3",
+          "coid": "27786"
+        },
+        {
+          "type": "course",
+          "code": "ART 302",
+          "title": "Art History II (Renaissance Through Romantic)",
+          "credits": "3",
+          "coid": "27787"
+        },
+        {
+          "type": "course",
+          "code": "ART 402",
+          "title": "Special Topics: Art History/Theory",
+          "credits": "3",
+          "coid": "27801"
+        },
+        {
+          "type": "course",
+          "code": "ART 404",
+          "title": "History of Modern Art",
+          "credits": "3",
+          "coid": "27802"
+        },
+        {
+          "type": "course",
+          "code": "ART 405",
+          "title": "African American Art History",
+          "credits": "3",
+          "coid": "27803"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 408",
+          "title": "Visual Culture",
+          "credits": "3",
+          "coid": "27804"
+        }
+      ]
+    },
+    {
+      "heading": "Art Foundation Requirements (12 semester hours)",
+      "level": 3,
+      "path": [
+        "Art Course Scheme"
+      ],
+      "credits": "12",
+      "sample_plan": false,
+      "notes": [
+        "Students are required to take the art foundation courses as a prerequisite to taking all other art courses."
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "ART 101",
+          "title": "2D Design",
+          "credits": "3",
+          "coid": "27769"
+        },
+        {
+          "type": "course",
+          "code": "ART 102",
+          "title": "3D Design",
+          "credits": "3",
+          "coid": "27770"
+        },
+        {
+          "type": "course",
+          "code": "ART 110",
+          "title": "Introduction to Drawing",
+          "credits": "3",
+          "coid": "27772"
+        },
+        {
+          "type": "course",
+          "code": "ART 111",
+          "title": "Life Drawing",
+          "credits": "3",
+          "coid": "27773"
+        },
+        {
+          "type": "course",
+          "code": "ART 250",
+          "title": "Photography I",
+          "credits": "3",
+          "coid": "27781"
+        },
+        {
+          "type": "course",
+          "code": "ART 320",
+          "title": "Introduction to Painting",
+          "credits": "3",
+          "coid": "27790"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 230",
+          "title": "Introduction to Computer Graphics",
+          "credits": "3",
+          "coid": "27779"
+        }
+      ]
+    },
+    {
+      "heading": "Art Studio Requirements (21 semester hours)",
+      "level": 3,
+      "path": [
+        "Art Course Scheme"
+      ],
+      "credits": "21",
+      "sample_plan": false,
+      "notes": [
+        "Students must take ART 312 and ART 412 plus five studio courses by advisement related to one of the following tracks: 2D, 3D, Integrated Studios, and Photography. See the list below of tracks and their related courses."
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "ART 312",
+          "title": "Directed Project 1",
+          "credits": "3",
+          "coid": "29083"
+        },
+        {
+          "type": "course",
+          "code": "ART 412",
+          "title": "Directed Project II",
+          "credits": "3",
+          "coid": "29088"
+        },
+        {
+          "type": "placeholder",
+          "text": "Art Professional Development Requirements (7 semester hours)",
+          "credits": "7"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 231",
+          "title": "Visual Literacy: Elements of Design, Color, and Typography",
+          "credits": "3",
+          "coid": "27780"
+        },
+        {
+          "type": "course",
+          "code": "ART 491",
+          "title": "Internship in Art and Visual Communication",
+          "credits": "1",
+          "coid": "27808"
+        },
+        {
+          "type": "course",
+          "code": "ART 498",
+          "title": "Senior Exhibition and Thesis",
+          "credits": "3",
+          "coid": "27810"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 470",
+          "title": "Self Promotion and Marketing for the Arts",
+          "credits": "3",
+          "coid": "27805"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 3,
+      "path": [
+        "Art Course Scheme"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "**Minimum 20 approved works and final artwork and portfolio must be submitted one semester prior to taking ART 498; Studio Art advisor and Studio faculty must approve all senior thesis artwork and portfolios. Faculty reserves the right to retain samples and images of student work for online galleries, marketing and promotion materials."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Total Fine Arts- Studio Arts Requirements: 79 semester hours",
+      "level": 2,
+      "path": [],
+      "credits": "79",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Art (Studio) Concentration Sample Profile",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Art (Studio) Concentration Sample Profile"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Art (Studio) Concentration Sample Profile",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ART 101",
+          "title": "2D Design",
+          "credits": "3",
+          "coid": "27769"
+        },
+        {
+          "type": "course",
+          "code": "ART 110",
+          "title": "Introduction to Drawing",
+          "credits": "3",
+          "coid": "27772"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "28125"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "28211"
+        },
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "28257"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Art (Studio) Concentration Sample Profile",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Art (Studio) Concentration Sample Profile",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ART 102",
+          "title": "3D Design",
+          "credits": "3",
+          "coid": "27770"
+        },
+        {
+          "type": "course",
+          "code": "ART 111",
+          "title": "Life Drawing",
+          "credits": "3",
+          "coid": "27773"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "28126"
+        },
+        {
+          "type": "course",
+          "code": "COSC 110",
+          "title": "Computer Literacy and Applications",
+          "credits": "3",
+          "coid": "27980"
+        },
+        {
+          "type": "placeholder",
+          "text": "Gen Ed Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Art (Studio) Concentration Sample Profile",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Art (Studio) Concentration Sample Profile"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Art (Studio) Concentration Sample Profile",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "ART Track Course 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "ART 405",
+          "title": "African American Art History",
+          "credits": "3",
+          "coid": "27803"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "28263"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "28264"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "Foreign Language 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSC or THEA Course 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 230",
+          "title": "Introduction to Computer Graphics",
+          "credits": "3",
+          "coid": "27779"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 18",
+      "level": 5,
+      "path": [
+        "Art (Studio) Concentration Sample Profile",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Art (Studio) Concentration Sample Profile",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ART 250",
+          "title": "Photography I",
+          "credits": "3",
+          "coid": "27781"
+        },
+        {
+          "type": "placeholder",
+          "text": "ART Track Course 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "27938"
+        },
+        {
+          "type": "placeholder",
+          "text": "Foreign Language 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Science Elective 4 Credits",
+          "credits": "4"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Art (Studio) Concentration Sample Profile",
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Art (Studio) Concentration Sample Profile"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Art (Studio) Concentration Sample Profile",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ART 312",
+          "title": "Directed Project 1",
+          "credits": "3",
+          "coid": "29083"
+        },
+        {
+          "type": "placeholder",
+          "text": "Art History Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "ART Track Course 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Foreign Language 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MATH 125",
+              "title": "College Algebra",
+              "credits": "3",
+              "coid": "28317"
+            },
+            {
+              "type": "course",
+              "code": "MATH 127",
+              "title": "Introduction to Mathematical Ideas",
+              "credits": "3",
+              "coid": "28315"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Art (Studio) Concentration Sample Profile",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Art (Studio) Concentration Sample Profile",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "ART Track Course 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Art History Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Foreign Language 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSC or THEA Course 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Science Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Social Science Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 18",
+      "level": 5,
+      "path": [
+        "Art (Studio) Concentration Sample Profile",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Art (Studio) Concentration Sample Profile"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Art (Studio) Concentration Sample Profile",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ART 412",
+          "title": "Directed Project II",
+          "credits": "3",
+          "coid": "29088"
+        },
+        {
+          "type": "placeholder",
+          "text": "Art History Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "ART Track Course 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "ART 491",
+          "title": "Internship in Art and Visual Communication",
+          "credits": "1",
+          "coid": "27808"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSC or THEA Course 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 13",
+      "level": 5,
+      "path": [
+        "Art (Studio) Concentration Sample Profile",
+        "Senior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Art (Studio) Concentration Sample Profile",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ART 498",
+          "title": "Senior Exhibition and Thesis",
+          "credits": "3",
+          "coid": "27810"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 470",
+          "title": "Self Promotion and Marketing for the Arts",
+          "credits": "3",
+          "coid": "27805"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSC or THEA Course 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Gen Ed Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Gen Ed Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 13",
+      "level": 5,
+      "path": [
+        "Art (Studio) Concentration Sample Profile",
+        "Senior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

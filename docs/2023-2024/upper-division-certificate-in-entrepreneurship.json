@@ -1,0 +1,145 @@
+{
+  "title": "Upper Division Certificate in Entrepreneurship",
+  "degree": null,
+  "catalog_year": "2023-2024",
+  "catoid": 20,
+  "poid": 1988,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=20&poid=1988&returnto=1430",
+  "scraped_at": "2026-12-18T20:59:50Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "Entrepreneurial education is a priority across the entire campus at Bowie State University. With leadership from mentors in the Entrepreneurship Innovation Center and academic experts in the classroom, BSU has built a thriving pipeline of 21 st century business owners. By developing an entrepreneurial mindset, any student - no matter their major - can emerge as an innovator in their field. At BSU, students have two great options to supplement a bachelor’s degree and build a strong foundation for success in business development"
+  ],
+  "courses": [
+    "ENTR 101",
+    "ENTR 201",
+    "ENTR 301",
+    "ENTR 302",
+    "ENTR 303",
+    "ENTR 304",
+    "ENTR 305",
+    "ENTR 400"
+  ],
+  "sections": [
+    {
+      "heading": "Program Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Entrepreneurship Micro Credential (12 credit hours)",
+      "level": 3,
+      "path": [
+        "Program Requirements"
+      ],
+      "credits": "12",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENTR 101",
+          "title": "Introduction to Entrepreneurship: Developing the Entrepreneurship Mindset",
+          "credits": "3",
+          "coid": "29221"
+        },
+        {
+          "type": "course",
+          "code": "ENTR 201",
+          "title": "Problem Solving Using Design Thinking",
+          "credits": "3",
+          "coid": "28303"
+        },
+        {
+          "type": "course",
+          "code": "ENTR 301",
+          "title": "Commercializing Innovative Ideas",
+          "credits": "3",
+          "coid": "29222"
+        },
+        {
+          "type": "course",
+          "code": "ENTR 400",
+          "title": "New Venture Creation",
+          "credits": "3",
+          "coid": "29227"
+        }
+      ]
+    },
+    {
+      "heading": "Entrepreneurship Certificate (18 credit hours)",
+      "level": 3,
+      "path": [
+        "Program Requirements"
+      ],
+      "credits": "18",
+      "sample_plan": false,
+      "notes": [
+        "Must complete the 12 hour micro credential, plus 2 of the courses listed below."
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENTR 302",
+          "title": "Social Entrepreneurship",
+          "credits": "3",
+          "coid": "29223"
+        },
+        {
+          "type": "course",
+          "code": "ENTR 303",
+          "title": "Branding for Entrepreneurship",
+          "credits": "3",
+          "coid": "29224"
+        },
+        {
+          "type": "course",
+          "code": "ENTR 304",
+          "title": "Technology and Entrepreneurship",
+          "credits": "3",
+          "coid": "29225"
+        },
+        {
+          "type": "course",
+          "code": "ENTR 305",
+          "title": "Healthcare and Entrepreneurship",
+          "credits": "3",
+          "coid": "29226"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 3,
+      "path": [
+        "Program Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "All courses are 8 weeks and 3 credit hours each. Course descriptions are available in the University Catalog."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Questions?",
+      "level": 3,
+      "path": [
+        "Program Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Dr. Eric Bonsu Director; Entrepreneurship Academic Programs ebonsu@bowiestate.edu",
+        "International Student Contact Jerry Isaac jisaac@bowiestate.edu"
+      ],
+      "items": []
+    }
+  ]
+}

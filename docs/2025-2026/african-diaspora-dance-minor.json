@@ -1,0 +1,133 @@
+{
+  "title": "African Diaspora Dance Minor",
+  "degree": null,
+  "catalog_year": "2025-2026",
+  "catoid": 29,
+  "poid": 3517,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=29&poid=3517&returnto=2081",
+  "scraped_at": "2026-12-18T21:09:30Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "This twenty-one (21) credit-hour, stand-alone minor provides the student interested in acquiring knowledge and proficiency in performance aspects and scholarship surrounding diasporic dance, the opportunity to take courses in West African dance technique, hip hop dance technique, jazz dance technique, tap dance technique, focused hip hop studio courses, visual culture, African diaspora film history, and the sociology of hip hop culture."
+  ],
+  "courses": [
+    "HIST 260",
+    "SOCI 303",
+    "THEA 251",
+    "THEA 252",
+    "THEA 259",
+    "THEA 260",
+    "THEA 340",
+    "THEA 341",
+    "VCDM 408",
+    "VCDM 410"
+  ],
+  "sections": [
+    {
+      "heading": "African Diaspora Dance Minor",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "THEA 251",
+              "title": "Jazz Dance Technique",
+              "credits": "3",
+              "coid": "46166"
+            },
+            {
+              "type": "course",
+              "code": "THEA 252",
+              "title": "Hip Hop Dance Technique",
+              "credits": "3",
+              "coid": "46503"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "THEA 340",
+          "title": "West African Dance Technique I",
+          "credits": "3",
+          "coid": "46512"
+        },
+        {
+          "type": "course",
+          "code": "THEA 341",
+          "title": "West African Dance Technique Il",
+          "credits": "3",
+          "coid": "48031"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "THEA 259",
+              "title": "Tap Dance Technique",
+              "credits": "3",
+              "coid": "46167"
+            },
+            {
+              "type": "course",
+              "code": "THEA 260",
+              "title": "Tap Dance Technique II",
+              "credits": "3",
+              "coid": "46423"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "VCDM 408",
+              "title": "Visual Culture",
+              "credits": "3",
+              "coid": "44998"
+            },
+            {
+              "type": "course",
+              "code": "VCDM 410",
+              "title": "Hip-Hop Studio",
+              "credits": "3",
+              "coid": "46335"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "HIST 260",
+          "title": "African Diaspora History Thru Film",
+          "credits": "3",
+          "coid": "45463"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 303",
+          "title": "Sociology of Hip Hop Culture",
+          "credits": "3",
+          "coid": "46364"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 21 Credits",
+      "level": 2,
+      "path": [],
+      "credits": "21",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

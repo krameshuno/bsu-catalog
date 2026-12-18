@@ -1,0 +1,107 @@
+{
+  "title": "Upper Division Certificate in Data Analytics",
+  "degree": null,
+  "catalog_year": "2022-2023",
+  "catoid": 17,
+  "poid": 1675,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1675&returnto=1266",
+  "scraped_at": "2026-12-18T20:53:53Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "About the Program",
+    "The field of Data Analytics (DA) focuses on problem and data (big or small) understanding, identifying data, preparing data, analyzing data, interpreting results, and building models for solving problems and for decision-making purposes using methods, approaches, technologies, and tools. With advances in use of data and information technology in all sectors, competencies in data and analytics are increasingly become essential in all disciplines. The proposed Upper Division Certificate Program will focus on teaching students about data and its management as well as DA applications for problem-solving and decision-making using information technology. This Upper Division Certificate program will benefit all undergraduate students, in majors such as Finance, Economics, Marketing, Accounting, Information Systems, Mathematics, Statistics, Biology, Chemistry, Psychology, Sociology, Political Science, Education, Governments and Criminal Justice.",
+    "The UDC-DA was modeled on the National Consortium on Data Science three dimensions: data flow, data curative, and data analytics (Ahalt, 2012). The UDC-DA goals are:",
+    "The expected learning outcomes for the UDC-DA are:"
+  ],
+  "courses": [
+    "BUIS 260",
+    "BUIS 362",
+    "BUIS 462",
+    "DANL 280",
+    "DANL 340",
+    "DANL 480"
+  ],
+  "sections": [
+    {
+      "heading": "Certificate Program Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Data Analytics Upper Division Certificate is comprised of four 300 and 400 level courses covering data management and processing, data visualization and data analytics for problem solving and decision support (Table 1). This Upper Division Certificate is open to any undergraduate major at Bowie State University .",
+        "The pre-requisites needed to enter the Data Analytics Certificate program are:"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "BUIS 260",
+          "title": "Computer AppS for Business",
+          "credits": "3",
+          "coid": "23697"
+        },
+        {
+          "type": "course",
+          "code": "DANL 280",
+          "title": "Fundamentals of Data Science and Analytics",
+          "credits": "3",
+          "coid": "25005"
+        }
+      ]
+    },
+    {
+      "heading": "Core courses (12 credit hours)",
+      "level": 3,
+      "path": [
+        "Certificate Program Requirements"
+      ],
+      "credits": "12",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BUIS 362",
+          "title": "Database for Business",
+          "credits": "3",
+          "coid": "23701"
+        },
+        {
+          "type": "course",
+          "code": "DANL 340",
+          "title": "Visualization and Visual Analytics",
+          "credits": "3",
+          "coid": "25006"
+        },
+        {
+          "type": "course",
+          "code": "BUIS 462",
+          "title": "Decision Science and Analytics",
+          "credits": "3",
+          "coid": "23704"
+        },
+        {
+          "type": "course",
+          "code": "DANL 480",
+          "title": "Big Data Analytics",
+          "credits": "3",
+          "coid": "25007"
+        }
+      ]
+    },
+    {
+      "heading": "Notes",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "* BUIS 260 or equivalent course can satisfy the general education requirements for Technology.",
+        "* DANL 280 can be used to satisfy the general education requirements for free general education electives."
+      ],
+      "items": []
+    }
+  ]
+}

@@ -1,0 +1,1163 @@
+{
+  "title": "History and Government - History (Social Studies) Education Track, BS",
+  "degree": "BS",
+  "catalog_year": "2022-2023",
+  "catoid": 17,
+  "poid": 1583,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1583&returnto=1266",
+  "scraped_at": "2026-12-18T20:49:20Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "The student-educator candidate must meet criteria set by both the Maryland State Department of Education (MSDE) and the university. In terms of semester hours, the student must complete thirty-six hours in history, forty hours in professional education, and twenty-four hours in the social and behavioral sciences. The hours in history include the following: eighteen hours of history survey, fifteen hours of upper level history, and HIST 497. The thirty-three hours of survey history courses and of upper level history courses must be taken before the student takes HIST 497. All candidates in history or social studies teaching will receive a departmental evaluation with the faculty of the department whereupon a recommendation is made on the student’s ability to continue in the teacher education program."
+  ],
+  "courses": [
+    "COMM 101",
+    "ECON 211",
+    "ECON 212",
+    "EDUC 101",
+    "EDUC 201",
+    "EDUC 220",
+    "EDUC 311",
+    "EDUC 316",
+    "EDUC 402",
+    "ENGL 101",
+    "ENGL 102",
+    "FRSE 101",
+    "GEOG 101",
+    "GEOG 102",
+    "GOVT 130",
+    "GOVT 231",
+    "HEED 102",
+    "HIST 390",
+    "HIST 497",
+    "IDIS 210",
+    "MATH 130",
+    "PHIL 101",
+    "PSYC 101",
+    "SCED 305",
+    "SCED 401",
+    "SCED 450",
+    "SCED 451",
+    "SOCI 101",
+    "SPED 403"
+  ],
+  "sections": [
+    {
+      "heading": "General Education And Institutional Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "English Composition (6 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "23925"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "23926"
+        }
+      ]
+    },
+    {
+      "heading": "Arts and Humanities (6 semester hours 2 different disciplines)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PHIL 101",
+          "title": "Introduction to Philosophy",
+          "credits": "3",
+          "coid": "24585"
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "23738"
+        }
+      ]
+    },
+    {
+      "heading": "Science (Biology, Chemistry, Physics, Physical Science, 1 lab course req.)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Mathematics 116 or above (3 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Social Sciences (6 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "GOVT 130",
+          "title": "Introduction to Political Science",
+          "credits": "3",
+          "coid": "24020"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "GEOG 101",
+              "title": "Elements of Geography",
+              "credits": "3",
+              "coid": "24012"
+            },
+            {
+              "type": "course",
+              "code": "GEOG 102",
+              "title": "Elements of Geography",
+              "credits": "3",
+              "coid": "24013"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Technology (3 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "COSC ___ Computer Science Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Institutional Requirements (6 semesters hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "24011"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HEED 102",
+              "title": "Life and Health",
+              "credits": "3",
+              "coid": "24057"
+            },
+            {
+              "type": "course",
+              "code": "IDIS 210",
+              "title": "Women’s Health Issues",
+              "credits": "3",
+              "coid": "24547"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Other General (Free) Educational Electives (9 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "9",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "GOVT 231",
+          "title": "US National Government",
+          "credits": "3",
+          "coid": "24025"
+        },
+        {
+          "type": "course",
+          "code": "ECON 211",
+          "title": "Prin of Macroeconomics",
+          "credits": "3",
+          "coid": "23869"
+        },
+        {
+          "type": "course",
+          "code": "ECON 212",
+          "title": "Prin of Microeconomics",
+          "credits": "3",
+          "coid": "23870"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "See the full list of University General Education and Institutional Requirements for additional options.",
+        "Students are encouraged to take SUMMER courses and attend MINI-SEMESTER in order to have a manageable semester load.",
+        "Note: The Department reserves the right to specify suitable general education courses, in keeping with COMAR, for its majors."
+      ],
+      "items": []
+    },
+    {
+      "heading": "History Survey Courses",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Same courses & same number of hours as majors in General History Sequence"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Total: 18",
+      "level": 3,
+      "path": [
+        "History Survey Courses"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Upper Level History Courses",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Five Upper Level History Courses"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Total: 15",
+      "level": 3,
+      "path": [
+        "Upper Level History Courses"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Note:",
+      "level": 3,
+      "path": [
+        "Upper Level History Courses"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "The student must take two courses in each of two sub-fields and one course in the third sub-field. The sub-fields are the following: Africa, Europe, and the United States. To graduate, the student must have, at least, one course in each sub-field and two courses in two sub-fields. The listing of courses, according to sub-fields, is under History Concentration ."
+      ],
+      "items": []
+    },
+    {
+      "heading": "History Senior Seminar",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "HIST 497",
+          "title": "Senior Seminar I",
+          "credits": "3",
+          "coid": "24098"
+        }
+      ]
+    },
+    {
+      "heading": "Core Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Social and Behavioral Sciences",
+      "level": 3,
+      "path": [
+        "Core Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "GOVT 130",
+          "title": "Introduction to Political Science",
+          "credits": "3",
+          "coid": "24020"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 231",
+          "title": "US National Government",
+          "credits": "3",
+          "coid": "24025"
+        },
+        {
+          "type": "course",
+          "code": "GEOG 101",
+          "title": "Elements of Geography",
+          "credits": "3",
+          "coid": "24012"
+        },
+        {
+          "type": "placeholder",
+          "text": "GEOG ___ Any advanced Geography course beyond 101 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "ECON 211",
+          "title": "Prin of Macroeconomics",
+          "credits": "3",
+          "coid": "23869"
+        },
+        {
+          "type": "course",
+          "code": "ECON 212",
+          "title": "Prin of Microeconomics",
+          "credits": "3",
+          "coid": "23870"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 101",
+          "title": "Introduction to Sociology",
+          "credits": "3",
+          "coid": "24665"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 101",
+          "title": "General Psychology",
+          "credits": "3",
+          "coid": "24618"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 3,
+      "path": [
+        "Core Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "The GOVT and the GEOG courses are part of the core requirements for all departmental majors. SOCI 101 and PSYC 101 should be fulfilled as part of the university’s general education requirements for the social science electives or other general education electives."
+      ],
+      "items": []
+    },
+    {
+      "heading": "General Education And Institutional Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "The General Education and Institutional Requirements for the History and Social Studies Concentration is the same as that for the General History Concentration. See the list of General Education and Institution Requirements under the General History Concentration.",
+        "Students are encouraged to take SUMMER courses and attend MINI-SEMESTER in order to have a manageable load. Note: The Department reserves the right to specify suitable general education courses, in keeping with COMAR, for its majors."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Professional Education Requirements (37 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "37",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "EDUC 101",
+          "title": "Introductionto Education",
+          "credits": "3",
+          "coid": "23892"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 201",
+          "title": "Human Grwth and Dvmt",
+          "credits": "3",
+          "coid": "23895"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 311",
+          "title": "Managing the Diverse Clsrm",
+          "credits": "3",
+          "coid": "23903"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 316",
+          "title": "Foundations of Education",
+          "credits": "3",
+          "coid": "23907"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 402",
+          "title": "Assessment & Measurement",
+          "credits": "3",
+          "coid": "23910"
+        },
+        {
+          "type": "course",
+          "code": "SPED 403",
+          "title": "Orientation to Sped",
+          "credits": "3",
+          "coid": "24732"
+        },
+        {
+          "type": "course",
+          "code": "SCED 305",
+          "title": "Practicum III",
+          "credits": "1",
+          "coid": "24662"
+        },
+        {
+          "type": "course",
+          "code": "SCED 450",
+          "title": "Methods of Teaching Reading",
+          "credits": "3",
+          "coid": "24664"
+        },
+        {
+          "type": "course",
+          "code": "SCED 451",
+          "title": "Practical Application of Teaching Reading",
+          "credits": "3",
+          "coid": "24880"
+        },
+        {
+          "type": "course",
+          "code": "SCED 401",
+          "title": "Dir Tchng & Seminar Sced",
+          "credits": "12",
+          "coid": "24663"
+        },
+        {
+          "type": "course",
+          "code": "HIST 390",
+          "title": "Methods of Teaching History",
+          "credits": "3",
+          "coid": "24089"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 3,
+      "path": [
+        "Professional Education Requirements (37 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "The State of Maryland Requirements in Secondary School Teaching:"
+      ],
+      "items": [
+        {
+          "type": "note",
+          "text": "Bachelor’s degree in history and social studies education"
+        },
+        {
+          "type": "note",
+          "text": "For certification as a teacher in history-social studies, the following course work must be completed: Thirty-six hours of history, forty hours of professional studies, and twenty-four hours of social sciences. In addition, students must pass the following examinations: PRAXIS I and PRAXIS II, including both the pedagogy and the content areas."
+        },
+        {
+          "type": "note",
+          "text": "PRAXIS CORE - (Recommend that you take after ENGL 102 and MATH course) or use SAT/ACT scores (1100 combined math and reading, 24 composite ACT)."
+        },
+        {
+          "type": "note",
+          "text": "Admission to Teacher Education Interview - (Should interview at end of 2nd semester of sophomore year)."
+        },
+        {
+          "type": "note",
+          "text": "PRAXIS II - Must pass before Graduation"
+        },
+        {
+          "type": "note",
+          "text": "Action Research Presentation - (At completion of Student Teaching)"
+        },
+        {
+          "type": "note",
+          "text": "Portfolio Presentation - (At completion of Student Teaching)"
+        }
+      ]
+    },
+    {
+      "heading": "Praxis Core Support Electives",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "EDUC 220",
+          "title": "Test Criterion for Certification",
+          "credits": "3",
+          "coid": "23899"
+        },
+        {
+          "type": "course",
+          "code": "MATH 130",
+          "title": "Survey of Mathematical Skills for Educators",
+          "credits": null,
+          "coid": "24918"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 3,
+      "path": [
+        "Praxis Core Support Electives"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Recommended for students in need of general PRAXIS Core Support and Math support",
+        "(MATH 130 can be substituted for MATH 127)"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Sample Program",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "HIST 110",
+          "title": "World Civilization to 1500",
+          "credits": "3",
+          "coid": "24061"
+        },
+        {
+          "type": "course",
+          "code": "HIST 201",
+          "title": "United States History to 1865",
+          "credits": "3",
+          "coid": "24065"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "23925"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 101",
+          "title": "Introductionto Education",
+          "credits": "3",
+          "coid": "23892"
+        },
+        {
+          "type": "course",
+          "code": "GEOG 101",
+          "title": "Elements of Geography",
+          "credits": "3",
+          "coid": "24012"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "HIST 111",
+          "title": "World Civilization Since 1500",
+          "credits": "3",
+          "coid": "24062"
+        },
+        {
+          "type": "course",
+          "code": "HIST 201",
+          "title": "United States History to 1865",
+          "credits": "3",
+          "coid": "24065"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "23926"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 311",
+          "title": "Managing the Diverse Clsrm",
+          "credits": "3",
+          "coid": "23903"
+        },
+        {
+          "type": "placeholder",
+          "text": "GEOG ___ Any advanced GEOG course beyond 101 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "24011"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 18",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "HIST 114",
+          "title": "African American History to 1865",
+          "credits": "3",
+          "coid": "24063"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 201",
+          "title": "Human Grwth and Dvmt",
+          "credits": "3",
+          "coid": "23895"
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "23738"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 130",
+          "title": "Introduction to Political Science",
+          "credits": "3",
+          "coid": "24020"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Natural Science Elective 4 Credits",
+          "credits": "4"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "HIST 115",
+          "title": "African American History Since 1865",
+          "credits": "3",
+          "coid": "24064"
+        },
+        {
+          "type": "placeholder",
+          "text": "HIST ___ Sub-Field Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "SPED 403",
+          "title": "Orientation to Sped",
+          "credits": "3",
+          "coid": "24732"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 231",
+          "title": "US National Government",
+          "credits": "3",
+          "coid": "24025"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 101",
+          "title": "Introduction to Philosophy",
+          "credits": "3",
+          "coid": "24585"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Natural Science Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 18",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "HIST ___ Sub-Field Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 316",
+          "title": "Foundations of Education",
+          "credits": "3",
+          "coid": "23907"
+        },
+        {
+          "type": "course",
+          "code": "SCED 450",
+          "title": "Methods of Teaching Reading",
+          "credits": "3",
+          "coid": "24664"
+        },
+        {
+          "type": "course",
+          "code": "ECON 211",
+          "title": "Prin of Macroeconomics",
+          "credits": "3",
+          "coid": "23869"
+        },
+        {
+          "type": "placeholder",
+          "text": "MATH ___ Mathematics Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "HIST 390",
+          "title": "Methods of Teaching History",
+          "credits": "3",
+          "coid": "24089"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 18",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "HIST ___ Sub-Field Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "HIST ___ Sub-Field Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 402",
+          "title": "Assessment & Measurement",
+          "credits": "3",
+          "coid": "23910"
+        },
+        {
+          "type": "course",
+          "code": "ECON 212",
+          "title": "Prin of Microeconomics",
+          "credits": "3",
+          "coid": "23870"
+        },
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "24057"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HEED 200",
+              "title": "Fundamentals of Sex Education",
+              "credits": "3",
+              "coid": "24058"
+            },
+            {
+              "type": "course",
+              "code": "IDIS 210",
+              "title": "Women’s Health Issues",
+              "credits": "3",
+              "coid": "24547"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Other Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "SCED 451",
+          "title": "Practical Application of Teaching Reading",
+          "credits": "3",
+          "coid": "24880"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 18",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "HIST 497",
+          "title": "Senior Seminar I",
+          "credits": "3",
+          "coid": "24098"
+        },
+        {
+          "type": "course",
+          "code": "HIST 390",
+          "title": "Methods of Teaching History",
+          "credits": "3",
+          "coid": "24089"
+        },
+        {
+          "type": "course",
+          "code": "SCED 305",
+          "title": "Practicum III",
+          "credits": "1",
+          "coid": "24662"
+        },
+        {
+          "type": "placeholder",
+          "text": "COSC ___ Computer Science Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Other Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Other Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SCED 401",
+          "title": "Dir Tchng & Seminar Sced",
+          "credits": "12",
+          "coid": "24663"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 12",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

@@ -1,0 +1,1158 @@
+{
+  "title": "Science Education",
+  "degree": null,
+  "catalog_year": "2024-2025",
+  "catoid": 28,
+  "poid": 3239,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=28&poid=3239&returnto=2041",
+  "scraped_at": "2026-12-18T21:01:51Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "Mission Statement",
+    "The Secondary Science Education Program provides students with strong, foundational understanding of biology, chemistry, and physics principles and educational pedagogy skills. Through classroom learning, hands-on scientific research experiences, secondary school classroom internships, students will be competitive in a wide range of STEM careers including teaching science at the secondary level.",
+    "Science Education Program Goals"
+  ],
+  "courses": [
+    "BIOL 102",
+    "BIOL 103",
+    "BIOL 105",
+    "BIOL 209",
+    "BIOL 303",
+    "BIOL 309",
+    "BIOL 313",
+    "BIOL 402",
+    "BIOL 430",
+    "CHEM 107",
+    "CHEM 108",
+    "CHEM 201",
+    "CHEM 202",
+    "CHEM 302",
+    "CHEM 309",
+    "COSC 112",
+    "EDUC 101",
+    "EDUC 201",
+    "EDUC 311",
+    "EDUC 316",
+    "EDUC 402",
+    "ENGL 101",
+    "ENGL 102",
+    "FRSE 101",
+    "HEED 102",
+    "HIST 114",
+    "HIST 115",
+    "IDIS 210",
+    "MATH 142",
+    "MATH 225",
+    "MATH 226",
+    "PHYS 271",
+    "PHYS 272",
+    "PHYS 273",
+    "SCED 305",
+    "SCED 401",
+    "SCED 450",
+    "SCED 451",
+    "SPED 403"
+  ],
+  "sections": [
+    {
+      "heading": "Core Professional Requirements (37 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "37",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "EDUC 101",
+          "title": "Introductionto Education",
+          "credits": "3",
+          "coid": "43640"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 201",
+          "title": "Human Grwth and Dvmt",
+          "credits": "3",
+          "coid": "43643"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 311",
+          "title": "Managing the Diverse Clsrm",
+          "credits": "3",
+          "coid": "43651"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 316",
+          "title": "Foundations of Education",
+          "credits": "3",
+          "coid": "43655"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 402",
+          "title": "Assessment & Measurement",
+          "credits": "3",
+          "coid": "43658"
+        },
+        {
+          "type": "course",
+          "code": "SCED 305",
+          "title": "Practicum III",
+          "credits": "1",
+          "coid": "44410"
+        },
+        {
+          "type": "course",
+          "code": "SCED 401",
+          "title": "Dir Tchng & Seminar Sced",
+          "credits": "12",
+          "coid": "44411"
+        },
+        {
+          "type": "course",
+          "code": "SPED 403",
+          "title": "Orientation to Sped",
+          "credits": "3",
+          "coid": "44480"
+        },
+        {
+          "type": "course",
+          "code": "SCED 450",
+          "title": "Methods of Teaching Reading",
+          "credits": "3",
+          "coid": "44412"
+        },
+        {
+          "type": "course",
+          "code": "SCED 451",
+          "title": "Practical Application of Teaching Reading",
+          "credits": "3",
+          "coid": "44628"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 430",
+          "title": "Methods of Teaching Science in Secondary School",
+          "credits": "3",
+          "coid": "44743"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 3,
+      "path": [
+        "Core Professional Requirements (37 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "**In addition to the core professional education courses above, the Department strongly urges students enrolled in secondary education to take the above-named courses."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Major and Related Science Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Science Education Emphasis in Biology",
+      "level": 3,
+      "path": [
+        "Major and Related Science Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 102",
+          "title": "Introductory Biology",
+          "credits": "4",
+          "coid": "43402"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 103",
+          "title": "General Zoology",
+          "credits": "4",
+          "coid": "43403"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 105",
+          "title": "General Botany",
+          "credits": "4",
+          "coid": "43404"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 209",
+          "title": "General Genetics",
+          "credits": "4",
+          "coid": "43411"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 303",
+          "title": "Molecular Biology",
+          "credits": "4",
+          "coid": "43414"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 309",
+          "title": "Microbiology I",
+          "credits": "4",
+          "coid": "43416"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 313",
+          "title": "Cell Biology",
+          "credits": "4",
+          "coid": "43409"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 402",
+          "title": "General Physiology",
+          "credits": "4",
+          "coid": "43421"
+        },
+        {
+          "type": "placeholder",
+          "text": "Students must complete one 300-400 level elective with a C or better in BIOL, CHEM, MATH, PHYS, or PHSC: List all BIOL, CHEM, MATH, PHYS, and PHSC courses at 300 or above (3-4)",
+          "credits": null
+        },
+        {
+          "type": "course",
+          "code": "CHEM 309",
+          "title": "Biochemistry I",
+          "credits": "4",
+          "coid": "43477"
+        },
+        {
+          "type": "placeholder",
+          "text": "One Upper Level Science Elective 3 - 4 Credits",
+          "credits": "3-4"
+        }
+      ]
+    },
+    {
+      "heading": "Science Education Emphasis in Chemistry",
+      "level": 3,
+      "path": [
+        "Major and Related Science Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CHEM 107",
+          "title": "General Chemistry I",
+          "credits": "4",
+          "coid": "43471"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 108",
+          "title": "General Chemistry II",
+          "credits": "4",
+          "coid": "43472"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 201",
+          "title": "Organic Chemistry I",
+          "credits": "4",
+          "coid": "43473"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 202",
+          "title": "Organic Chemistry II",
+          "credits": "4",
+          "coid": "43474"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 302",
+          "title": "Instrumental Analysis",
+          "credits": "4",
+          "coid": "43476"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 102",
+          "title": "Introductory Biology",
+          "credits": "4",
+          "coid": "43402"
+        },
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "43530"
+        },
+        {
+          "type": "course",
+          "code": "MATH 225",
+          "title": "Calculus I",
+          "credits": "4",
+          "coid": "43873"
+        },
+        {
+          "type": "course",
+          "code": "MATH 226",
+          "title": "Calculus II",
+          "credits": "4",
+          "coid": "43874"
+        },
+        {
+          "type": "course",
+          "code": "PHYS 271",
+          "title": "General Physics I",
+          "credits": "4",
+          "coid": "44354"
+        },
+        {
+          "type": "course",
+          "code": "PHYS 272",
+          "title": "General Physics II",
+          "credits": "4",
+          "coid": "44355"
+        }
+      ]
+    },
+    {
+      "heading": "Science Education Emphasis in Physics",
+      "level": 3,
+      "path": [
+        "Major and Related Science Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PHYS 271",
+          "title": "General Physics I",
+          "credits": "4",
+          "coid": "44354"
+        },
+        {
+          "type": "course",
+          "code": "PHYS 272",
+          "title": "General Physics II",
+          "credits": "4",
+          "coid": "44355"
+        },
+        {
+          "type": "course",
+          "code": "PHYS 273",
+          "title": "Introductionto Physics III",
+          "credits": "5",
+          "coid": "44356"
+        },
+        {
+          "type": "placeholder",
+          "text": "PHYS ____ Physics Electives 8 credits",
+          "credits": "8"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 107",
+          "title": "General Chemistry I",
+          "credits": "4",
+          "coid": "43471"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 108",
+          "title": "General Chemistry II",
+          "credits": "4",
+          "coid": "43472"
+        },
+        {
+          "type": "course",
+          "code": "MATH 142",
+          "title": "Precalculus II",
+          "credits": "3",
+          "coid": "43869"
+        },
+        {
+          "type": "course",
+          "code": "MATH 225",
+          "title": "Calculus I",
+          "credits": "4",
+          "coid": "43873"
+        },
+        {
+          "type": "course",
+          "code": "MATH 226",
+          "title": "Calculus II",
+          "credits": "4",
+          "coid": "43874"
+        },
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "43530"
+        }
+      ]
+    },
+    {
+      "heading": "General Education And Institutional Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "See the full list of University General Education and Institutional Requirements",
+        "Institutional Requirements (6 semester hours) FRSE 101 - Freshman Seminar 3 Credits HEED 102 - Life and Health 3 Credits or IDIS 210 - Women’s Health Issues 3 Credits English Composition (6 semester hours) ENGL 101 - Expository Writing 3 Credits ENGL 102 - Argument and Research 3 Credits Arts and Humanities (6 semester hours from 2 different disciplines) ____ Arts and Humanities Electives 6 Credits Sciences (7-8 semester hours)(Satisfied through Major) ____ ____ Science Electives Mathematics (4 semester hours) MATH 225 - Calculus I 4 Credits Social Sciences (6 semester hours from 2 different disciplines) HIST 114 - African American History to 1865 3 Credits or HIST 115 - African American History Since 1865 3 Credits ____ ___ Social Sciences Elective 3 Credits Technology Issues (4 semester hours) Note: Bioinformatics, BS – This Technology requirement is FULFILLED BY MAJOR. COSC 112 - Computer Science I 4 Credits Free General Education Electives (9 semester hours) 9 Chosen based on departmental advisement. Students are encouraged to take SUMMER courses and attend MINI-SEMESTER in order to have a manageable semester load. Note: The Department reserves the right to specify suitable general education courses, in keeping with COMAR, for its majors."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Institutional Requirements (6 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "43759"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HEED 102",
+              "title": "Life and Health",
+              "credits": "3",
+              "coid": "43805"
+            },
+            {
+              "type": "course",
+              "code": "IDIS 210",
+              "title": "Women’s Health Issues",
+              "credits": "3",
+              "coid": "44295"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "English Composition (6 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "43673"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "43674"
+        }
+      ]
+    },
+    {
+      "heading": "Arts and Humanities (6 semester hours from 2 different disciplines)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ Arts and Humanities Electives 6 Credits",
+          "credits": "6"
+        }
+      ]
+    },
+    {
+      "heading": "Sciences (7-8 semester hours)(Satisfied through Major)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "7-8",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ____ Science Electives",
+          "credits": null
+        }
+      ]
+    },
+    {
+      "heading": "Mathematics (4 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "4",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 225",
+          "title": "Calculus I",
+          "credits": "4",
+          "coid": "43873"
+        }
+      ]
+    },
+    {
+      "heading": "Social Sciences (6 semester hours from 2 different disciplines)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "43811"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "43812"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Social Sciences Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Technology Issues (4 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "4",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "43530"
+        }
+      ]
+    },
+    {
+      "heading": "Free General Education Electives (9 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "9",
+      "sample_plan": false,
+      "notes": [
+        "9 Chosen based on departmental advisement. Students are encouraged to take SUMMER courses and attend MINI-SEMESTER in order to have a manageable semester load. Note: The Department reserves the right to specify suitable general education courses, in keeping with COMAR, for its majors."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Science Education Sample Curriculum:",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Science Education Sample Curriculum:"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Science Education Sample Curriculum:",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "43673"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 102",
+          "title": "Introductory Biology",
+          "credits": "4",
+          "coid": "43402"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "43759"
+        },
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "43805"
+        },
+        {
+          "type": "course",
+          "code": "MATH 141",
+          "title": "Precalculus I",
+          "credits": "3",
+          "coid": "43868"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 13 - 17",
+      "level": 5,
+      "path": [
+        "Science Education Sample Curriculum:",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Science Education Sample Curriculum:",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "43674"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 103",
+          "title": "General Zoology",
+          "credits": "4",
+          "coid": "43403"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 101",
+          "title": "Introductionto Education",
+          "credits": "3",
+          "coid": "43640"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 107",
+          "title": "General Chemistry I",
+          "credits": "4",
+          "coid": "43471"
+        },
+        {
+          "type": "placeholder",
+          "text": "Social Science Elective 4 Credits",
+          "credits": "4"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 17",
+      "level": 5,
+      "path": [
+        "Science Education Sample Curriculum:",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Science Education Sample Curriculum:"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Science Education Sample Curriculum:",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 209",
+          "title": "General Genetics",
+          "credits": "4",
+          "coid": "43411"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 108",
+          "title": "General Chemistry II",
+          "credits": "4",
+          "coid": "43472"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 201",
+          "title": "Human Grwth and Dvmt",
+          "credits": "3",
+          "coid": "43643"
+        },
+        {
+          "type": "course",
+          "code": "MATH 215",
+          "title": "Elements of Calculus",
+          "credits": "4",
+          "coid": "43872"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Science Education Sample Curriculum:",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Science Education Sample Curriculum:",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CHEM 201",
+          "title": "Organic Chemistry I",
+          "credits": "4",
+          "coid": "43473"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 105",
+          "title": "General Botany",
+          "credits": "4",
+          "coid": "43404"
+        },
+        {
+          "type": "course",
+          "code": "COMM 103",
+          "title": "Public Speaking",
+          "credits": "3",
+          "coid": "43487"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 311",
+          "title": "Managing the Diverse Clsrm",
+          "credits": "3",
+          "coid": "43651"
+        },
+        {
+          "type": "placeholder",
+          "text": "Arts & Humanities Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 17",
+      "level": 5,
+      "path": [
+        "Science Education Sample Curriculum:",
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Science Education Sample Curriculum:"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Science Education Sample Curriculum:",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "EDUC 316",
+          "title": "Foundations of Education",
+          "credits": "3",
+          "coid": "43655"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 202",
+          "title": "Organic Chemistry II",
+          "credits": "4",
+          "coid": "43474"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 309",
+          "title": "Microbiology I",
+          "credits": "4",
+          "coid": "43416"
+        },
+        {
+          "type": "course",
+          "code": "PHYS 251",
+          "title": "Principles of Physics I",
+          "credits": "4",
+          "coid": "44352"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Science Education Sample Curriculum:",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Science Education Sample Curriculum:",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CHEM 309",
+          "title": "Biochemistry I",
+          "credits": "4",
+          "coid": "43477"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 313",
+          "title": "Cell Biology",
+          "credits": "4",
+          "coid": "43409"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 402",
+          "title": "Assessment & Measurement",
+          "credits": "3",
+          "coid": "43658"
+        },
+        {
+          "type": "course",
+          "code": "SPED 403",
+          "title": "Orientation to Sped",
+          "credits": "3",
+          "coid": "44480"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "43811"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "43812"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Total: 17",
+      "level": 5,
+      "path": [
+        "Science Education Sample Curriculum:",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Science Education Sample Curriculum:"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Science Education Sample Curriculum:",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SCED 305",
+          "title": "Practicum III",
+          "credits": "1",
+          "coid": "44410"
+        },
+        {
+          "type": "course",
+          "code": "SCED 450",
+          "title": "Methods of Teaching Reading",
+          "credits": "3",
+          "coid": "44412"
+        },
+        {
+          "type": "course",
+          "code": "SCED 451",
+          "title": "Practical Application of Teaching Reading",
+          "credits": "3",
+          "coid": "44628"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 13 - 14",
+      "level": 5,
+      "path": [
+        "Science Education Sample Curriculum:",
+        "Senior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Science Education Sample Curriculum:",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SCED 401",
+          "title": "Dir Tchng & Seminar Sced",
+          "credits": "12",
+          "coid": "44411"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 12",
+      "level": 5,
+      "path": [
+        "Science Education Sample Curriculum:",
+        "Senior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Year Five (9th Semester)",
+      "level": 3,
+      "path": [
+        "Science Education Sample Curriculum:"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 303",
+          "title": "Molecular Biology",
+          "credits": "4",
+          "coid": "43414"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 402",
+          "title": "General Physiology",
+          "credits": "4",
+          "coid": "43421"
+        },
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "43530"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 12",
+      "level": 4,
+      "path": [
+        "Science Education Sample Curriculum:",
+        "Year Five (9th Semester)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

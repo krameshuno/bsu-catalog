@@ -1,0 +1,98 @@
+{
+  "title": "Spanish Language Minor",
+  "degree": null,
+  "catalog_year": "2023-2024",
+  "catoid": 20,
+  "poid": 1896,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=20&poid=1896&returnto=1430",
+  "scraped_at": "2026-12-18T20:58:53Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "A Spanish language minor may be used with any major in the University, including areas such as business, social work, psychology, education, and science. Students will gain a significant auxiliary skill with the acquisition of a foreign language. The Spanish language minor is a 21-credit-hour program offering learning experiences that prepare students to understand the language at the conversational level and to use it in a variety of settings. The Spanish language minor will prepare the Bowie graduate to move into a variety of employment areas or to continue graduate studies at schools where a foreign language is a prerequisite for admission."
+  ],
+  "courses": [
+    "SPAN 101",
+    "SPAN 102",
+    "SPAN 201",
+    "SPAN 202",
+    "SPAN 204",
+    "SPAN 301",
+    "SPAN 302",
+    "SPAN 308"
+  ],
+  "sections": [
+    {
+      "heading": "Core Requirements (21 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "21",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SPAN 101",
+          "title": "First-Year Spanish I",
+          "credits": "3",
+          "coid": "28910"
+        },
+        {
+          "type": "course",
+          "code": "SPAN 102",
+          "title": "First-Year Spanish II",
+          "credits": "3",
+          "coid": "28911"
+        },
+        {
+          "type": "course",
+          "code": "SPAN 201",
+          "title": "Second-Year Spanish I",
+          "credits": "3",
+          "coid": "28912"
+        },
+        {
+          "type": "course",
+          "code": "SPAN 202",
+          "title": "Second-Year Spanish II",
+          "credits": "3",
+          "coid": "28913"
+        },
+        {
+          "type": "course",
+          "code": "SPAN 301",
+          "title": "Conversation and Composition 1",
+          "credits": "3",
+          "coid": "28916"
+        },
+        {
+          "type": "course",
+          "code": "SPAN 302",
+          "title": "Conversation and Composition II",
+          "credits": "3",
+          "coid": "28917"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "SPAN 204",
+              "title": "Spanish Phonetics and Phonology",
+              "credits": "3",
+              "coid": "28914"
+            },
+            {
+              "type": "course",
+              "code": "SPAN 308",
+              "title": "Spanish Structure II",
+              "credits": "3",
+              "coid": "28920"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

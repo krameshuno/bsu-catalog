@@ -1,0 +1,550 @@
+{
+  "title": "Nursing - RN to BSN Nursing Program Option",
+  "degree": null,
+  "catalog_year": "2026-2027",
+  "catoid": 35,
+  "poid": 4053,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=35&poid=4053&returnto=2417",
+  "scraped_at": "2026-12-18T21:14:22Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality."
+  ],
+  "courses": [
+    "BIOL 310",
+    "BIOL 311",
+    "BIOL 312",
+    "CHEM 107",
+    "COMM 101",
+    "COMM 103",
+    "COSC 110",
+    "ENGL 101",
+    "ENGL 102",
+    "HIST 114",
+    "HIST 115",
+    "HSAM 300",
+    "IDIS 215",
+    "MATH 125",
+    "MATH 155",
+    "NURS 320",
+    "NURS 350",
+    "NURS 390",
+    "NURS 427",
+    "NURS 428",
+    "NURS 429",
+    "NURS 430",
+    "NURS 470",
+    "PHIL 103",
+    "PHSS 300",
+    "PHSS 310",
+    "PHSS 350",
+    "PHSS 420",
+    "PSYC 101",
+    "PSYC 204",
+    "SOCI 101",
+    "SOWK 300",
+    "SOWK 308",
+    "SOWK 316"
+  ],
+  "sections": [
+    {
+      "heading": "Sample RN TO BS Progression Plan",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "General Education Credits: 52",
+      "level": 3,
+      "path": [
+        "Sample RN TO BS Progression Plan"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Upon successful completion of the above General Education courses (52 credits), students will transfer to the Department of Nursing for advisement services and preparation for the RN-BSN Option."
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "54227"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "54228"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 101",
+          "title": "General Psychology",
+          "credits": "3",
+          "coid": "54920"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 101",
+          "title": "Introduction to Sociology",
+          "credits": "3",
+          "coid": "54967"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 103",
+          "title": "Introduction to the Principles of Reasoning",
+          "credits": "3",
+          "coid": "54888"
+        },
+        {
+          "type": "course",
+          "code": "MATH 125",
+          "title": "College Algebra",
+          "credits": "3",
+          "coid": "54419"
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "54040"
+        },
+        {
+          "type": "course",
+          "code": "COMM 103",
+          "title": "Public Speaking",
+          "credits": "3",
+          "coid": "54041"
+        },
+        {
+          "type": "course",
+          "code": "COSC 110",
+          "title": "Computer Literacy/Application",
+          "credits": "3",
+          "coid": "54082"
+        },
+        {
+          "type": "course",
+          "code": "IDIS 215",
+          "title": "Nutrition in Health and Disease",
+          "credits": "3",
+          "coid": "54856"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 311",
+          "title": "Hum Anat & Physlgy I",
+          "credits": "4",
+          "coid": "53972"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 312",
+          "title": "Hum. Anat. & Physiology II",
+          "credits": "4",
+          "coid": "53973"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 310",
+          "title": "Microbiology II",
+          "credits": "4",
+          "coid": "53971"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "54365"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "54366"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "CHEM 107",
+          "title": "General Chemistry I",
+          "credits": "4",
+          "coid": "54025"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MATH 155",
+              "title": "Introduction to Probability & Statistics",
+              "credits": "3",
+              "coid": "54431"
+            },
+            {
+              "type": "course",
+              "code": "PSYC 204",
+              "title": "Statistics I",
+              "credits": "3",
+              "coid": "54924"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "SOWK 300",
+          "title": "Human Behavior I",
+          "credits": "3",
+          "coid": "54992"
+        }
+      ]
+    },
+    {
+      "heading": "Course Requirements after Admission to the Nursing Program",
+      "level": 3,
+      "path": [
+        "Sample RN TO BS Progression Plan"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Semester One",
+      "level": 4,
+      "path": [
+        "Sample RN TO BS Progression Plan",
+        "Course Requirements after Admission to the Nursing Program"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "For the RN-BSN option, the duration of each NURS course is 7 weeks"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Session 1",
+      "level": 5,
+      "path": [
+        "Sample RN TO BS Progression Plan",
+        "Course Requirements after Admission to the Nursing Program",
+        "Semester One"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "NURS 350",
+          "title": "Nursing Practice: Concepts",
+          "credits": "3",
+          "coid": "54862"
+        },
+        {
+          "type": "course",
+          "code": "NURS 320",
+          "title": "Cultural Diversity and Special Populations in Health Care",
+          "credits": "3",
+          "coid": "55360"
+        }
+      ]
+    },
+    {
+      "heading": "Session 2",
+      "level": 5,
+      "path": [
+        "Sample RN TO BS Progression Plan",
+        "Course Requirements after Admission to the Nursing Program",
+        "Semester One"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "NURS 390",
+          "title": "Intro to Nursing Research",
+          "credits": "3",
+          "coid": "55362"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 13",
+      "level": 5,
+      "path": [
+        "Sample RN TO BS Progression Plan",
+        "Course Requirements after Admission to the Nursing Program",
+        "Semester One"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Semester Two",
+      "level": 4,
+      "path": [
+        "Sample RN TO BS Progression Plan",
+        "Course Requirements after Admission to the Nursing Program"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "For the RN-BSN option, the duration of each NURS course (except NURS 347) is 8 weeks"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Session 1",
+      "level": 5,
+      "path": [
+        "Sample RN TO BS Progression Plan",
+        "Course Requirements after Admission to the Nursing Program",
+        "Semester Two"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "NURS 428",
+          "title": "Nursing Health Informatics",
+          "credits": "3",
+          "coid": "55523"
+        },
+        {
+          "type": "course",
+          "code": "NURS 430",
+          "title": "Nursing Practice: Community",
+          "credits": "5",
+          "coid": "55525"
+        }
+      ]
+    },
+    {
+      "heading": "Session 2",
+      "level": 5,
+      "path": [
+        "Sample RN TO BS Progression Plan",
+        "Course Requirements after Admission to the Nursing Program",
+        "Semester Two"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "NURS 427",
+          "title": "Principles of Leadership and Managment",
+          "credits": "5",
+          "coid": "55522"
+        },
+        {
+          "type": "course",
+          "code": "NURS 429",
+          "title": "Health Policy",
+          "credits": "3",
+          "coid": "55524"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample RN TO BS Progression Plan",
+        "Course Requirements after Admission to the Nursing Program",
+        "Semester Two"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Summer",
+      "level": 4,
+      "path": [
+        "Sample RN TO BS Progression Plan",
+        "Course Requirements after Admission to the Nursing Program"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Summer 1",
+      "level": 5,
+      "path": [
+        "Sample RN TO BS Progression Plan",
+        "Course Requirements after Admission to the Nursing Program",
+        "Summer"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "NURS 470",
+          "title": "Ethics in Nursing",
+          "credits": "3",
+          "coid": "55526"
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ___Elective 3 credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Summer 2",
+      "level": 5,
+      "path": [
+        "Sample RN TO BS Progression Plan",
+        "Course Requirements after Admission to the Nursing Program",
+        "Summer"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "___ ___ Elective 3 credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 9 credits",
+      "level": 5,
+      "path": [
+        "Sample RN TO BS Progression Plan",
+        "Course Requirements after Admission to the Nursing Program",
+        "Summer"
+      ],
+      "credits": "9",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Elective Options",
+      "level": 3,
+      "path": [
+        "Sample RN TO BS Progression Plan"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "HSAM 300",
+          "title": "Quality Assessment for Health Care",
+          "credits": "3",
+          "coid": "55448"
+        },
+        {
+          "type": "course",
+          "code": "PHSS 300",
+          "title": "Health Equity and Social Justice",
+          "credits": "3",
+          "coid": "55469"
+        },
+        {
+          "type": "course",
+          "code": "PHSS 310",
+          "title": "Organization of Healthcare Facilities",
+          "credits": "3",
+          "coid": "55474"
+        },
+        {
+          "type": "course",
+          "code": "PHSS 350",
+          "title": "Public Health Perspectives",
+          "credits": "3",
+          "coid": "55468"
+        },
+        {
+          "type": "course",
+          "code": "PHSS 420",
+          "title": "Public Health Strategic Planning",
+          "credits": "3",
+          "coid": "55453"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 308",
+          "title": "Realities of Aging",
+          "credits": "3",
+          "coid": "54999"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 316",
+          "title": "Social Work and HIV/AIDS",
+          "credits": "3",
+          "coid": "55293"
+        }
+      ]
+    },
+    {
+      "heading": "Nursing Credits 39",
+      "level": 3,
+      "path": [
+        "Sample RN TO BS Progression Plan"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Maryland Nursing Articulation Model: 30",
+      "level": 3,
+      "path": [
+        "Sample RN TO BS Progression Plan"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Total Credits: 120",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

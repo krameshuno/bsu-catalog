@@ -1,0 +1,66 @@
+{
+  "title": "Sociology Minor",
+  "degree": null,
+  "catalog_year": "2020-2021",
+  "catoid": 10,
+  "poid": 812,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=10&poid=812&returnto=893",
+  "scraped_at": "2026-12-18T20:41:23Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality."
+  ],
+  "courses": [
+    "SOCI 101",
+    "SOCI 203",
+    "SOCI 310"
+  ],
+  "sections": [
+    {
+      "heading": "Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SOCI 101",
+          "title": "Introduction to Sociology",
+          "credits": "3",
+          "coid": "11757"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 203",
+          "title": "Deviant Behavior",
+          "credits": "3",
+          "coid": "11760"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 310",
+          "title": "Race/Ethnic Relations",
+          "credits": "3",
+          "coid": "11769"
+        },
+        {
+          "type": "placeholder",
+          "text": "SOCI ___ Sociology Electives 9 Credits",
+          "credits": "9"
+        }
+      ]
+    },
+    {
+      "heading": "Total Semester Hours: 18",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

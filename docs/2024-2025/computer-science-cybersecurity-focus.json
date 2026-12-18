@@ -1,0 +1,81 @@
+{
+  "title": "Computer Science - Cybersecurity Focus",
+  "degree": null,
+  "catalog_year": "2024-2025",
+  "catoid": 28,
+  "poid": 3245,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=28&poid=3245&returnto=2041",
+  "scraped_at": "2026-12-18T21:00:56Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "Bowie State University is one of the National Centers of Academic Excellence in Cyber Defense Education. The Computer Science Department is authorized to issue a certificate of completion of mandatory courses listed under the Cybersecurity Focus in the catalog. Students completing the Cybersecurity focus are required to follow the Cybersecurity Focus study plan, which includes the following courses::"
+  ],
+  "courses": [
+    "COSC 402",
+    "COSC 435",
+    "COSC 442",
+    "COSC 445",
+    "COSC 446",
+    "COSC 489"
+  ],
+  "sections": [
+    {
+      "heading": "Cybersecurity Focus",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 435",
+          "title": "Foundations of Computer and Network Security",
+          "credits": "3",
+          "coid": "43538"
+        },
+        {
+          "type": "course",
+          "code": "COSC 402",
+          "title": "Software and Operating System Security",
+          "credits": "3",
+          "coid": "43545"
+        },
+        {
+          "type": "course",
+          "code": "COSC 489",
+          "title": "Ethical Hacking",
+          "credits": "3",
+          "coid": "44786"
+        },
+        {
+          "type": "note",
+          "text": "AND one of the following:"
+        },
+        {
+          "type": "course",
+          "code": "COSC 446",
+          "title": "Incident Response and Digital Forensics",
+          "credits": "3",
+          "coid": "44759"
+        },
+        {
+          "type": "course",
+          "code": "COSC 445",
+          "title": "Fundamentals of Cryptography and Applications",
+          "credits": "3",
+          "coid": "43552"
+        },
+        {
+          "type": "course",
+          "code": "COSC 442",
+          "title": "Cybersecurity and Society",
+          "credits": "3",
+          "coid": "44789"
+        }
+      ]
+    }
+  ]
+}

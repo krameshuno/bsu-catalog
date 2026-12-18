@@ -1,0 +1,1241 @@
+{
+  "title": "Computer Technology, BS",
+  "degree": "BS",
+  "catalog_year": "2026-2027",
+  "catoid": 35,
+  "poid": 3991,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=35&poid=3991&returnto=2417",
+  "scraped_at": "2026-12-18T21:13:42Z",
+  "parser_version": 1,
+  "total_credits": 120,
+  "description": [
+    "1. Analyze a complex computing problem and to apply principles of computing and other relevant disciplines to identify solutions.",
+    "2. Design, implement, and evaluate a computing-based solution to meet a given set of computing requirements in the context of the program’s discipline.",
+    "3. Communicate effectively in a variety of professional contexts.",
+    "4. Recognize professional responsibilities and make informed judgments in computing practice based on legal and ethical principles.",
+    "5. Function effectively as a member or leader of a team engaged in activities appropriate to the program’s discipline.",
+    "6. Apply security principles and practices to maintain operations in the presence of risks and threats."
+  ],
+  "courses": [
+    "BIOL 311",
+    "BIOL 312",
+    "COMM 101",
+    "CTEC 114",
+    "CTEC 120",
+    "CTEC 125",
+    "CTEC 128",
+    "CTEC 214",
+    "CTEC 220",
+    "CTEC 222",
+    "CTEC 226",
+    "CTEC 230",
+    "CTEC 293",
+    "CTEC 294",
+    "CTEC 298",
+    "CTEC 300",
+    "CTEC 302",
+    "CTEC 305",
+    "CTEC 324",
+    "CTEC 335",
+    "CTEC 345",
+    "CTEC 350",
+    "CTEC 402",
+    "CTEC 405",
+    "CTEC 410",
+    "CTEC 415",
+    "CTEC 424",
+    "CTEC 425",
+    "CTEC 426",
+    "CTEC 435",
+    "CTEC 445",
+    "CTEC 450",
+    "CTEC 465",
+    "CTEC 475",
+    "CTEC 477",
+    "ENGL 101",
+    "ENGL 102",
+    "ENGL 362",
+    "FRSE 101",
+    "HEED 102",
+    "HEED 200",
+    "HIST 114",
+    "HIST 115",
+    "IDIS 210",
+    "IDIS 240",
+    "MATH 155",
+    "MATH 215"
+  ],
+  "sections": [
+    {
+      "heading": "Degree Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "I. Computer Technology Courses (44 semester hours)",
+      "level": 3,
+      "path": [
+        "Degree Requirements"
+      ],
+      "credits": "44",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CTEC 114",
+          "title": "Computing Tools and Environments",
+          "credits": "3",
+          "coid": "54126"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 128",
+          "title": "Discrete Structures using Big Data",
+          "credits": "3",
+          "coid": "55280"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 214",
+          "title": "Client Operating Systems",
+          "credits": "4",
+          "coid": "54128"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 222",
+          "title": "Linux Operating System",
+          "credits": "3",
+          "coid": "54129"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 226",
+          "title": "Introduction to Database Development",
+          "credits": "3",
+          "coid": "54131"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 230",
+          "title": "Application of Data Structures",
+          "credits": "4",
+          "coid": "55279"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 294",
+          "title": "PC Architectures",
+          "credits": "3",
+          "coid": "54134"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 302",
+          "title": "Computer Networking",
+          "credits": "3",
+          "coid": "54137"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 305",
+          "title": "Server Administration I",
+          "credits": "3",
+          "coid": "54138"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 345",
+          "title": "Foundations of Computer and Network Security",
+          "credits": "3",
+          "coid": "54144"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 350",
+          "title": "Principles and Methods of Intrusion Detection and Prevention",
+          "credits": "3",
+          "coid": "54145"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 402",
+          "title": "Software and Operating System Security",
+          "credits": "3",
+          "coid": "54148"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 445",
+          "title": "Fundamentals of Cryptography and Applications",
+          "credits": "3",
+          "coid": "54157"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 450",
+          "title": "Case Studies in Computer Security",
+          "credits": "3",
+          "coid": "55204"
+        }
+      ]
+    },
+    {
+      "heading": "II. CTEC Program Tracks (12-15 semester hours)",
+      "level": 3,
+      "path": [
+        "Degree Requirements"
+      ],
+      "credits": "12-15",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "A. Network Enterprise Infrastructure Track",
+      "level": 4,
+      "path": [
+        "Degree Requirements",
+        "II. CTEC Program Tracks (12-15 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CTEC 335",
+          "title": "Network Protocols (TCP/IP)",
+          "credits": "3",
+          "coid": "54141"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 405",
+          "title": "Server Administration II",
+          "credits": "3",
+          "coid": "54149"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 410",
+          "title": "Internet Technology",
+          "credits": "3",
+          "coid": "54150"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 435",
+          "title": "Linux System Administration",
+          "credits": "3",
+          "coid": "54155"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 475",
+          "title": "Cloud Computing",
+          "credits": "3",
+          "coid": "55244"
+        }
+      ]
+    },
+    {
+      "heading": "B. Data Science and Database Administration Track",
+      "level": 4,
+      "path": [
+        "Degree Requirements",
+        "II. CTEC Program Tracks (12-15 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CTEC 298",
+          "title": "Symbolic Computation using Big Data",
+          "credits": "3",
+          "coid": "54135"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 300",
+          "title": "Database Architecture",
+          "credits": "3",
+          "coid": "54136"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 324",
+          "title": "Database Application Development",
+          "credits": "3",
+          "coid": "54139"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 424",
+          "title": "Database Administration",
+          "credits": "3",
+          "coid": "54152"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 426",
+          "title": "Expert Systems using Big Data",
+          "credits": "3",
+          "coid": "54154"
+        }
+      ]
+    },
+    {
+      "heading": "C. Internet Technologies Track",
+      "level": 4,
+      "path": [
+        "Degree Requirements",
+        "II. CTEC Program Tracks (12-15 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CTEC 293",
+          "title": "Edge Technology",
+          "credits": "3",
+          "coid": "54133"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 415",
+          "title": "Edge Computing",
+          "credits": "3",
+          "coid": "54151"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 425",
+          "title": "Edge to Edge Technology",
+          "credits": "3",
+          "coid": "54153"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 465",
+          "title": "On the Edge: The Internet of Things",
+          "credits": "3",
+          "coid": "55363"
+        }
+      ]
+    },
+    {
+      "heading": "D. Health Technology & Cybersecurity Track",
+      "level": 4,
+      "path": [
+        "Degree Requirements",
+        "II. CTEC Program Tracks (12-15 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 311",
+          "title": "Hum Anat & Physlgy I",
+          "credits": "4",
+          "coid": "53972"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 312",
+          "title": "Hum. Anat. & Physiology II",
+          "credits": "4",
+          "coid": "53973"
+        },
+        {
+          "type": "course",
+          "code": "IDIS 240",
+          "title": "Medical Terminology",
+          "credits": "3",
+          "coid": "55347"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 477",
+          "title": "Computer and Network Digital Forensics",
+          "credits": "3",
+          "coid": "55346"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 300",
+          "title": "Database Architecture",
+          "credits": "3",
+          "coid": "54136"
+        }
+      ]
+    },
+    {
+      "heading": "III. CTEC Program Electives (9-12 semester hours)",
+      "level": 3,
+      "path": [
+        "Degree Requirements"
+      ],
+      "credits": "9-12",
+      "sample_plan": false,
+      "notes": [
+        "The CTEC Program Track courses together with the CTEC Program Electives must total at least 27 semester hours.",
+        "A student in one track may take a CTEC course not required by their track as an elective, provided the student satisfies the prerequisite(s) for the selected course. Technical courses from other disciplines may be allowed with prior approval by the department chairperson."
+      ],
+      "items": []
+    },
+    {
+      "heading": "IV. Required Mathematics Courses (7 semester hours)",
+      "level": 3,
+      "path": [
+        "Degree Requirements"
+      ],
+      "credits": "7",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 215",
+          "title": "Elements of Calculus",
+          "credits": "4",
+          "coid": "54426"
+        },
+        {
+          "type": "course",
+          "code": "MATH 155",
+          "title": "Introduction to Probability & Statistics",
+          "credits": "3",
+          "coid": "54431"
+        }
+      ]
+    },
+    {
+      "heading": "V. Courses In Natural Laboratory Sciences (7-8 semester hours)",
+      "level": 3,
+      "path": [
+        "Degree Requirements"
+      ],
+      "credits": "7-8",
+      "sample_plan": false,
+      "notes": [
+        "Two courses from two different natural sciences; At least one course must have an associated laboratory experience. For example:",
+        "BIOL ___ Biology CHEM ___ Chemistry PHSC ___ Physical Science PHYS ___ Physics"
+      ],
+      "items": []
+    },
+    {
+      "heading": "VI. Required English Course (3 semester hours)",
+      "level": 3,
+      "path": [
+        "Degree Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 362",
+          "title": "Tech & Report Writing",
+          "credits": "3",
+          "coid": "54267"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 4,
+      "path": [
+        "Degree Requirements",
+        "VI. Required English Course (3 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Computer technology majors must earn a grade of “C” or better in each course in areas I through VI above."
+      ],
+      "items": []
+    },
+    {
+      "heading": "VII. General Education Requirements (18 semester hours)",
+      "level": 3,
+      "path": [
+        "Degree Requirements"
+      ],
+      "credits": "18",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "English Composition (6 semester hours)",
+      "level": 4,
+      "path": [
+        "Degree Requirements",
+        "VII. General Education Requirements (18 semester hours)"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "54227"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "54228"
+        }
+      ]
+    },
+    {
+      "heading": "Arts and Humanities (6 semester hours)",
+      "level": 4,
+      "path": [
+        "Degree Requirements",
+        "VII. General Education Requirements (18 semester hours)"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [
+        "Choose from designated General Education courses in art, literature, modern languages, music, philosophy, and theater. (The Arts and Humanities Elective must be in a discipline other than COMM.)"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "54040"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Arts and Humanities Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Social Sciences (6 semester hours)",
+      "level": 4,
+      "path": [
+        "Degree Requirements",
+        "VII. General Education Requirements (18 semester hours)"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [
+        "Choose from designated General Education courses in anthropology, economics, geography, political science, psychology, social work, sociology, or interdisciplinary social science. (The Social Sciences Elective must be in a discipline other than HIST.)"
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "54365"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "54366"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Social Sciences Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 4,
+      "path": [
+        "Degree Requirements",
+        "VII. General Education Requirements (18 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Science (7-8 semester hours), Mathematics (3 semester hours), and Technology (3 semester hours) General Education Requirements are satisfied by required courses in areas I through IV. Free General Education Electives (9 semester hours) are usually satisfied by courses in area I ( Technology category) and a prerequisite course in area IV ( Mathematics category). Additional Free General Education Electives,if needed, are chosen,with Departmental advisement, from designated General Education courses in any category."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Free General Education Electives (11 semester hours)",
+      "level": 4,
+      "path": [
+        "Degree Requirements",
+        "VII. General Education Requirements (18 semester hours)"
+      ],
+      "credits": "11",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CTEC 120",
+          "title": "Principles of Secure Coding Using Java Programming",
+          "credits": "4",
+          "coid": "55277"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 220",
+          "title": "Advanced Secure Coding Using Java Programming",
+          "credits": "4",
+          "coid": "55278"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 125",
+          "title": "Intro to Python Programming",
+          "credits": "3",
+          "coid": "54127"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 5,
+      "path": [
+        "Degree Requirements",
+        "VII. General Education Requirements (18 semester hours)",
+        "Free General Education Electives (11 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "The Department reserves the right to specify suitable General Education courses, in keeping with COMAR, for its majors."
+      ],
+      "items": []
+    },
+    {
+      "heading": "VIII. Institutional Requirements (6 semester hours)",
+      "level": 3,
+      "path": [
+        "Degree Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Seminar (3 semester hours)",
+      "level": 4,
+      "path": [
+        "Degree Requirements",
+        "VIII. Institutional Requirements (6 semester hours)"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [
+        "Freshman Seminar (FRSE 101) is required for all entering freshmen and for all transfer students with fewer than 12 Credits."
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "54313"
+        }
+      ]
+    },
+    {
+      "heading": "Health and Wellness (3 semester hours)",
+      "level": 4,
+      "path": [
+        "Degree Requirements",
+        "VIII. Institutional Requirements (6 semester hours)"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [
+        "Choose one of the General Education courses designated for this category."
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "54359"
+        },
+        {
+          "type": "course",
+          "code": "HEED 200",
+          "title": "Fundamentals of Sex Education",
+          "credits": "3",
+          "coid": "54360"
+        },
+        {
+          "type": "course",
+          "code": "IDIS 210",
+          "title": "Women’s Health Issues",
+          "credits": "3",
+          "coid": "54849"
+        }
+      ]
+    },
+    {
+      "heading": "General Electives",
+      "level": 4,
+      "path": [
+        "Degree Requirements",
+        "VIII. Institutional Requirements (6 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "The remaining credits needed to make the total at least 120 should be chosen by the student in consultation with his/her advisor."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Sample Program",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "54227"
+        },
+        {
+          "type": "course",
+          "code": "MATH 141",
+          "title": "Precalculus I",
+          "credits": "3",
+          "coid": "54422"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "54313"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 114",
+          "title": "Computing Tools and Environments",
+          "credits": "3",
+          "coid": "54126"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 125",
+          "title": "Intro to Python Programming",
+          "credits": "3",
+          "coid": "54127"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CTEC 214",
+          "title": "Client Operating Systems",
+          "credits": "4",
+          "coid": "54128"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 222",
+          "title": "Linux Operating System",
+          "credits": "3",
+          "coid": "54129"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 226",
+          "title": "Introduction to Database Development",
+          "credits": "3",
+          "coid": "54131"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 294",
+          "title": "PC Architectures",
+          "credits": "3",
+          "coid": "54134"
+        },
+        {
+          "type": "course",
+          "code": "MATH 215",
+          "title": "Elements of Calculus",
+          "credits": "4",
+          "coid": "54426"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 17",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "54359"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 302",
+          "title": "Computer Networking",
+          "credits": "3",
+          "coid": "54137"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 120",
+          "title": "Principles of Secure Coding Using Java Programming",
+          "credits": "4",
+          "coid": "55277"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "54228"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Natural Science w/Lab 4 Credits",
+          "credits": "4"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 17",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CTEC 230",
+          "title": "Application of Data Structures",
+          "credits": "4",
+          "coid": "55279"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 305",
+          "title": "Server Administration I",
+          "credits": "3",
+          "coid": "54138"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 220",
+          "title": "Advanced Secure Coding Using Java Programming",
+          "credits": "4",
+          "coid": "55278"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 345",
+          "title": "Foundations of Computer and Network Security",
+          "credits": "3",
+          "coid": "54144"
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "54040"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 17",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 155",
+          "title": "Introduction to Probability & Statistics",
+          "credits": "3",
+          "coid": "54431"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 445",
+          "title": "Fundamentals of Cryptography and Applications",
+          "credits": "3",
+          "coid": "54157"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 350",
+          "title": "Principles and Methods of Intrusion Detection and Prevention",
+          "credits": "3",
+          "coid": "54145"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 402",
+          "title": "Software and Operating System Security",
+          "credits": "3",
+          "coid": "54148"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "54365"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "54366"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CTEC 128",
+          "title": "Discrete Structures using Big Data",
+          "credits": "3",
+          "coid": "55280"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ CTEC Track Course 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ CTEC Track Course 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ CTEC Track Course/CTEC Sub Plan Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 203",
+          "title": "Oceanus",
+          "credits": "3",
+          "coid": "53962"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 362",
+          "title": "Tech & Report Writing",
+          "credits": "3",
+          "coid": "54267"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Social Science Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ CTEC Track Course 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ CTEC Track Course 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 12",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CTEC 450",
+          "title": "Case Studies in Computer Security",
+          "credits": "3",
+          "coid": "55204"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Gen Ed Free Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Gen Ed Free Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ CTEC Track Course/CTEC Sub Plan Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 12",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

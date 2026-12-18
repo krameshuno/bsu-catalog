@@ -1,0 +1,361 @@
+{
+  "title": "Nursing - Accelerated Nursing Program-2nd Degree, BS",
+  "degree": "BS",
+  "catalog_year": "2019-2020",
+  "catoid": 9,
+  "poid": 722,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=9&poid=722&returnto=852",
+  "scraped_at": "2026-12-18T20:33:15Z",
+  "parser_version": 1,
+  "total_credits": 102,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality."
+  ],
+  "courses": [
+    "IDIS 460",
+    "NURS 201",
+    "NURS 203",
+    "NURS 215",
+    "NURS 301",
+    "NURS 302",
+    "NURS 308",
+    "NURS 315",
+    "NURS 348",
+    "NURS 349",
+    "NURS 368",
+    "NURS 380",
+    "NURS 381",
+    "NURS 385",
+    "NURS 386",
+    "NURS 400",
+    "NURS 406",
+    "NURS 409",
+    "NURS 410",
+    "NURS 411",
+    "NURS 412",
+    "NURS 415",
+    "NURS 416",
+    "NURS 425",
+    "NURS 499"
+  ],
+  "sections": [
+    {
+      "heading": "Sample BS Accelerated Nursing Program - 2nd Degree",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Program Prerequisites",
+      "level": 3,
+      "path": [
+        "Sample BS Accelerated Nursing Program - 2nd Degree"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "CR CR BIOL 102 - *Intro to Biology 4 HIST 114 or 115 - African American History 3 CMATH 125 or 141 - College Algebra/Pre Calculus I 3 CHEM 107 - General Chemistry 4 BIOL 310 - Microbiology II 4 BIOL 311 - Human A & P I 4 PHIL 103 - Principles of Reasoning 3 BIOL 312 - Human A & P II 4 SOWK 300 - Stages of development 3 PSYC 204 or MATH 155 Elementary Statistics 3 17 18",
+        "*May substitute another 4 credit college-level science course in lieu of BIOL 102"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Summer",
+      "level": 4,
+      "path": [
+        "Sample BS Accelerated Nursing Program - 2nd Degree",
+        "Program Prerequisites"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "NURS 301",
+          "title": "Professional Nursing Perspectives",
+          "credits": "2",
+          "coid": "10189"
+        },
+        {
+          "type": "course",
+          "code": "NURS 201",
+          "title": "Foundation of Nursing Practice I",
+          "credits": "3",
+          "coid": "10190"
+        },
+        {
+          "type": "course",
+          "code": "NURS 203",
+          "title": "Foundation of Nursing Practice II",
+          "credits": "4",
+          "coid": "10191"
+        },
+        {
+          "type": "course",
+          "code": "NURS 215",
+          "title": "Nutrition in Health and Disease",
+          "credits": "3",
+          "coid": "10192"
+        },
+        {
+          "type": "course",
+          "code": "NURS 302",
+          "title": "Health Assessment",
+          "credits": "3",
+          "coid": "10193"
+        }
+      ]
+    },
+    {
+      "heading": "Fall",
+      "level": 4,
+      "path": [
+        "Sample BS Accelerated Nursing Program - 2nd Degree",
+        "Program Prerequisites"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "NURS 308",
+          "title": "Pharmacology",
+          "credits": "3",
+          "coid": "10194"
+        },
+        {
+          "type": "course",
+          "code": "NURS 348",
+          "title": "Adult Practice",
+          "credits": "3",
+          "coid": "10196"
+        },
+        {
+          "type": "course",
+          "code": "NURS 349",
+          "title": "Adult Practice Clinical",
+          "credits": "2",
+          "coid": "10197"
+        },
+        {
+          "type": "course",
+          "code": "NURS 368",
+          "title": "Gerontological Nursing",
+          "credits": "2",
+          "coid": "10199"
+        },
+        {
+          "type": "course",
+          "code": "NURS 315",
+          "title": "Pathophysiology",
+          "credits": "3",
+          "coid": "10195"
+        }
+      ]
+    },
+    {
+      "heading": "Winter",
+      "level": 4,
+      "path": [
+        "Sample BS Accelerated Nursing Program - 2nd Degree",
+        "Program Prerequisites"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "IDIS 460",
+          "title": "Transcultural Health and Wellness",
+          "credits": "3",
+          "coid": "10187"
+        }
+      ]
+    },
+    {
+      "heading": "Total Credit: 31",
+      "level": 4,
+      "path": [
+        "Sample BS Accelerated Nursing Program - 2nd Degree",
+        "Program Prerequisites"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Spring",
+      "level": 4,
+      "path": [
+        "Sample BS Accelerated Nursing Program - 2nd Degree",
+        "Program Prerequisites"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "NURS 380",
+          "title": "Maternal, Newborn, and Women’s Health",
+          "credits": "3",
+          "coid": "10200"
+        },
+        {
+          "type": "course",
+          "code": "NURS 381",
+          "title": "Maternal, Newborn, and Women’s Health Clinical",
+          "credits": "2",
+          "coid": "10201"
+        },
+        {
+          "type": "course",
+          "code": "NURS 385",
+          "title": "Psychiatric Mental Health Nursing",
+          "credits": "3",
+          "coid": "10202"
+        },
+        {
+          "type": "course",
+          "code": "NURS 386",
+          "title": "Psychiatric Mental Health Clinical",
+          "credits": "2",
+          "coid": "10203"
+        },
+        {
+          "type": "course",
+          "code": "NURS 400",
+          "title": "Introduction to Nursing Research",
+          "credits": "3",
+          "coid": "10205"
+        }
+      ]
+    },
+    {
+      "heading": "Summer",
+      "level": 4,
+      "path": [
+        "Sample BS Accelerated Nursing Program - 2nd Degree",
+        "Program Prerequisites"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "NURS 406",
+          "title": "Nursing Practice: Community",
+          "credits": "3",
+          "coid": "10207"
+        },
+        {
+          "type": "course",
+          "code": "NURS 409",
+          "title": "Clinical Concepts in Community Health",
+          "credits": "2",
+          "coid": "10208"
+        },
+        {
+          "type": "course",
+          "code": "NURS 415",
+          "title": "Nursing Care of the Child and Family",
+          "credits": "3",
+          "coid": "10212"
+        },
+        {
+          "type": "course",
+          "code": "NURS 416",
+          "title": "Nursing Care of the Child and Family Clinical",
+          "credits": "2",
+          "coid": "10213"
+        }
+      ]
+    },
+    {
+      "heading": "Fall",
+      "level": 4,
+      "path": [
+        "Sample BS Accelerated Nursing Program - 2nd Degree",
+        "Program Prerequisites"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "NURS 410",
+          "title": "Care of Complex Clients",
+          "credits": "3",
+          "coid": "10209"
+        },
+        {
+          "type": "course",
+          "code": "NURS 411",
+          "title": "Care of Complex Clients Clinical",
+          "credits": "2",
+          "coid": "10210"
+        },
+        {
+          "type": "course",
+          "code": "NURS 425",
+          "title": "Transition Into Professional Nursing Practice",
+          "credits": "3",
+          "coid": "10214"
+        },
+        {
+          "type": "course",
+          "code": "NURS 412",
+          "title": "Transition Into Profession Nursing Practice Clinical",
+          "credits": "2",
+          "coid": "10211"
+        },
+        {
+          "type": "course",
+          "code": "IDIS 460",
+          "title": "Transcultural Health and Wellness",
+          "credits": "3",
+          "coid": "10187"
+        },
+        {
+          "type": "course",
+          "code": "NURS 499",
+          "title": "Nursing Comprehensive Exit Examination",
+          "credits": "0",
+          "coid": "10215"
+        }
+      ]
+    },
+    {
+      "heading": "Total Credit: 36",
+      "level": 4,
+      "path": [
+        "Sample BS Accelerated Nursing Program - 2nd Degree",
+        "Program Prerequisites"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Note:",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "67 Nursing credits + 35 General Education credits - Total = 102 Credits"
+      ],
+      "items": []
+    }
+  ]
+}

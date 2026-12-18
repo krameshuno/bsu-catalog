@@ -1,0 +1,928 @@
+{
+  "title": "Virtual Reality and Gaming, BS",
+  "degree": "BS",
+  "catalog_year": "2025-2026",
+  "catoid": 29,
+  "poid": 3520,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=29&poid=3520&returnto=2081",
+  "scraped_at": "2026-12-18T21:08:36Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "The BS in Virtual Reality and Gaming at Bowie State University (BSU) will provide collaborative and interdisciplinary experiences between fine and performing arts and computer science in the areas of game design, XR, virtual production and in the visual and media arts through iterative cycles of design, problem-solving and analysis",
+    "The program will equip students and graduates with the skills and knowledge to apply computing, modeling, and simulation techniques, and digital media arts (art, animation, interactive, video, sound) and virtual production for entertainment, film, immersive experiences, research, education, military, sports, and other disciplines.",
+    "Objectives",
+    "Student outcomes"
+  ],
+  "courses": [
+    "BIOL 101",
+    "COMM 101",
+    "COSC 109",
+    "COSC 112",
+    "COSC 113",
+    "COSC 208",
+    "COSC 209",
+    "COSC 214",
+    "COSC 309",
+    "COSC 317",
+    "COSC 369",
+    "COSC 374",
+    "COSC 375",
+    "COSC 402",
+    "COSC 418",
+    "COSC 431",
+    "COSC 469",
+    "COSC 473",
+    "COSC 474",
+    "COSC 476",
+    "COSC 477",
+    "COSC 479",
+    "ENGL 362",
+    "HIST 114",
+    "HIST 115",
+    "MATH 155",
+    "MATH 225",
+    "MATH 228",
+    "PHYS 271",
+    "VCDM 394",
+    "VCDM 396"
+  ],
+  "sections": [
+    {
+      "heading": "Degree Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "BS in Virtual Reality and Gaming. Core Courses (for both majors) shared by CS and DFPA:"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 109",
+          "title": "Gaming I",
+          "credits": "3",
+          "coid": "46225"
+        },
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "45176"
+        },
+        {
+          "type": "course",
+          "code": "COSC 113",
+          "title": "Computer Science II",
+          "credits": "4",
+          "coid": "45177"
+        },
+        {
+          "type": "course",
+          "code": "COSC 209",
+          "title": "Gaming II",
+          "credits": "3",
+          "coid": "46226"
+        },
+        {
+          "type": "course",
+          "code": "COSC 214",
+          "title": "Data Structures and Algorithms",
+          "credits": "4",
+          "coid": "45181"
+        },
+        {
+          "type": "course",
+          "code": "COSC 309",
+          "title": "Gaming III and Animation",
+          "credits": "3",
+          "coid": "46227"
+        },
+        {
+          "type": "course",
+          "code": "COSC 317",
+          "title": "Augmented, Virtual & Mixed Reality",
+          "credits": "3",
+          "coid": "46572"
+        },
+        {
+          "type": "course",
+          "code": "COSC 477",
+          "title": "Vitrual Reality and its Principles",
+          "credits": "3",
+          "coid": "46229"
+        },
+        {
+          "type": "course",
+          "code": "COSC 479",
+          "title": "Robotics",
+          "credits": "3",
+          "coid": "48040"
+        },
+        {
+          "type": "placeholder",
+          "text": "__ ___COSC 494 Gaming IV (Capstone) 3 credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ____ COMM 220 Gaming Industry: Principles, Strategies and Fundamentals 3 credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 394",
+          "title": "History of Animation",
+          "credits": "3",
+          "coid": "46215"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 396",
+          "title": "2D Digital Animation I: Animation and Motion Graphics",
+          "credits": "3",
+          "coid": "44992"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 42",
+      "level": 3,
+      "path": [
+        "Degree Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Supporting Courses",
+      "level": 3,
+      "path": [
+        "Degree Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 228",
+          "title": "Linear Algebra",
+          "credits": "3",
+          "coid": "45521"
+        },
+        {
+          "type": "course",
+          "code": "MATH 155",
+          "title": "Introduction to Probability & Statistics",
+          "credits": "3",
+          "coid": "45523"
+        },
+        {
+          "type": "course",
+          "code": "MATH 225",
+          "title": "Calculus I",
+          "credits": "4",
+          "coid": "45519"
+        },
+        {
+          "type": "course",
+          "code": "COSC 208",
+          "title": "Discrete Structures",
+          "credits": "3",
+          "coid": "45179"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 362",
+          "title": "Tech & Report Writing",
+          "credits": "3",
+          "coid": "45359"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 101",
+          "title": "Biological Science",
+          "credits": "4",
+          "coid": "45047"
+        },
+        {
+          "type": "course",
+          "code": "PHYS 271",
+          "title": "General Physics I",
+          "credits": "4",
+          "coid": "46000"
+        }
+      ]
+    },
+    {
+      "heading": "Total Supporting Requirements Credits: 24",
+      "level": 4,
+      "path": [
+        "Degree Requirements",
+        "Supporting Courses"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "*Note",
+      "level": 4,
+      "path": [
+        "Degree Requirements",
+        "Supporting Courses"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Additional supportive courses (suggested):",
+        "IDIS 110 Introduction to Entrepreneurship and or IDIS 210 Problem-Solving Using Design Thinking, MGMT 101 Introduction to Business (- 3 CREDITS each). Other COSC, VCDM, ART, ENGL, MGMT & MKTG elective courses in Computer Science and VCDMA, Studio Arts (Fine Arts), Language, Literature and Cultural Studies, Business and Marketing"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Required General Education",
+      "level": 4,
+      "path": [
+        "Degree Requirements",
+        "Supporting Courses"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "45132"
+        },
+        {
+          "type": "placeholder",
+          "text": "__ ___Arts and Humanities elective 3 credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "__ ___Social Sciences 3 credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "__ ___Social Sciences 3 credits",
+          "credits": "3"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "45457"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "45458"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "__ ___Social Sciences Elective 3 credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "__ ___Technology Electives - FULFILLED BY MAJOR 3-4 credits",
+          "credits": "3-4"
+        }
+      ]
+    },
+    {
+      "heading": "Total General Education Credits: 46/47",
+      "level": 4,
+      "path": [
+        "Degree Requirements",
+        "Supporting Courses"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Gaming and Virtual Reality, Computer Science Required Courses",
+      "level": 3,
+      "path": [
+        "Degree Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 369",
+          "title": "Software Engineering",
+          "credits": "3",
+          "coid": "45203"
+        },
+        {
+          "type": "course",
+          "code": "COSC 374",
+          "title": "Object?Oriented Design",
+          "credits": "3",
+          "coid": "45189"
+        },
+        {
+          "type": "course",
+          "code": "COSC 375",
+          "title": "Object Oriented Design and Development",
+          "credits": "3",
+          "coid": "45190"
+        },
+        {
+          "type": "course",
+          "code": "COSC 402",
+          "title": "Software and Operating System Security",
+          "credits": "3",
+          "coid": "45191"
+        },
+        {
+          "type": "course",
+          "code": "COSC 418",
+          "title": "Principles of Computer Graphics",
+          "credits": "3",
+          "coid": "45193"
+        },
+        {
+          "type": "course",
+          "code": "COSC 431",
+          "title": "Database Management",
+          "credits": "3",
+          "coid": "45194"
+        },
+        {
+          "type": "course",
+          "code": "COSC 469",
+          "title": "Advanced Software Engineering",
+          "credits": "3",
+          "coid": "46469"
+        },
+        {
+          "type": "course",
+          "code": "COSC 473",
+          "title": "Artificial Intelligence",
+          "credits": "3",
+          "coid": "45201"
+        },
+        {
+          "type": "course",
+          "code": "COSC 474",
+          "title": "Machine Learning and Discovery",
+          "credits": "3",
+          "coid": "45202"
+        },
+        {
+          "type": "course",
+          "code": "COSC 476",
+          "title": "Natural Language Processing",
+          "credits": "3",
+          "coid": "46472"
+        },
+        {
+          "type": "placeholder",
+          "text": "__ ___ COSC 485 Data Communications and Networks 3 credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Sample Program",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "45176"
+        },
+        {
+          "type": "course",
+          "code": "COSC 109",
+          "title": "Gaming I",
+          "credits": "3",
+          "coid": "46225"
+        },
+        {
+          "type": "course",
+          "code": "MATH 225",
+          "title": "Calculus I",
+          "credits": "4",
+          "coid": "45519"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "45319"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "45405"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 17",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 209",
+          "title": "Gaming II",
+          "credits": "3",
+          "coid": "46226"
+        },
+        {
+          "type": "course",
+          "code": "COSC 113",
+          "title": "Computer Science II",
+          "credits": "4",
+          "coid": "45177"
+        },
+        {
+          "type": "course",
+          "code": "MATH 226",
+          "title": "Calculus II",
+          "credits": "4",
+          "coid": "45520"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "45320"
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "45132"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 17",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 214",
+          "title": "Data Structures and Algorithms",
+          "credits": "4",
+          "coid": "45181"
+        },
+        {
+          "type": "course",
+          "code": "MATH 155",
+          "title": "Introduction to Probability & Statistics",
+          "credits": "3",
+          "coid": "45523"
+        },
+        {
+          "type": "note",
+          "text": "__ __ IDIS 110 Introduction to Entrepreneurship"
+        },
+        {
+          "type": "placeholder",
+          "text": "__ __ Social/ Behavioral Science Elective",
+          "credits": null
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 228",
+          "title": "Linear Algebra",
+          "credits": "3",
+          "coid": "45521"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 101",
+          "title": "Biological Science",
+          "credits": "4",
+          "coid": "45047"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "45457"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "45458"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "__ __ Health and Wellness Elective",
+          "credits": null
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PHYS 271",
+          "title": "General Physics I",
+          "credits": "4",
+          "coid": "46000"
+        },
+        {
+          "type": "course",
+          "code": "COSC 431",
+          "title": "Database Management",
+          "credits": "3",
+          "coid": "45194"
+        },
+        {
+          "type": "course",
+          "code": "COSC 309",
+          "title": "Gaming III and Animation",
+          "credits": "3",
+          "coid": "46227"
+        },
+        {
+          "type": "course",
+          "code": "COSC 317",
+          "title": "Augmented, Virtual & Mixed Reality",
+          "credits": "3",
+          "coid": "46572"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 12",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 369",
+          "title": "Software Engineering",
+          "credits": "3",
+          "coid": "45203"
+        },
+        {
+          "type": "course",
+          "code": "COSC 418",
+          "title": "Principles of Computer Graphics",
+          "credits": "3",
+          "coid": "45193"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 394",
+          "title": "History of Animation",
+          "credits": "3",
+          "coid": "46215"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 362",
+          "title": "Tech & Report Writing",
+          "credits": "3",
+          "coid": "45359"
+        },
+        {
+          "type": "placeholder",
+          "text": "__ __Arts and Humanities Gen Ed Elective 3 credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Year",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "VCDM 396",
+          "title": "2D Digital Animation I: Animation and Motion Graphics",
+          "credits": "3",
+          "coid": "44992"
+        },
+        {
+          "type": "course",
+          "code": "COSC 469",
+          "title": "Advanced Software Engineering",
+          "credits": "3",
+          "coid": "46469"
+        },
+        {
+          "type": "course",
+          "code": "COSC 473",
+          "title": "Artificial Intelligence",
+          "credits": "3",
+          "coid": "45201"
+        },
+        {
+          "type": "course",
+          "code": "COSC 477",
+          "title": "Vitrual Reality and its Principles",
+          "credits": "3",
+          "coid": "46229"
+        },
+        {
+          "type": "placeholder",
+          "text": "__ __ Elective 3 credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "First Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Year",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 499",
+          "title": "Gaming IV",
+          "credits": "3",
+          "coid": "46228"
+        },
+        {
+          "type": "course",
+          "code": "COSC 474",
+          "title": "Machine Learning and Discovery",
+          "credits": "3",
+          "coid": "45202"
+        },
+        {
+          "type": "course",
+          "code": "COSC 479",
+          "title": "Robotics",
+          "credits": "3",
+          "coid": "48040"
+        },
+        {
+          "type": "course",
+          "code": "COSC 429",
+          "title": "Data Visualization",
+          "credits": "3",
+          "coid": "46461"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 12",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "Second Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

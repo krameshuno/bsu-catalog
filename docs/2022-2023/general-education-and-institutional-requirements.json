@@ -1,0 +1,842 @@
+{
+  "title": "General Education and Institutional Requirements",
+  "degree": null,
+  "catalog_year": "2022-2023",
+  "catoid": 17,
+  "poid": 1551,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1551&returnto=1266",
+  "scraped_at": "2026-12-18T20:53:39Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "The GEIR (General Education and Institutional Requirements) is structured to provide a coherent, integrated liberal arts education to a diverse population. The purpose of the GEIR is to assist students in developing their personal capabilities in such a way as to reach the highest level of personal achievement and to make their maximum contribution to society. A flexible program of general courses and major requirements is designed to enable students to acquire a broad general education and competence in a field of concentration. In particular, the general education program aims to:",
+    "This Program will provide a sound basis for skills required in all majors, as well as the analytical skills and the cultural and intercultural awareness required of all college-educated individuals. Recognizing that many students, particularly in their early years in college, are undecided about their career choices, the general education program will further increase their awareness of career opportunities available to them and help them to make decisions in their best interests.",
+    "The GEIR is developed in conformance with the guidelines of the University System of Maryland (USM) and the Maryland Higher Education Commission (MHEC). Because of an ongoing evaluation by the University, USM, and MHEC, changes may occur in the general education requirements. Every attempt will be made to notify the student when these changes occur. However, “the General Education Program a student takes at one public college or university will transfer without further review to another public institution without the need for a course-to-course match. That is, courses defined as general education by one institution will transfer as general education even if the receiving institution does not offer that specific course or has not designated that course as general education.” This policy applies to State of Maryland institution as stated in the COMAR General Education Standards for General Education courses.",
+    "Departments may select and recommend to the Schools’ and University Curriculum Committees additional courses for approval as general education requirements.",
+    "Effective Fall 2017 , the English Proficiency Examination will no longer be a graduation requirement for students with the admit term of Fall 2017 ."
+  ],
+  "courses": [
+    "ANTH 102",
+    "ART 101",
+    "ART 110",
+    "ART 111",
+    "ART 200",
+    "ART 299",
+    "BIOL 101",
+    "BIOL 203",
+    "BIOL 210",
+    "BUIS 260",
+    "CAAS 101",
+    "CAAS 282",
+    "CHEM 107",
+    "COMM 101",
+    "COMM 103",
+    "COSC 110",
+    "COSC 111",
+    "COSC 112",
+    "COSC 113",
+    "COSC 190",
+    "CRJU 201",
+    "CTEC 111",
+    "CTEC 114",
+    "CTEC 125",
+    "DANL 280",
+    "ECON 211",
+    "ECON 212",
+    "ENGL 101",
+    "ENGL 102",
+    "ENGL 210",
+    "ENGL 211",
+    "ENGL 212",
+    "ENGL 213",
+    "ENGL 236",
+    "ENGL 250",
+    "ENGL 253",
+    "ENGL 254",
+    "FREN 101",
+    "FREN 102",
+    "FRSE 101",
+    "GEOG 101",
+    "GOVT 130",
+    "GOVT 140",
+    "GOVT 231",
+    "GOVT 240",
+    "HEED 102",
+    "HEED 200",
+    "HIST 111",
+    "HIST 114",
+    "HIST 115",
+    "HIST 202",
+    "IDIS 210",
+    "MATH 118",
+    "MATH 125",
+    "MATH 127",
+    "MATH 141",
+    "MATH 150",
+    "MATH 215",
+    "MATH 225",
+    "MUSC 101",
+    "MUSC 110",
+    "MUSC 302",
+    "PHIL 101",
+    "PHIL 103",
+    "PHSC 100",
+    "PHSC 101",
+    "PHYS 271",
+    "PHYS 272",
+    "PSYC 101",
+    "PSYC 200",
+    "SOCI 101",
+    "SOCI 203",
+    "SOWK 200",
+    "SPAN 101",
+    "SPAN 102",
+    "THEA 105",
+    "THEA 110",
+    "VCDM 230"
+  ],
+  "sections": [
+    {
+      "heading": "General Education And Institutional Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "General Education Requirements",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "One course in each of two disciplines in arts and humanities (six semester hours)",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "General Education Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Discipline/Courses: Philosophy, Speech, Theatre, Art, Music, Modern Languages, Literature, Interdisciplinary African American Studies."
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "ART 101",
+          "title": "2D Design",
+          "credits": "3",
+          "coid": "23569"
+        },
+        {
+          "type": "course",
+          "code": "ART 110",
+          "title": "Introduction to Drawing",
+          "credits": "3",
+          "coid": "23572"
+        },
+        {
+          "type": "course",
+          "code": "ART 111",
+          "title": "Life Drawing",
+          "credits": "3",
+          "coid": "23573"
+        },
+        {
+          "type": "course",
+          "code": "ART 200",
+          "title": "African Art: Past and Present",
+          "credits": "3",
+          "coid": "24813"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 230",
+          "title": "Introduction to Computer Graphics",
+          "credits": "3",
+          "coid": "23579"
+        },
+        {
+          "type": "course",
+          "code": "ART 299",
+          "title": "Art Survey",
+          "credits": "3",
+          "coid": "23585"
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "23738"
+        },
+        {
+          "type": "course",
+          "code": "COMM 103",
+          "title": "Public Speaking",
+          "credits": "3",
+          "coid": "23739"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 210",
+          "title": "Introduction to English Grammar",
+          "credits": "3",
+          "coid": "23927"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 211",
+          "title": "Literatures of the World",
+          "credits": "3",
+          "coid": "23928"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 212",
+          "title": "The African American Literary Imagination",
+          "credits": "3",
+          "coid": "23929"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 213",
+          "title": "Cinema of Africa and the African Diaspora",
+          "credits": "3",
+          "coid": "23930"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 236",
+          "title": "Introduction to Literature",
+          "credits": "3",
+          "coid": "23931"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 250",
+          "title": "Introduction to Film",
+          "credits": "3",
+          "coid": "23932"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 253",
+          "title": "Studies in Popular Culture",
+          "credits": "3",
+          "coid": "23933"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 254",
+          "title": "Queer Cultural Studies",
+          "credits": "3",
+          "coid": "24914"
+        },
+        {
+          "type": "course",
+          "code": "FREN 101",
+          "title": "First-Year French I",
+          "credits": "3",
+          "coid": "23997"
+        },
+        {
+          "type": "course",
+          "code": "FREN 102",
+          "title": "First-Year French II",
+          "credits": "3",
+          "coid": "23998"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 101",
+          "title": "Fundamentals of Music",
+          "credits": "3",
+          "coid": "24501"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 110",
+          "title": "Introduction to Electronic Music",
+          "credits": "3",
+          "coid": "24503"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 101",
+          "title": "Introduction to Philosophy",
+          "credits": "3",
+          "coid": "24585"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 103",
+          "title": "Introduction to the Principles of Reasoning",
+          "credits": "3",
+          "coid": "24586"
+        },
+        {
+          "type": "course",
+          "code": "SPAN 101",
+          "title": "First-Year Spanish I",
+          "credits": "3",
+          "coid": "24710"
+        },
+        {
+          "type": "course",
+          "code": "SPAN 102",
+          "title": "First-Year Spanish II",
+          "credits": "3",
+          "coid": "24711"
+        },
+        {
+          "type": "course",
+          "code": "THEA 105",
+          "title": "Introduction to Theatre",
+          "credits": "3",
+          "coid": "24753"
+        },
+        {
+          "type": "course",
+          "code": "THEA 110",
+          "title": "Pilates Fitness",
+          "credits": "3",
+          "coid": "24757"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 302",
+          "title": "Introduction to Music",
+          "credits": "3",
+          "coid": "24524"
+        }
+      ]
+    },
+    {
+      "heading": "One course in each of two disciplines in social and behavioral sciences (six semester hours)",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "General Education Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Discipline/Courses: History, Economics, Anthropology, Political Science, Sociology, Psychology, Geography, Social Work or Interdisciplinary Social Science. (Including mandatory 3 CREDITS of African American History)"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "ANTH 102",
+          "title": "Introduction to Anthropology",
+          "credits": "3",
+          "coid": "23562"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 201",
+          "title": "Introductionto Law Enf & CRJU",
+          "credits": "3",
+          "coid": "23816"
+        },
+        {
+          "type": "course",
+          "code": "ECON 211",
+          "title": "Prin of Macroeconomics",
+          "credits": "3",
+          "coid": "23869"
+        },
+        {
+          "type": "course",
+          "code": "ECON 212",
+          "title": "Prin of Microeconomics",
+          "credits": "3",
+          "coid": "23870"
+        },
+        {
+          "type": "course",
+          "code": "GEOG 101",
+          "title": "Elements of Geography",
+          "credits": "3",
+          "coid": "24012"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 130",
+          "title": "Introduction to Political Science",
+          "credits": "3",
+          "coid": "24020"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 140",
+          "title": "Introduction to Comparative Politics",
+          "credits": "3",
+          "coid": "24021"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 231",
+          "title": "US National Government",
+          "credits": "3",
+          "coid": "24025"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 240",
+          "title": "Black Politics in the United States",
+          "credits": "3",
+          "coid": "24028"
+        },
+        {
+          "type": "course",
+          "code": "HIST 111",
+          "title": "World Civilization Since 1500",
+          "credits": "3",
+          "coid": "24062"
+        },
+        {
+          "type": "course",
+          "code": "HIST 114",
+          "title": "African American History to 1865",
+          "credits": "3",
+          "coid": "24063"
+        },
+        {
+          "type": "course",
+          "code": "HIST 115",
+          "title": "African American History Since 1865",
+          "credits": "3",
+          "coid": "24064"
+        },
+        {
+          "type": "course",
+          "code": "HIST 202",
+          "title": "United States History Since 1865",
+          "credits": "3",
+          "coid": "24066"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 101",
+          "title": "Introduction to Child & Adolescent Development",
+          "credits": "3",
+          "coid": "23706"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 282",
+          "title": "Child Abuse and Family Violence",
+          "credits": "3",
+          "coid": "23711"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 101",
+          "title": "General Psychology",
+          "credits": "3",
+          "coid": "24618"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 200",
+          "title": "Introduction to Psychopathology",
+          "credits": "3",
+          "coid": "24620"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 101",
+          "title": "Introduction to Sociology",
+          "credits": "3",
+          "coid": "24665"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 203",
+          "title": "Deviant Behavior",
+          "credits": "3",
+          "coid": "24668"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 200",
+          "title": "Introduction to the Profession of Social Work",
+          "credits": "3",
+          "coid": "24686"
+        }
+      ]
+    },
+    {
+      "heading": "Two science courses, at least one of which shall be a laboratory course (seven to eight semester hours)",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "General Education Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Discipline/Courses: Biology, Chemistry, Physics, and Physical Science Courses"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 101",
+          "title": "Biological Science",
+          "credits": "4",
+          "coid": "23653"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 203",
+          "title": "Oceanus",
+          "credits": "3",
+          "coid": "23660"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 107",
+          "title": "General Chemistry I",
+          "credits": "4",
+          "coid": "23723"
+        },
+        {
+          "type": "course",
+          "code": "PHSC 100",
+          "title": "Physical Science",
+          "credits": "4",
+          "coid": "24598"
+        },
+        {
+          "type": "course",
+          "code": "PHSC 101",
+          "title": "Earth Science I",
+          "credits": "4",
+          "coid": "24600"
+        },
+        {
+          "type": "course",
+          "code": "PHYS 271",
+          "title": "General Physics I",
+          "credits": "4",
+          "coid": "24606"
+        },
+        {
+          "type": "course",
+          "code": "PHYS 272",
+          "title": "General Physics II",
+          "credits": "4",
+          "coid": "24607"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 210",
+          "title": "Introduction to Biotechnology",
+          "credits": "4",
+          "coid": "24966"
+        }
+      ]
+    },
+    {
+      "heading": "One course in mathematics at or above the level of college algebra (three semester hours)",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "General Education Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Discipline/Courses: Math or Statistics Courses"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 127",
+          "title": "Introduction to Mathematical Ideas",
+          "credits": "3",
+          "coid": "24115"
+        },
+        {
+          "type": "course",
+          "code": "MATH 118",
+          "title": "Finite Mathematics",
+          "credits": "3",
+          "coid": "24116"
+        },
+        {
+          "type": "course",
+          "code": "MATH 125",
+          "title": "College Algebra",
+          "credits": "3",
+          "coid": "24117"
+        },
+        {
+          "type": "course",
+          "code": "MATH 141",
+          "title": "Precalculus I",
+          "credits": "3",
+          "coid": "24120"
+        },
+        {
+          "type": "course",
+          "code": "MATH 150",
+          "title": "Comprehensive Precalculus",
+          "credits": "4",
+          "coid": "24122"
+        },
+        {
+          "type": "course",
+          "code": "MATH 215",
+          "title": "Elements of Calculus",
+          "credits": "4",
+          "coid": "24124"
+        },
+        {
+          "type": "course",
+          "code": "MATH 225",
+          "title": "Calculus I",
+          "credits": "4",
+          "coid": "24125"
+        }
+      ]
+    },
+    {
+      "heading": "Two courses in English composition (six semester hours)",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "General Education Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Disciplines/Courses: English Composition Courses:"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "23925"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "23926"
+        }
+      ]
+    },
+    {
+      "heading": "Once course in technology (three semester hours)",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "General Education Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Discipline/Courses: Business Information Systems or Computer Science"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "BUIS 260",
+          "title": "Computer AppS for Business",
+          "credits": "3",
+          "coid": "23697"
+        },
+        {
+          "type": "course",
+          "code": "COSC 110",
+          "title": "Computer Literacy and Applications",
+          "credits": "3",
+          "coid": "23780"
+        },
+        {
+          "type": "course",
+          "code": "COSC 111",
+          "title": "Fundamentals of Computer Science and Data Concepts",
+          "credits": "3",
+          "coid": "23781"
+        },
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "23782"
+        },
+        {
+          "type": "course",
+          "code": "COSC 113",
+          "title": "Computer Science II",
+          "credits": "4",
+          "coid": "23783"
+        },
+        {
+          "type": "course",
+          "code": "COSC 190",
+          "title": "Intermediate Computer Programming",
+          "credits": "4",
+          "coid": "23784"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 111",
+          "title": "Cybersecurity for All",
+          "credits": "3",
+          "coid": "24974"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 114",
+          "title": "Computing Tools and Environments",
+          "credits": "3",
+          "coid": "23824"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 125",
+          "title": "Intro to Python Programming",
+          "credits": "3",
+          "coid": "23825"
+        },
+        {
+          "type": "course",
+          "code": "DANL 280",
+          "title": "Fundamentals of Data Science and Analytics",
+          "credits": "3",
+          "coid": "25005"
+        }
+      ]
+    },
+    {
+      "heading": "Free General Education Electives (nine semester hours)",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "General Education Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Courses chosen in consultation with a departmental advisor from any category within the General Education Course List"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Total Institutional Requirements 6 semester hours",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "General Education Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Total General Education Requirements - 40 semester hours",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "40",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Institutional Requirements",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "One course in Heath and Wellness (three semester hours)",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "Institutional Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Disciplines/Courses:"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "24057"
+        },
+        {
+          "type": "course",
+          "code": "HEED 200",
+          "title": "Fundamentals of Sex Education",
+          "credits": "3",
+          "coid": "24058"
+        },
+        {
+          "type": "course",
+          "code": "IDIS 210",
+          "title": "Women’s Health Issues",
+          "credits": "3",
+          "coid": "24547"
+        }
+      ]
+    },
+    {
+      "heading": "Freshman Seminar (three semester hours)",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "Institutional Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "24011"
+        }
+      ]
+    },
+    {
+      "heading": "Total Institutional Requirements 6 semester hours",
+      "level": 2,
+      "path": [],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

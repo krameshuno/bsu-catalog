@@ -1,0 +1,122 @@
+{
+  "title": "Dance Minor",
+  "degree": null,
+  "catalog_year": "2020-2021",
+  "catoid": 10,
+  "poid": 773,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=10&poid=773&returnto=893",
+  "scraped_at": "2026-12-18T20:40:17Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "Students who minor in dance are required to complete 18 credits of course work."
+  ],
+  "courses": [
+    "THEA 105",
+    "THEA 123",
+    "THEA 205",
+    "THEA 250",
+    "THEA 251",
+    "THEA 259",
+    "THEA 300",
+    "THEA 400",
+    "THEA 420"
+  ],
+  "sections": [
+    {
+      "heading": "Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "THEA 105",
+          "title": "Introduction to Theatre",
+          "credits": "3",
+          "coid": "11845"
+        },
+        {
+          "type": "course",
+          "code": "THEA 123",
+          "title": "Fundamentals of Modern Dance",
+          "credits": "3",
+          "coid": "11850"
+        },
+        {
+          "type": "course",
+          "code": "THEA 250",
+          "title": "Modern Dance Innovations",
+          "credits": "3",
+          "coid": "11863"
+        },
+        {
+          "type": "course",
+          "code": "THEA 251",
+          "title": "Jazz Dance Technique",
+          "credits": "3",
+          "coid": "11864"
+        },
+        {
+          "type": "course",
+          "code": "THEA 300",
+          "title": "Choreography I",
+          "credits": "3",
+          "coid": "11868"
+        }
+      ]
+    },
+    {
+      "heading": "ONE of The following electives:",
+      "level": 3,
+      "path": [
+        "Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "THEA 205",
+          "title": "Ballet Technique",
+          "credits": "3",
+          "coid": "11854"
+        },
+        {
+          "type": "course",
+          "code": "THEA 259",
+          "title": "Tap Dance Technique",
+          "credits": "3",
+          "coid": "11865"
+        },
+        {
+          "type": "course",
+          "code": "THEA 400",
+          "title": "Practicum in Dance Choreography and Perf",
+          "credits": "3",
+          "coid": "11884"
+        },
+        {
+          "type": "course",
+          "code": "THEA 420",
+          "title": "Choreography II",
+          "credits": "3",
+          "coid": "11892"
+        }
+      ]
+    },
+    {
+      "heading": "Total Semester Hours: 18",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

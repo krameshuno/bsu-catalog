@@ -1,0 +1,988 @@
+{
+  "title": "Public Health Informatics & Technology, BS",
+  "degree": "BS",
+  "catalog_year": "2025-2026",
+  "catoid": 29,
+  "poid": 3371,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=29&poid=3371&returnto=2081",
+  "scraped_at": "2026-12-18T21:08:02Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "5. Utilize strategies and solutions that ensure privacy, confidentiality, security, and integrity.",
+    "6. Apply informatics standards appropriately for system interoperability and data/information exchange and contribute to standards development and deployment efforts.",
+    "7. Apply project management principles to manage and direct health informatics projects.",
+    "8. Communicate effectively, both verbally and in writing, using reports, technical documents and presentations.",
+    "9. Discuss ethical application of AI in public health.",
+    "10. Undertake research in PHIT including studying factors that affect global health."
+  ],
+  "courses": [
+    "ENGL 101",
+    "ENGL 102",
+    "HIST 114",
+    "HIST 115",
+    "IDIS 240",
+    "IDIS 460",
+    "MATH 155",
+    "PHIS 305",
+    "PHIS 361",
+    "PHIS 362",
+    "PHIS 410",
+    "PHIS 475",
+    "PHIT 285",
+    "PHIT 320",
+    "PHIT 480",
+    "PHIT 485",
+    "PHSS 200",
+    "PHSS 300",
+    "PHSS 304",
+    "PHSS 310",
+    "PHSS 350",
+    "PHSS 406",
+    "PHSS 420",
+    "PHSS 450",
+    "PHSS 490",
+    "PSYC 204"
+  ],
+  "sections": [
+    {
+      "heading": "General Education and Institutional for the Bachelor of Arts and Bachelor of Science Degrees",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "English Composition (6 semester hours-two courses in English composition) ENGL 101 - Expository Writing 3 Credits ENGL 102 - Argument and Research 3 Credits Arts and Humanities (6 semester hours-one course in each of two disciplines) ____ ___ Arts and Humanities Elective 6 Credits Natural Sciences (7-8 semester hours-two science course, at least one of which shall be a laboratory) ____ ___ Natural Sciences Electives 7/8 Credits Mathematics (3 semester hours-one course in mathematics at or above the college level) MATH ___ Mathematics Elective 3 Credits Social Sciences (6 semester hours-one course in each of two disciplines in social and behavioral sciences) HIST 114 - African American History to 1865 3 Credits or HIST 115 - African American History Since 1865 3 Credits ____ ___ Social Sciences Elective 3 Credits Technology (3 semester hours-one course in technology) ____ ___ Technology Elective 3 Credits Free General Education Electives (9 semester hours-chosen from any category within the General Education Course List) ____ ___ General Education Electives 9 Credits Institutional Requirements Freshman (6 semester hours) ____ ____ Health and Wellness Elective 3 Credits FRSE 101 - Freshman Seminar 3 Credits"
+      ],
+      "items": []
+    },
+    {
+      "heading": "English Composition (6 semester hours-two courses in English composition)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional for the Bachelor of Arts and Bachelor of Science Degrees"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "45319"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "45320"
+        }
+      ]
+    },
+    {
+      "heading": "Arts and Humanities (6 semester hours-one course in each of two disciplines)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional for the Bachelor of Arts and Bachelor of Science Degrees"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ___ Arts and Humanities Elective 6 Credits",
+          "credits": "6"
+        }
+      ]
+    },
+    {
+      "heading": "Natural Sciences (7-8 semester hours-two science course, at least one of which shall be a laboratory)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional for the Bachelor of Arts and Bachelor of Science Degrees"
+      ],
+      "credits": "7-8",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ___ Natural Sciences Electives 7/8 Credits",
+          "credits": "7/8"
+        }
+      ]
+    },
+    {
+      "heading": "Mathematics (3 semester hours-one course in mathematics at or above the college level)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional for the Bachelor of Arts and Bachelor of Science Degrees"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "MATH ___ Mathematics Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Social Sciences (6 semester hours-one course in each of two disciplines in social and behavioral sciences)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional for the Bachelor of Arts and Bachelor of Science Degrees"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "45457"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "45458"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Social Sciences Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Technology (3 semester hours-one course in technology)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional for the Bachelor of Arts and Bachelor of Science Degrees"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ___ Technology Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Free General Education Electives (9 semester hours-chosen from any category within the General Education Course List)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional for the Bachelor of Arts and Bachelor of Science Degrees"
+      ],
+      "credits": "9",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ___ General Education Electives 9 Credits",
+          "credits": "9"
+        }
+      ]
+    },
+    {
+      "heading": "Institutional Requirements Freshman (6 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional for the Bachelor of Arts and Bachelor of Science Degrees"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ____ Health and Wellness Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "FRSE 101 - Freshman Seminar 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "PHIT Core Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PHIT 285",
+          "title": "Intro to Public Health Informatics and Technology",
+          "credits": "3",
+          "coid": "46524"
+        },
+        {
+          "type": "course",
+          "code": "PHIT 320",
+          "title": "Public Health Predictive Analytics",
+          "credits": "3",
+          "coid": "46559"
+        },
+        {
+          "type": "course",
+          "code": "PHIT 480",
+          "title": "Big Data and Analytics for Public Health",
+          "credits": "3",
+          "coid": "46537"
+        },
+        {
+          "type": "course",
+          "code": "PHIT 485",
+          "title": "Special Topics in PHIT",
+          "credits": "3",
+          "coid": "46539"
+        },
+        {
+          "type": "placeholder",
+          "text": "PHIT Elective (Any 300 level DANL, BUIS, COSC or CTEC course) Credits / Units: 61",
+          "credits": null
+        },
+        {
+          "type": "course",
+          "code": "PHIS 305",
+          "title": "Programming for Healthcare",
+          "credits": "3",
+          "coid": "46538"
+        },
+        {
+          "type": "course",
+          "code": "PHIS 361",
+          "title": "Public Health Information Systems Analysis & Design",
+          "credits": "3",
+          "coid": "46518"
+        },
+        {
+          "type": "course",
+          "code": "PHIS 362",
+          "title": "Public Health Data Management",
+          "credits": "3",
+          "coid": "46519"
+        },
+        {
+          "type": "course",
+          "code": "PHIS 410",
+          "title": "Public Health & Clinical Classifications Systems",
+          "credits": "3",
+          "coid": "46517"
+        },
+        {
+          "type": "course",
+          "code": "PHIS 475",
+          "title": "Public Health Informatics Project Management",
+          "credits": "3",
+          "coid": "46521"
+        },
+        {
+          "type": "course",
+          "code": "PHSS 406",
+          "title": "Public Health Research",
+          "credits": "3",
+          "coid": "46544"
+        },
+        {
+          "type": "course",
+          "code": "PHSS 420",
+          "title": "Public Health Strategic Planning",
+          "credits": "3",
+          "coid": "46545"
+        },
+        {
+          "type": "course",
+          "code": "PHSS 450",
+          "title": "Special Topics in Public and Population Health",
+          "credits": "3",
+          "coid": "46556"
+        },
+        {
+          "type": "course",
+          "code": "PHSS 200",
+          "title": "Intro to Human Diseases",
+          "credits": "3",
+          "coid": "46525"
+        },
+        {
+          "type": "course",
+          "code": "PHSS 300",
+          "title": "Health Equity and Social Justice",
+          "credits": "3",
+          "coid": "46561"
+        },
+        {
+          "type": "course",
+          "code": "PHSS 304",
+          "title": "Fundamentals of Epidemiology",
+          "credits": "3",
+          "coid": "46565"
+        },
+        {
+          "type": "course",
+          "code": "PHSS 310",
+          "title": "Organization of Healthcare Facilities",
+          "credits": "3",
+          "coid": "46566"
+        },
+        {
+          "type": "course",
+          "code": "PHSS 350",
+          "title": "Public Health Perspectives",
+          "credits": "3",
+          "coid": "46560"
+        },
+        {
+          "type": "course",
+          "code": "PHSS 490",
+          "title": "Internship",
+          "credits": "4",
+          "coid": "46555"
+        }
+      ]
+    },
+    {
+      "heading": "Other PHIT Program Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "IDIS 240",
+          "title": "Medical Terminology",
+          "credits": "3",
+          "coid": "46439"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MATH 155",
+              "title": "Introduction to Probability & Statistics",
+              "credits": "3",
+              "coid": "45523"
+            },
+            {
+              "type": "course",
+              "code": "PSYC 204",
+              "title": "Statistics I",
+              "credits": "3",
+              "coid": "46016"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "Science GenEd Elective",
+          "credits": null
+        }
+      ]
+    },
+    {
+      "heading": "Sample Program",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Year One",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Semester One",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Year One"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "45405"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "45319"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "SOCI 101",
+              "title": "Introduction to Sociology",
+              "credits": "3",
+              "coid": "46059"
+            },
+            {
+              "type": "course",
+              "code": "PSYC 101",
+              "title": "General Psychology",
+              "credits": "3",
+              "coid": "46012"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "BIOL 101",
+              "title": "Biological Science",
+              "credits": "4",
+              "coid": "45047"
+            },
+            {
+              "type": "course",
+              "code": "BIOL 102",
+              "title": "Introductory Biology",
+              "credits": "4",
+              "coid": "45048"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MATH 141",
+              "title": "Precalculus I",
+              "credits": "3",
+              "coid": "45514"
+            },
+            {
+              "type": "course",
+              "code": "MATH 125",
+              "title": "College Algebra",
+              "credits": "3",
+              "coid": "45511"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Year One",
+        "Semester One"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Semester Two",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Year One"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "45457"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "45458"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "45320"
+        },
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "45451"
+        },
+        {
+          "type": "course",
+          "code": "COSC 110",
+          "title": "Computer Literacy/Application",
+          "credits": "3",
+          "coid": "45174"
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "45132"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Year One",
+        "Semester Two"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Year Two",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Semester One",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Year Two"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 103",
+          "title": "Public Speaking",
+          "credits": "3",
+          "coid": "45133"
+        },
+        {
+          "type": "placeholder",
+          "text": "OR Arts and Humanities GENED Elective 3",
+          "credits": null
+        },
+        {
+          "type": "placeholder",
+          "text": "GENED Elective 3",
+          "credits": null
+        },
+        {
+          "type": "course",
+          "code": "PHSS 200",
+          "title": "Intro to Human Diseases",
+          "credits": "3",
+          "coid": "46525"
+        },
+        {
+          "type": "course",
+          "code": "DANL 280",
+          "title": "Fundamentals of Data Science and Analytics",
+          "credits": "3",
+          "coid": "46399"
+        },
+        {
+          "type": "placeholder",
+          "text": "Natural Science GENED Elective 4",
+          "credits": null
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Year Two",
+        "Semester One"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Semester Two",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Year Two"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MATH 155",
+              "title": "Introduction to Probability & Statistics",
+              "credits": "3",
+              "coid": "45523"
+            },
+            {
+              "type": "course",
+              "code": "PSYC 204",
+              "title": "Statistics I",
+              "credits": "3",
+              "coid": "46016"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "IDIS 240",
+          "title": "Medical Terminology",
+          "credits": "3",
+          "coid": "46439"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 311",
+          "title": "Hum Anat & Physlgy I",
+          "credits": "4",
+          "coid": "45064"
+        },
+        {
+          "type": "placeholder",
+          "text": "OR PHIT Elective",
+          "credits": null
+        },
+        {
+          "type": "placeholder",
+          "text": "GENED Elective",
+          "credits": null
+        },
+        {
+          "type": "course",
+          "code": "PHIT 285",
+          "title": "Intro to Public Health Informatics and Technology",
+          "credits": "3",
+          "coid": "46524"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Year Two",
+        "Semester Two"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Year Three",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Semester One",
+      "level": 3,
+      "path": [
+        "Year Three"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PHSS 300",
+          "title": "Health Equity and Social Justice",
+          "credits": "3",
+          "coid": "46561"
+        },
+        {
+          "type": "course",
+          "code": "PHSS 304",
+          "title": "Fundamentals of Epidemiology",
+          "credits": "3",
+          "coid": "46565"
+        },
+        {
+          "type": "course",
+          "code": "PHSS 310",
+          "title": "Organization of Healthcare Facilities",
+          "credits": "3",
+          "coid": "46566"
+        },
+        {
+          "type": "course",
+          "code": "PHIT 320",
+          "title": "Public Health Predictive Analytics",
+          "credits": "3",
+          "coid": "46559"
+        },
+        {
+          "type": "course",
+          "code": "PHIS 361",
+          "title": "Public Health Information Systems Analysis & Design",
+          "credits": "3",
+          "coid": "46518"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 4,
+      "path": [
+        "Year Three",
+        "Semester One"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Semester Two",
+      "level": 3,
+      "path": [
+        "Year Three"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PHIS 305",
+          "title": "Programming for Healthcare",
+          "credits": "3",
+          "coid": "46538"
+        },
+        {
+          "type": "course",
+          "code": "IDIS 460",
+          "title": "Transcultural Health and Wellness",
+          "credits": "3",
+          "coid": "45943"
+        },
+        {
+          "type": "course",
+          "code": "PHSS 350",
+          "title": "Public Health Perspectives",
+          "credits": "3",
+          "coid": "46560"
+        },
+        {
+          "type": "course",
+          "code": "PHIS 362",
+          "title": "Public Health Data Management",
+          "credits": "3",
+          "coid": "46519"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 4,
+      "path": [
+        "Year Three",
+        "Semester Two"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Year Four",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Semester One",
+      "level": 3,
+      "path": [
+        "Year Four"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PHIS 410",
+          "title": "Public Health & Clinical Classifications Systems",
+          "credits": "3",
+          "coid": "46517"
+        },
+        {
+          "type": "course",
+          "code": "PHSS 420",
+          "title": "Public Health Strategic Planning",
+          "credits": "3",
+          "coid": "46545"
+        },
+        {
+          "type": "placeholder",
+          "text": "PHIT Elective 3",
+          "credits": null
+        },
+        {
+          "type": "course",
+          "code": "PHSS 450",
+          "title": "Special Topics in Public and Population Health",
+          "credits": "3",
+          "coid": "46556"
+        },
+        {
+          "type": "course",
+          "code": "PHIS 475",
+          "title": "Public Health Informatics Project Management",
+          "credits": "3",
+          "coid": "46521"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 4,
+      "path": [
+        "Year Four",
+        "Semester One"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Semester Two",
+      "level": 3,
+      "path": [
+        "Year Four"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PHSS 406",
+          "title": "Public Health Research",
+          "credits": "3",
+          "coid": "46544"
+        },
+        {
+          "type": "course",
+          "code": "PHIT 480",
+          "title": "Big Data and Analytics for Public Health",
+          "credits": "3",
+          "coid": "46537"
+        },
+        {
+          "type": "course",
+          "code": "PHIT 485",
+          "title": "Special Topics in PHIT",
+          "credits": "3",
+          "coid": "46539"
+        },
+        {
+          "type": "course",
+          "code": "PHSS 490",
+          "title": "Internship",
+          "credits": "4",
+          "coid": "46555"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 13",
+      "level": 4,
+      "path": [
+        "Year Four",
+        "Semester Two"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "title": "CAAS Minor",
+  "degree": null,
+  "catalog_year": "2025-2026",
+  "catoid": 29,
+  "poid": 3327,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=29&poid=3327&returnto=2081",
+  "scraped_at": "2026-12-18T21:09:47Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality."
+  ],
+  "courses": [
+    "CAAS 101",
+    "CAAS 220",
+    "CAAS 230",
+    "CAAS 250",
+    "CAAS 260",
+    "CAAS 270",
+    "CAAS 282",
+    "CAAS 314",
+    "CAAS 340",
+    "CAAS 354",
+    "CAAS 412",
+    "CAAS 430"
+  ],
+  "sections": [
+    {
+      "heading": "Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CAAS 101",
+          "title": "Introduction to Child & Adolescent Development",
+          "credits": "3",
+          "coid": "45100"
+        },
+        {
+          "type": "placeholder",
+          "text": "Child Abuse - 3 Semester hours (one Course 260 or 282) from the list below:",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 260",
+          "title": "Child Abuse & Neglect",
+          "credits": "3",
+          "coid": "45102"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 282",
+          "title": "Child Abuse and Family Violence",
+          "credits": "3",
+          "coid": "45105"
+        },
+        {
+          "type": "placeholder",
+          "text": "Sociological Topics & Childhood - 3 Semester hours (one Course 250 or 270) from the list below:",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 250",
+          "title": "Intergenerational Aspects of Family",
+          "credits": "3",
+          "coid": "45101"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 270",
+          "title": "Sociological Issues",
+          "credits": "3",
+          "coid": "45103"
+        },
+        {
+          "type": "placeholder",
+          "text": "Ethics and Policy - 3 Semester hours (one Course 314 or 354) from the list below:",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 314",
+          "title": "Reg, Pol & Adm of Child",
+          "credits": "3",
+          "coid": "45107"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 354",
+          "title": "Legal & Ethical Standards",
+          "credits": "3",
+          "coid": "45110"
+        },
+        {
+          "type": "placeholder",
+          "text": "Two Electives - 6 Semester hours; courses not already used for the above requirements can be used",
+          "credits": "6"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 340",
+          "title": "Childhood Disorders",
+          "credits": "3",
+          "coid": "46232"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 412",
+          "title": "Therapy With Children Adol",
+          "credits": "3",
+          "coid": "45112"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 430",
+          "title": "Child and Adolescent Assessment and Measurement",
+          "credits": "3",
+          "coid": "46233"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 220",
+          "title": "Infancy and Toddlerhood",
+          "credits": "3",
+          "coid": "46230"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 230",
+          "title": "Adolescent Development and Social Change",
+          "credits": "3",
+          "coid": "46231"
+        }
+      ]
+    },
+    {
+      "heading": "Total Semester Hours: 18",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

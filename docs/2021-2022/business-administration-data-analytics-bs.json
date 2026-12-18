@@ -1,0 +1,665 @@
+{
+  "title": "Business Administration - Data Analytics, BS",
+  "degree": "BS",
+  "catalog_year": "2021-2022",
+  "catoid": 15,
+  "poid": 1386,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=15&poid=1386&returnto=1163",
+  "scraped_at": "2026-12-18T20:42:45Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "Data is everywhere and analysts are using that data every day to help organizations make critical business decisions. From predicting spending habits to monitoring the growth of a public health crisis, data scientists collect, manage and analyze the data needed to make informed decisions. With guidance from expert College of Business faculty at Bowie State, today’s business administration majors studying data analytics are preparing to become tomorrow’s leaders in this fast-growing field. Problem-based learning, capstone projects and application of latest information technology are the foundation of the program, providing students with a high-impact, experiential education that positions them for success.",
+    "The Data Analytics Concentration program goals are:",
+    "The expected learning outcomes for the Data Analytics Concentration expected learning are:",
+    "Curriculum Design, Program Modality, and Related Learning Outcomes",
+    "The Data Analytics concentration requirements include 1 pre-requisite course to be used as a general elective, 1 fundamental course, 4 required courses and a capstone course, and 2 elective courses, i.e., total of 8 three credit courses (24 credit hours). A listing of the concentration courses is provided in Table 3 and the course descriptions are included immediately thereafter. Computer Applications for Business (BUIS 260) is pre-requisite before beginning the concentration sequence of courses. Other computer science or computer technology courses maybe substituted to satisfy concentration requirements."
+  ],
+  "courses": [
+    "BUIS 305",
+    "BUIS 362",
+    "BUIS 462",
+    "DANL 280",
+    "DANL 340",
+    "DANL 480",
+    "DANL 490"
+  ],
+  "sections": [
+    {
+      "heading": "Data Analytics Concentration Courses",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "DANL 280",
+          "title": "Fundamentals of Data Science and Analytics",
+          "credits": "3",
+          "coid": "20863"
+        },
+        {
+          "type": "course",
+          "code": "DANL 340",
+          "title": "Visualization and Visual Analytics",
+          "credits": "3",
+          "coid": "20864"
+        },
+        {
+          "type": "course",
+          "code": "DANL 480",
+          "title": "Big Data Analytics",
+          "credits": "3",
+          "coid": "20865"
+        },
+        {
+          "type": "course",
+          "code": "DANL 490",
+          "title": "Capstone in Data Analytics",
+          "credits": null,
+          "coid": "20866"
+        },
+        {
+          "type": "course",
+          "code": "BUIS 362",
+          "title": "Database for Business",
+          "credits": "3",
+          "coid": "19558"
+        },
+        {
+          "type": "course",
+          "code": "BUIS 462",
+          "title": "Decision Science and Analytics",
+          "credits": "3",
+          "coid": "19561"
+        },
+        {
+          "type": "course",
+          "code": "BUIS 305",
+          "title": "Introduction to Object-Oriented Programming",
+          "credits": "3",
+          "coid": "19555"
+        }
+      ]
+    },
+    {
+      "heading": "Sample Program",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "19782"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MATH 125",
+              "title": "College Algebra",
+              "credits": "3",
+              "coid": "19975"
+            },
+            {
+              "type": "course",
+              "code": "MATH 141",
+              "title": "Precalculus I",
+              "credits": "3",
+              "coid": "19978"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "19868"
+        },
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "19914"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "PHSC 100",
+              "title": "Physical Science",
+              "credits": "4",
+              "coid": "20456"
+            },
+            {
+              "type": "course",
+              "code": "PHSC 101",
+              "title": "Earth Science I",
+              "credits": "4",
+              "coid": "20458"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "19783"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 101",
+          "title": "Introduction to Business",
+          "credits": "3",
+          "coid": "20019"
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "19595"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 203",
+          "title": "Oceanus",
+          "credits": "3",
+          "coid": "19517"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "19920"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "19921"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophmore Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophmore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MGMT 241",
+          "title": "Principles of Management",
+          "credits": "3",
+          "coid": "20022"
+        },
+        {
+          "type": "course",
+          "code": "ECON 211",
+          "title": "Prin of Macroeconomics",
+          "credits": "3",
+          "coid": "19726"
+        },
+        {
+          "type": "course",
+          "code": "ACCT 211",
+          "title": "Principles of Accounting I",
+          "credits": "3",
+          "coid": "19406"
+        },
+        {
+          "type": "course",
+          "code": "BUIS 260",
+          "title": "Computer AppS for Business",
+          "credits": "3",
+          "coid": "19554"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 103",
+          "title": "Introduction to the Principles of Reasoning",
+          "credits": "3",
+          "coid": "20444"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophmore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophmore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ECON 212",
+          "title": "Prin of Microeconomics",
+          "credits": "3",
+          "coid": "19727"
+        },
+        {
+          "type": "course",
+          "code": "DANL 280",
+          "title": "Fundamentals of Data Science and Analytics",
+          "credits": "3",
+          "coid": "20863"
+        },
+        {
+          "type": "course",
+          "code": "ACCT 212",
+          "title": "Principles of Accounting II",
+          "credits": "3",
+          "coid": "19407"
+        },
+        {
+          "type": "course",
+          "code": "BUIS 360",
+          "title": "Information Systems for Management",
+          "credits": "3",
+          "coid": "19556"
+        },
+        {
+          "type": "course",
+          "code": "MKTG 231",
+          "title": "Principles of Marketing",
+          "credits": "3",
+          "coid": "20059"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophmore Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BUIS 305",
+          "title": "Introduction to Object-Oriented Programming",
+          "credits": "3",
+          "coid": "19555"
+        },
+        {
+          "type": "course",
+          "code": "ECON 321",
+          "title": "Money, Banking and Financial Markets",
+          "credits": "3",
+          "coid": "19731"
+        },
+        {
+          "type": "course",
+          "code": "BUAD 350",
+          "title": "Business Law I",
+          "credits": "3",
+          "coid": "19547"
+        },
+        {
+          "type": "course",
+          "code": "ECON 351",
+          "title": "Bus/Econ Stat I",
+          "credits": "3",
+          "coid": "19735"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 356",
+          "title": "Professional Development I",
+          "credits": "2",
+          "coid": "20728"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 358",
+          "title": "Professional Development II",
+          "credits": "1",
+          "coid": "20729"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FINA 320",
+          "title": "Principles of Finance",
+          "credits": "3",
+          "coid": "19849"
+        },
+        {
+          "type": "course",
+          "code": "BUIS 362",
+          "title": "Database for Business",
+          "credits": "3",
+          "coid": "19558"
+        },
+        {
+          "type": "course",
+          "code": "ECON 483",
+          "title": "Quantitative Methods Dm",
+          "credits": "3",
+          "coid": "19746"
+        },
+        {
+          "type": "course",
+          "code": "DANL 340",
+          "title": "Visualization and Visual Analytics",
+          "credits": "3",
+          "coid": "20864"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 361",
+          "title": "Tech & Report Writing I",
+          "credits": "3",
+          "coid": "19821"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BUIS 462",
+          "title": "Decision Science and Analytics",
+          "credits": "3",
+          "coid": "19561"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 344",
+          "title": "Organizational Behavior",
+          "credits": "3",
+          "coid": "20024"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 480",
+          "title": "Production and Oper Mgmt",
+          "credits": "3",
+          "coid": "20041"
+        },
+        {
+          "type": "placeholder",
+          "text": "DANL Elective 1 Credit 3",
+          "credits": "1"
+        },
+        {
+          "type": "placeholder",
+          "text": "BINS Elective (BUIS 458 or 400) Credit 3",
+          "credits": null
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "DANL 480",
+          "title": "Big Data Analytics",
+          "credits": "3",
+          "coid": "20865"
+        },
+        {
+          "type": "course",
+          "code": "DANL 490",
+          "title": "Capstone in Data Analytics",
+          "credits": null,
+          "coid": "20866"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 440",
+          "title": "Business Strategy & Pol",
+          "credits": "3",
+          "coid": "20033"
+        },
+        {
+          "type": "placeholder",
+          "text": "DANL Elective 2 Credit 3",
+          "credits": "2"
+        },
+        {
+          "type": "placeholder",
+          "text": "Gen Elective Credit 3",
+          "credits": null
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

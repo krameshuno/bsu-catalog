@@ -1,0 +1,128 @@
+{
+  "title": "Mathematics Minor",
+  "degree": null,
+  "catalog_year": "2021-2022",
+  "catoid": 15,
+  "poid": 1335,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=15&poid=1335&returnto=1163",
+  "scraped_at": "2026-12-18T20:46:35Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "A minor in Mathematics can be earned by completing the following list of courses, each with a grade of “C” or better."
+  ],
+  "courses": [
+    "MATH 155",
+    "MATH 225",
+    "MATH 226",
+    "MATH 228",
+    "MATH 232",
+    "MATH 252",
+    "MATH 300",
+    "MATH 305",
+    "MATH 320",
+    "PHYS 271",
+    "PHYS 272"
+  ],
+  "sections": [
+    {
+      "heading": "Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 155",
+          "title": "Introduction Probability & Statistics",
+          "credits": "3",
+          "coid": "19987"
+        },
+        {
+          "type": "course",
+          "code": "MATH 225",
+          "title": "Calculus I",
+          "credits": "4",
+          "coid": "19983"
+        },
+        {
+          "type": "course",
+          "code": "MATH 226",
+          "title": "Calculus II",
+          "credits": "4",
+          "coid": "19984"
+        },
+        {
+          "type": "course",
+          "code": "MATH 228",
+          "title": "Linear Algebra",
+          "credits": "3",
+          "coid": "19985"
+        },
+        {
+          "type": "course",
+          "code": "MATH 232",
+          "title": "Multivariable Calculus",
+          "credits": "4",
+          "coid": "19986"
+        },
+        {
+          "type": "course",
+          "code": "MATH 252",
+          "title": "Computational Methods",
+          "credits": "3",
+          "coid": "19988"
+        },
+        {
+          "type": "course",
+          "code": "MATH 300",
+          "title": "Differential Equations",
+          "credits": "3",
+          "coid": "19990"
+        },
+        {
+          "type": "course",
+          "code": "MATH 305",
+          "title": "Prelude to Advanced Math",
+          "credits": "3",
+          "coid": "19991"
+        },
+        {
+          "type": "course",
+          "code": "MATH 320",
+          "title": "Introductionto Number Theory",
+          "credits": "3",
+          "coid": "19993"
+        },
+        {
+          "type": "course",
+          "code": "PHYS 271",
+          "title": "General Physics I",
+          "credits": "4",
+          "coid": "20464"
+        },
+        {
+          "type": "course",
+          "code": "PHYS 272",
+          "title": "General Physics II",
+          "credits": "4",
+          "coid": "20465"
+        }
+      ]
+    },
+    {
+      "heading": "Total Semester Hours: 40",
+      "level": 3,
+      "path": [
+        "Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Geography Minor",
+  "degree": null,
+  "catalog_year": "2019-2020",
+  "catoid": 9,
+  "poid": 691,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=9&poid=691&returnto=852",
+  "scraped_at": "2026-12-18T20:35:01Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "Geography is a specialized field of study and is basic to a liberal arts education. The Geography Track is concerned with the reality of the human habitat in regional environments; with the ways space is organized for economic, social and political purposes; with the manner in which natural resources are utilized and developed and their uses; and with the relationships between these considerations and public policy. Its sphere is the whole world. Students who wish to complete the track in geography must earn a grade of “C” or higher in all Geography courses."
+  ],
+  "courses": [
+    "GEOG 101",
+    "GEOG 102"
+  ],
+  "sections": [
+    {
+      "heading": "Core Requirements (15 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "15",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "GEOG 101",
+          "title": "Elements of Geography",
+          "credits": "3",
+          "coid": "9649"
+        },
+        {
+          "type": "course",
+          "code": "GEOG 102",
+          "title": "Elements of Geography",
+          "credits": "3",
+          "coid": "9650"
+        },
+        {
+          "type": "placeholder",
+          "text": "GEOG ___ Geography Electives 9 Credits",
+          "credits": "9"
+        }
+      ]
+    },
+    {
+      "heading": "Total Semester Hours: 15",
+      "level": 3,
+      "path": [
+        "Core Requirements (15 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

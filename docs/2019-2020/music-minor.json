@@ -1,0 +1,74 @@
+{
+  "title": "Music Minor",
+  "degree": null,
+  "catalog_year": "2019-2020",
+  "catoid": 9,
+  "poid": 678,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=9&poid=678&returnto=852",
+  "scraped_at": "2026-12-18T20:35:35Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "Students who wish to pursue a minor in music are required to complete the following:"
+  ],
+  "courses": [
+    "MUSC 145",
+    "MUSC 155",
+    "MUSC 156"
+  ],
+  "sections": [
+    {
+      "heading": "Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MUSC 155",
+          "title": "Basic Music Theory (Theory I)",
+          "credits": "3",
+          "coid": "10146"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 156",
+          "title": "Intermediate Music Theory (Theory II)",
+          "credits": "3",
+          "coid": "10147"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 145",
+          "title": "Music History to 1810",
+          "credits": "3",
+          "coid": "10144"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA ___ Ensembles 4 Credits",
+          "credits": "4"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA ___ Peformances Studies 5 Credits",
+          "credits": "5"
+        }
+      ]
+    },
+    {
+      "heading": "Total Semester Hours: 18",
+      "level": 3,
+      "path": [
+        "Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

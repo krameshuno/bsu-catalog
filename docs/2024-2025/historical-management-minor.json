@@ -1,0 +1,177 @@
+{
+  "title": "Historical Management Minor",
+  "degree": null,
+  "catalog_year": "2024-2025",
+  "catoid": 28,
+  "poid": 3177,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=28&poid=3177&returnto=2041",
+  "scraped_at": "2026-12-18T21:04:07Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "The historical management minor enables students to seek careers in a variety of professions as archivists, records managers, museum curators, and librarians in both the public and private sectors. In addition to theoretical preparation, historical management offers the candidate fieldwork experience with some institutions in the greater Washington area."
+  ],
+  "courses": [
+    "ART 200",
+    "ART 299",
+    "ART 404",
+    "ART 405",
+    "HIST 204",
+    "HIST 205",
+    "HIST 260",
+    "HIST 305",
+    "HIST 307",
+    "HIST 308",
+    "HIST 400",
+    "HIST 460",
+    "MUSC 345",
+    "THEA 410",
+    "VCDM 365",
+    "VCDM 408"
+  ],
+  "sections": [
+    {
+      "heading": "Core Requirement",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "HIST 460",
+          "title": "Fieldwork in Historical Management",
+          "credits": "6",
+          "coid": "43843"
+        }
+      ]
+    },
+    {
+      "heading": "History Electives (3 classes)",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "HIST 204",
+          "title": "Black Women’s History",
+          "credits": "3",
+          "coid": "43815"
+        },
+        {
+          "type": "course",
+          "code": "HIST 205",
+          "title": "Introduction to Women’s Studies",
+          "credits": "3",
+          "coid": "43816"
+        },
+        {
+          "type": "course",
+          "code": "HIST 260",
+          "title": "African Diaspora History Thru Film",
+          "credits": "3",
+          "coid": "43817"
+        },
+        {
+          "type": "course",
+          "code": "HIST 305",
+          "title": "Civil War and Reconstruction",
+          "credits": "3",
+          "coid": "43820"
+        },
+        {
+          "type": "course",
+          "code": "HIST 307",
+          "title": "Contemporary America Since World War II",
+          "credits": "3",
+          "coid": "43822"
+        },
+        {
+          "type": "course",
+          "code": "HIST 400",
+          "title": "American Intellectual History",
+          "credits": "3",
+          "coid": "43838"
+        },
+        {
+          "type": "course",
+          "code": "HIST 308",
+          "title": "The Long Black Freedom Struggle",
+          "credits": null,
+          "coid": "44685"
+        }
+      ]
+    },
+    {
+      "heading": "Fine & Performing Arts Elective (1 class)",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ART 200",
+          "title": "African Art: Past and Present",
+          "credits": "3",
+          "coid": "44561"
+        },
+        {
+          "type": "course",
+          "code": "ART 299",
+          "title": "Art Survey",
+          "credits": "3",
+          "coid": "43333"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 365",
+          "title": "History of Fashion",
+          "credits": "3",
+          "coid": "44563"
+        },
+        {
+          "type": "course",
+          "code": "ART 404",
+          "title": "History of Modern Art",
+          "credits": "3",
+          "coid": "43350"
+        },
+        {
+          "type": "course",
+          "code": "ART 405",
+          "title": "African American Art History",
+          "credits": "3",
+          "coid": "43351"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 408",
+          "title": "Visual Culture",
+          "credits": "3",
+          "coid": "43352"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 345",
+          "title": "Black American Music",
+          "credits": "3",
+          "coid": "44278"
+        },
+        {
+          "type": "course",
+          "code": "THEA 410",
+          "title": "African American Performance and Theatre History",
+          "credits": "3",
+          "coid": "44547"
+        }
+      ]
+    }
+  ]
+}

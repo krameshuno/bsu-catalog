@@ -1,0 +1,119 @@
+{
+  "title": "Visual Culture & Museum Studies Minor (VCMS)",
+  "degree": null,
+  "catalog_year": "2019-2020",
+  "catoid": 9,
+  "poid": 675,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=9&poid=675&returnto=852",
+  "scraped_at": "2026-12-18T20:36:14Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Software:",
+    "Students also have access to the latest technology and equipment in digital video production, visual effects, lighting and digital photography, green screen and backdrops. Art students may also have access (with permission from VCDMA faculty and requests from Art faculty) for research, printing, scanning and limited internet access in the VCDMA digital arts lab, usually 6 to 7 days of the week with evening and weekend lab access; as well as DVD’s, materials, books, professional and industry journals dedicated to art/design, visual communication, animation, media studies, etc. both in the lab and also in the undergraduate library. The DFPA provides 18-hour access to studios for design, digital imaging, drawing, painting, printmaking, sculpture, traditional arts & crafts and ceramics. There is also access for students to traditional and digital photography equipment and darkrooms. Students also have access to the BSU X Seed, the university’s (and one of the country’s) fastest supercomputers, for production, storage, rendering, research and collaboration with other departments, schools and universities worldwide.",
+    "Students in Art (Studio) has access for research from a variety of sources such as art and design periodicals, journals, resources and more, that cover various software training and tutorials, including subscriptions to Communication Arts, Computer Arts, and other professional art/design, history, theory & criticism; media arts, books, DVDs, films, magazines and online resources.",
+    "BOWIEHAUS is a student based art/design and marketing incubator and research project. Its goal is to teach Art & VCDMA students how to design products and/or services; and to provide opportunities for students to gain experience in marketing those products through sound business practices. Art, design and technology are combined with business entrepreneurship to prepare students to become successful before and after graduation.",
+    "The Artist Guild is a creative arts organization for students studying Art and Visual Communication and Digital Media Arts, but is open to all other students who are interested in promoting the visual arts. One of the guild’s purposes is to raise and maintain a high standard of quality of visual art, design, and visual communication, networking with art and design professionals, and to produce awareness in visual arts on campus, with other institutions and HBCUs, and throughout the community. Membership in the Artist Guild is mandatory for all Art/VCDMA students.",
+    "Students are also encouraged to join and participate in regular workshops, meetings, salons, presentations (on and off campus) sponsored by arts/design or media related organizations such as: the American Graphics Arts Association (AIGA), The Art Director’s Club of DC, Black Artists of DC, Animator’s Association (ASIFA), The National Conference of Artists (NCA), College Arts Association (CCA), National Arts Educator’s Association (NAEA); The Association of Independent Video & Filmmakers (AIVF), FocusOnDesign, The Washington Project for the Arts, the International Game Developer’s Association and the National Alliance of Artists from Historically Black Colleges and Universities (NAAHBCU), SIGGRAPH, Cultural Development Corporation, and many more. Many local designers, digital and traditional artists, animators and filmmakers regularly come to the Art/VCDMA program and the DFPA to give participate in career days, exhibitions, guest lectures, conduct workshops and portfolio reviews."
+  ],
+  "courses": [
+    "ART 200",
+    "ART 301",
+    "ART 302",
+    "ART 404",
+    "ART 405",
+    "ART 490",
+    "ART 491",
+    "ART 498",
+    "VCDM 408"
+  ],
+  "sections": [
+    {
+      "heading": "Visual Culture & Museum Studies Minor 25-27 Credits total:",
+      "level": 2,
+      "path": [],
+      "credits": "25-27",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ART 200",
+          "title": "African Art: Past and Present",
+          "credits": "3",
+          "coid": "10451"
+        },
+        {
+          "type": "course",
+          "code": "ART 301",
+          "title": "Art History I (Prehistoric through Gothic)",
+          "credits": "3",
+          "coid": "9220"
+        },
+        {
+          "type": "course",
+          "code": "ART 302",
+          "title": "Art History II (Renaissance Through Romantic)",
+          "credits": "3",
+          "coid": "9221"
+        },
+        {
+          "type": "course",
+          "code": "ART 404",
+          "title": "History of Modern Art",
+          "credits": "3",
+          "coid": "9236"
+        },
+        {
+          "type": "course",
+          "code": "ART 405",
+          "title": "African American Art History",
+          "credits": "3",
+          "coid": "9237"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 408",
+          "title": "Visual Culture: Contemporary Issues in Art, Aesthetics, and Culture",
+          "credits": "3",
+          "coid": "9238"
+        },
+        {
+          "type": "course",
+          "code": "ART 490",
+          "title": "Museum, Gallery & Studio Seminar",
+          "credits": "3",
+          "coid": "9241"
+        },
+        {
+          "type": "placeholder",
+          "text": "ART ___ Art Studio course as approved by advisor 3 Credits (Choose one: ART 101, 102, 110, 210, 230, 250, 295, 270, 310, 320, 310, 390)",
+          "credits": "3"
+        },
+        {
+          "type": "note",
+          "text": "Choose one:"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "ART 491",
+              "title": "Internship in Art and Visual Communication",
+              "credits": "3",
+              "coid": "9242"
+            },
+            {
+              "type": "course",
+              "code": "ART 498",
+              "title": "Senior Exhibition and Thesis",
+              "credits": "3",
+              "coid": "9244"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

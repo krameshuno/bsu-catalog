@@ -1,0 +1,941 @@
+{
+  "title": "Psychology, BS",
+  "degree": "BS",
+  "catalog_year": "2020-2021",
+  "catoid": 10,
+  "poid": 833,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=10&poid=833&returnto=893",
+  "scraped_at": "2026-12-18T20:38:30Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality."
+  ],
+  "courses": [
+    "BIOL 101",
+    "COMM 101",
+    "COSC 110",
+    "ENGL 101",
+    "ENGL 102",
+    "ENGL 361",
+    "FRSE 101",
+    "HIST 114",
+    "HIST 115",
+    "MATH 125",
+    "PSYC 101",
+    "PSYC 200",
+    "PSYC 202",
+    "PSYC 204",
+    "PSYC 205",
+    "PSYC 302",
+    "PSYC 307",
+    "PSYC 308",
+    "PSYC 311",
+    "PSYC 320",
+    "PSYC 340",
+    "PSYC 403",
+    "PSYC 404",
+    "PSYC 410",
+    "PSYC 411",
+    "PSYC 414",
+    "PSYC 415",
+    "PSYC 431",
+    "SOCI 101"
+  ],
+  "sections": [
+    {
+      "heading": "Bachelor of Science in Psychology",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Core Requirements (40 semester Hours)",
+      "level": 3,
+      "path": [
+        "Bachelor of Science in Psychology"
+      ],
+      "credits": "40",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PSYC 101",
+          "title": "General Psychology",
+          "credits": "3",
+          "coid": "11710"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 200",
+          "title": "Introduction to Psychopathology",
+          "credits": "3",
+          "coid": "11712"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 202",
+          "title": "Learning and Memory",
+          "credits": "3",
+          "coid": "11713"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 204",
+          "title": "Statistics I",
+          "credits": "3",
+          "coid": "11714"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 205",
+          "title": "Research Methods in Psychology",
+          "credits": "4",
+          "coid": "11715"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 302",
+          "title": "Childhood and Adolescence",
+          "credits": "3",
+          "coid": "11719"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 307",
+          "title": "Psychology of Personality",
+          "credits": "3",
+          "coid": "11720"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 308",
+          "title": "Social Psychology",
+          "credits": "3",
+          "coid": "11721"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 311",
+          "title": "Cross-Cultural Psychology",
+          "credits": "3",
+          "coid": "11724"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 320",
+          "title": "Physiological Psychology",
+          "credits": "3",
+          "coid": "11726"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 340",
+          "title": "Statistics II",
+          "credits": "3",
+          "coid": "11739"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 404",
+          "title": "Psychological Testing",
+          "credits": "3",
+          "coid": "11732"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 415",
+          "title": "Cognitive Psychology",
+          "credits": "3",
+          "coid": "11903"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 431",
+          "title": "Seminar in Psychology",
+          "credits": "3",
+          "coid": "11737"
+        },
+        {
+          "type": "placeholder",
+          "text": "PSYC ____ - Psychology Electives 9 Credits",
+          "credits": "9"
+        }
+      ]
+    },
+    {
+      "heading": "Psychology Track (15 semester Hours",
+      "level": 4,
+      "path": [
+        "Bachelor of Science in Psychology",
+        "Core Requirements (40 semester Hours)"
+      ],
+      "credits": "15",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Tutoring and Mentoring Track",
+      "level": 5,
+      "path": [
+        "Bachelor of Science in Psychology",
+        "Core Requirements (40 semester Hours)",
+        "Psychology Track (15 semester Hours"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PSYC 403",
+          "title": "Industrial/Organizational Psychology",
+          "credits": "3",
+          "coid": "11731"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 410",
+          "title": "Group Dynamics",
+          "credits": "3",
+          "coid": "11734"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 411",
+          "title": "Psychology Teaching and Mentorship Experience I",
+          "credits": "3",
+          "coid": "11901"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 414",
+          "title": "Psychology of Teachng and Mentorship Experience II",
+          "credits": "3",
+          "coid": "11902"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 361",
+          "title": "Technical Writing",
+          "credits": "3",
+          "coid": "11055"
+        }
+      ]
+    },
+    {
+      "heading": "General Education And Institutional Requirements",
+      "level": 3,
+      "path": [
+        "Bachelor of Science in Psychology"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "See catalog for the full list of University General Education and Institutional Requirements."
+      ],
+      "items": []
+    },
+    {
+      "heading": "English Composition (6 Semester Hours)",
+      "level": 4,
+      "path": [
+        "Bachelor of Science in Psychology",
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "11016"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "11017"
+        }
+      ]
+    },
+    {
+      "heading": "Arts and Humanities (6 semester hours)",
+      "level": 4,
+      "path": [
+        "Bachelor of Science in Psychology",
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "10829"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Arts and Humanities Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Social Sciences (6 semester hours)",
+      "level": 4,
+      "path": [
+        "Bachelor of Science in Psychology",
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SOCI 101",
+          "title": "Introduction to Sociology",
+          "credits": "3",
+          "coid": "11757"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "11154"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "11155"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Sciences (8 semester hours)",
+      "level": 4,
+      "path": [
+        "Bachelor of Science in Psychology",
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "8",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 101",
+          "title": "Biological Science",
+          "credits": "4",
+          "coid": "10743"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Science Elective 4 Credits",
+          "credits": "4"
+        }
+      ]
+    },
+    {
+      "heading": "Mathematics (3 semester hours)",
+      "level": 4,
+      "path": [
+        "Bachelor of Science in Psychology",
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 125",
+          "title": "College Algebra",
+          "credits": "3",
+          "coid": "11209"
+        }
+      ]
+    },
+    {
+      "heading": "Technology (3 semester hours)",
+      "level": 4,
+      "path": [
+        "Bachelor of Science in Psychology",
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 110",
+          "title": "Computer Literacy and Applications",
+          "credits": "3",
+          "coid": "10871"
+        }
+      ]
+    },
+    {
+      "heading": "General Education Elective (9 semeser hours)",
+      "level": 4,
+      "path": [
+        "Bachelor of Science in Psychology",
+        "General Education And Institutional Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "(Any course from the General Education list of courses)"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Institutional Requirement (6 semeser hours)",
+      "level": 4,
+      "path": [
+        "Bachelor of Science in Psychology",
+        "General Education And Institutional Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "11102"
+        },
+        {
+          "type": "placeholder",
+          "text": "_____ ___ Health and Wellness Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 4,
+      "path": [
+        "Bachelor of Science in Psychology",
+        "General Education And Institutional Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Students are encouraged to take SUMMER and WINTER courses in order to have a manageable semester load.",
+        "Note: The Department reserves the right to specify suitable, program specific general education courses, in keeping with COMAR, for its majors."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Sample Program",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "11016"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "11102"
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "10829"
+        },
+        {
+          "type": "course",
+          "code": "MATH 125",
+          "title": "College Algebra",
+          "credits": "3",
+          "coid": "11209"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 101",
+          "title": "Introduction to Sociology",
+          "credits": "3",
+          "coid": "11757"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PSYC 101",
+          "title": "General Psychology",
+          "credits": "3",
+          "coid": "11710"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 101",
+          "title": "Biological Science",
+          "credits": "4",
+          "coid": "10743"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "11017"
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "10829"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "11154"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "11155"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PSYC 204",
+          "title": "Statistics I",
+          "credits": "3",
+          "coid": "11714"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 200",
+          "title": "Introduction to Psychopathology",
+          "credits": "3",
+          "coid": "11712"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Arts and Humanities Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Natural Science w/Lab Elective 4 Credits",
+          "credits": "4"
+        },
+        {
+          "type": "course",
+          "code": "COSC 110",
+          "title": "Computer Literacy and Applications",
+          "credits": "3",
+          "coid": "10871"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PSYC 202",
+          "title": "Learning and Memory",
+          "credits": "3",
+          "coid": "11713"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 205",
+          "title": "Research Methods in Psychology",
+          "credits": "4",
+          "coid": "11715"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 340",
+          "title": "Statistics II",
+          "credits": "3",
+          "coid": "11739"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ General Education Elective 6 Credits",
+          "credits": "6"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PSYC 302",
+          "title": "Childhood and Adolescence",
+          "credits": "3",
+          "coid": "11719"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 307",
+          "title": "Psychology of Personality",
+          "credits": "3",
+          "coid": "11720"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 308",
+          "title": "Social Psychology",
+          "credits": "3",
+          "coid": "11721"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 311",
+          "title": "Cross-Cultural Psychology",
+          "credits": "3",
+          "coid": "11724"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ General Education Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PSYC 320",
+          "title": "Physiological Psychology",
+          "credits": "3",
+          "coid": "11726"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 415",
+          "title": "Cognitive Psychology",
+          "credits": "3",
+          "coid": "11903"
+        },
+        {
+          "type": "placeholder",
+          "text": "PSYC ____ Psychology Electives 6 Credits",
+          "credits": "6"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ General Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PSYC 404",
+          "title": "Psychological Testing",
+          "credits": "3",
+          "coid": "11732"
+        },
+        {
+          "type": "placeholder",
+          "text": "PSYC ____ Psychology Electives 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ General Elective 9 Credits",
+          "credits": "9"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PSYC 431",
+          "title": "Seminar in Psychology",
+          "credits": "3",
+          "coid": "11737"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ General Elective 9 Credits",
+          "credits": "9"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 12",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

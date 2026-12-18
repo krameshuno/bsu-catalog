@@ -1,0 +1,112 @@
+{
+  "title": "Upper Division Certificate in Cloud Application Solutions",
+  "degree": null,
+  "catalog_year": "2022-2023",
+  "catoid": 17,
+  "poid": 1747,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1747&returnto=1266",
+  "scraped_at": "2026-12-18T20:53:45Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "The Cloud Applications Solutions Upper Division certificate consists of 300 and 400-level courses. The certificate is open to BSU Computer Science majors, undergraduate majors at BSU interested in acquiring cloud computing skills, and any professionals outside of BSU who want to reskill.",
+    "The prerequisites or equivalent needed for the Cybersecurity Certificate program, for students coming in from outside the Computer Science major are:",
+    "1. COSC 112 Computer Science I (4 credits)",
+    "2. COSC 113 Computer Science II (4 credits)",
+    "3. COSC 214 Data Structures and Algorithms (4 credits)",
+    "A student with programming experience may request a waiver of the COSC 112,113, and 214."
+  ],
+  "courses": [
+    "COSC 330",
+    "COSC 381",
+    "COSC 383",
+    "COSC 439",
+    "COSC 465",
+    "COSC 481",
+    "COSC 492"
+  ],
+  "sections": [
+    {
+      "heading": "Upper Division Cloud Computing Certificate requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Required (12 credits)",
+      "level": 3,
+      "path": [
+        "Upper Division Cloud Computing Certificate requirements"
+      ],
+      "credits": "12",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 330",
+          "title": "Systems Programming I",
+          "credits": "3",
+          "coid": "23789"
+        },
+        {
+          "type": "course",
+          "code": "COSC 465",
+          "title": "Software Engineering",
+          "credits": "3",
+          "coid": "23809"
+        },
+        {
+          "type": "course",
+          "code": "COSC 381",
+          "title": "Cloud Essentials for Developers",
+          "credits": "3",
+          "coid": "26694"
+        },
+        {
+          "type": "course",
+          "code": "COSC 383",
+          "title": "Cloud Applications Development",
+          "credits": null,
+          "coid": "26720"
+        }
+      ]
+    },
+    {
+      "heading": "Choose one from the following (3 credits)",
+      "level": 3,
+      "path": [
+        "Upper Division Cloud Computing Certificate requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 439",
+          "title": "Big Data Systems",
+          "credits": null,
+          "coid": "25050"
+        },
+        {
+          "type": "course",
+          "code": "COSC 481",
+          "title": "Secure Cloud Applications",
+          "credits": "3",
+          "coid": "26721"
+        },
+        {
+          "type": "course",
+          "code": "COSC 492",
+          "title": "Selected Topics in Computer Science",
+          "credits": "3",
+          "coid": "23814"
+        }
+      ]
+    }
+  ]
+}

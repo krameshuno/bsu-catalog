@@ -1,0 +1,116 @@
+{
+  "title": "Museum Studies and Visual Culture Minor",
+  "degree": null,
+  "catalog_year": "2022-2023",
+  "catoid": 17,
+  "poid": 1571,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1571&returnto=1266",
+  "scraped_at": "2026-12-18T20:52:30Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "The Prince George’s County, Baltimore/DC metropolitan area is surrounded by countless opportunities related to fine arts, preservation and research in the visual arts. The minor was created to support students who have an interest in careers and research areas related to art history, theory, criticism, as well as pop culture and museum-related studies. The minor will also empower and prepare students for working in the local and national museum, galleries and arts organizations.",
+    "Students are also required to assist with ART 498 Senior Thesis & Gallery Seminar and/or ART 491 Internship & Apprenticeship in Art/ Visual Communications to assist with art research, preservation, exhibition preparation and removal in both the Amos White IV Gallery of Art & Harambee Gallery in the Department of Fine & Performing Arts, and online galleries via the DFPA or ART/VCDMA website, for a minimum of one semester. Students must successfully pass a minimum of 24 credits hours in art history, studio and/or related courses. Students should speak to an advisor for approved courses."
+  ],
+  "courses": [
+    "ANTH 102",
+    "ART 200",
+    "ART 301",
+    "ART 302",
+    "ART 404",
+    "ART 405",
+    "HIST 114",
+    "VCDM 408",
+    "VCDM 490"
+  ],
+  "sections": [
+    {
+      "heading": "Museum Studies and Visual Culture Minor 25-27 Credits total:",
+      "level": 2,
+      "path": [],
+      "credits": "25-27",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ART 200",
+          "title": "African Art: Past and Present",
+          "credits": "3",
+          "coid": "24813"
+        },
+        {
+          "type": "course",
+          "code": "ART 301",
+          "title": "Art History I (Prehistoric through Gothic)",
+          "credits": "3",
+          "coid": "23586"
+        },
+        {
+          "type": "course",
+          "code": "ART 302",
+          "title": "Art History II (Renaissance Through Romantic)",
+          "credits": "3",
+          "coid": "23587"
+        },
+        {
+          "type": "course",
+          "code": "ART 404",
+          "title": "History of Modern Art",
+          "credits": "3",
+          "coid": "23602"
+        },
+        {
+          "type": "course",
+          "code": "ART 405",
+          "title": "African American Art History",
+          "credits": "3",
+          "coid": "23603"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 408",
+          "title": "Visual Culture",
+          "credits": "3",
+          "coid": "23604"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 490",
+          "title": "Museum, Gallery, and Studio Seminar",
+          "credits": "3",
+          "coid": "23647"
+        },
+        {
+          "type": "note",
+          "text": "Choose one:"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "24063"
+            },
+            {
+              "type": "course",
+              "code": "ANTH 102",
+              "title": "Introduction to Anthropology",
+              "credits": "3",
+              "coid": "23562"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "ART/VCDM - Art Studio course as approved by advisor 3 Credits (Choose one: ART 101, 102, 110, 210, 230, 250, 295, 270, 310, 320, 310, 390)",
+          "credits": "3"
+        }
+      ]
+    }
+  ]
+}

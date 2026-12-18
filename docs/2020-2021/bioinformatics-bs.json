@@ -1,0 +1,1018 @@
+{
+  "title": "Bioinformatics, BS",
+  "degree": "BS",
+  "catalog_year": "2020-2021",
+  "catoid": 10,
+  "poid": 794,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=10&poid=794&returnto=893",
+  "scraped_at": "2026-12-18T20:37:01Z",
+  "parser_version": 1,
+  "total_credits": 120,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "Bioinformatics is multidisciplinary field, linking biology computer science, chemistry, and mathematics to lead important advances in the biomedical field. The exploration of genetic diseases, and the revolutionary advancements in drug design for the treatment of maladies such as cancer or HIV are just two compelling and important ways bioinformatics is impacting our world. Graduates of the program will have comprehensive skill set in applied science that can be the basis for advanced education and a meaningful career in the fast-paced fields of biotechnology and biomedicine.",
+    "To earn a Bachelor of Science degree in Bioinformatics, students must complete a total of 120 credit hours, including 29 credit hours in core biology courses, 19 credit hours in chemistry courses, 18 credit hours in selected Mathematics and 15 credit hours in selected Computer Sciences. Additionally, students complete 11 credits of core electives, along with 32 credits if general education requirements. Students must earn a grade of “C” or better in all required biology, chemistry, and mathematics and computer science courses. As outlined below"
+  ],
+  "courses": [
+    "BIOL 102",
+    "BIOL 209",
+    "BIOL 303",
+    "BIOL 310",
+    "BIOL 311",
+    "BIOL 312",
+    "BIOL 313",
+    "BIOL 324",
+    "BIOL 403",
+    "BIOL 404",
+    "BIOL 405",
+    "BIOL 410",
+    "BIOL 421",
+    "BIOL 423",
+    "BIOL 424",
+    "CHEM 107",
+    "CHEM 108",
+    "CHEM 201",
+    "CHEM 202",
+    "CHEM 309",
+    "CHEM 406",
+    "CHEM 412",
+    "COSC 112",
+    "COSC 113",
+    "COSC 214",
+    "COSC 330",
+    "COSC 420",
+    "COSC 473",
+    "COSC 477",
+    "ENGL 101",
+    "ENGL 102",
+    "FRSE 101",
+    "HEED 102",
+    "HIST 114",
+    "HIST 115",
+    "IDIS 210",
+    "MATH 150",
+    "MATH 155",
+    "MATH 215",
+    "MATH 226",
+    "MATH 228",
+    "PHYS 353"
+  ],
+  "sections": [
+    {
+      "heading": "Prerequisite Courses:",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 102",
+          "title": "Introductory Biology",
+          "credits": "4",
+          "coid": "10744"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 209",
+          "title": "General Genetics",
+          "credits": "4",
+          "coid": "10753"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 107",
+          "title": "General Chemistry I",
+          "credits": "4",
+          "coid": "10814"
+        },
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "10873"
+        },
+        {
+          "type": "course",
+          "code": "MATH 150",
+          "title": "Comprehensive Precalculus",
+          "credits": "4",
+          "coid": "11214"
+        }
+      ]
+    },
+    {
+      "heading": "Core Courses:",
+      "level": 3,
+      "path": [
+        "Prerequisite Courses:"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 303",
+          "title": "Molecular Biology",
+          "credits": "4",
+          "coid": "10756"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 309",
+          "title": "Biochemistry I",
+          "credits": "3",
+          "coid": "10820"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 313",
+          "title": "Cell Biology",
+          "credits": "4",
+          "coid": "10751"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 324",
+          "title": "General Bioinformatics",
+          "credits": "3",
+          "coid": "15242"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 421",
+          "title": "Bioinformatics",
+          "credits": "3",
+          "coid": "10771"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 108",
+          "title": "General Chemistry II",
+          "credits": "4",
+          "coid": "10815"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 201",
+          "title": "Organic Chemistry I",
+          "credits": "4",
+          "coid": "10816"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 202",
+          "title": "Organic Chemistry II",
+          "credits": "4",
+          "coid": "10817"
+        },
+        {
+          "type": "course",
+          "code": "COSC 113",
+          "title": "Computer Science II",
+          "credits": "4",
+          "coid": "10874"
+        },
+        {
+          "type": "course",
+          "code": "COSC 214",
+          "title": "Data Structures and Algorithms",
+          "credits": "4",
+          "coid": "10878"
+        },
+        {
+          "type": "course",
+          "code": "MATH 155",
+          "title": "Introduction Probability & Statistics",
+          "credits": "3",
+          "coid": "11221"
+        },
+        {
+          "type": "course",
+          "code": "MATH 226",
+          "title": "Calculus II",
+          "credits": "4",
+          "coid": "11218"
+        },
+        {
+          "type": "course",
+          "code": "MATH 228",
+          "title": "Linear Algebra",
+          "credits": "3",
+          "coid": "11219"
+        },
+        {
+          "type": "course",
+          "code": "PHYS 353",
+          "title": "Physics for Bioinformatics",
+          "credits": "4",
+          "coid": "12683"
+        }
+      ]
+    },
+    {
+      "heading": "Core Electives:",
+      "level": 3,
+      "path": [
+        "Prerequisite Courses:"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Core electives are to be selected from the courses listed below. The student must include at least on Biology elective, one Chemistry elective and one Math elective plus two electives from any 400 level STEM (Science Technology Engineering Mathematics) course."
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 310",
+          "title": "Microbiology II",
+          "credits": "4",
+          "coid": "10759"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 311",
+          "title": "Hum Anat & Physlgy I",
+          "credits": "4",
+          "coid": "10760"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 312",
+          "title": "Hum. Anat. & Physiology II",
+          "credits": "4",
+          "coid": "10761"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 404",
+          "title": "Introduction to Cancer Biology",
+          "credits": "4",
+          "coid": "10765"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 405",
+          "title": "Investigations",
+          "credits": "1",
+          "coid": "10766"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 410",
+          "title": "Immunology",
+          "credits": "3",
+          "coid": "10768"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 423",
+          "title": "Applied Biotechnolgoy",
+          "credits": "4",
+          "coid": "11968"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 424",
+          "title": "Genetic Engineering",
+          "credits": "4",
+          "coid": "12027"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 406",
+          "title": "Research in Chemistry",
+          "credits": "1",
+          "coid": "10826"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 412",
+          "title": "Biochemistry II",
+          "credits": "3",
+          "coid": "10828"
+        },
+        {
+          "type": "course",
+          "code": "COSC 330",
+          "title": "Systems Programming I",
+          "credits": "3",
+          "coid": "10880"
+        },
+        {
+          "type": "course",
+          "code": "COSC 420",
+          "title": "Database Management",
+          "credits": "3",
+          "coid": "15243"
+        },
+        {
+          "type": "course",
+          "code": "COSC 473",
+          "title": "Artificial Intelligence",
+          "credits": "3",
+          "coid": "10898"
+        },
+        {
+          "type": "course",
+          "code": "COSC 477",
+          "title": "Vitrual Reality and its Principles",
+          "credits": "3",
+          "coid": "11927"
+        }
+      ]
+    },
+    {
+      "heading": "General Education And Institutional Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "See the full list of University General Education and Institutional Requirements",
+        "Institutional Requirements (6 semester hours) FRSE 101 - Freshman Seminar 3 Credits HEED 102 - Life and Health 3 Credits or IDIS 210 - Women’s Health Issues 3 Credits English Composition (6 semester hours) ENGL 101 - Expository Writing 3 Credits ENGL 102 - Argument and Research 3 Credits Arts and Humanities (6 semester hours from 2 different disciplines) ____ Arts and Humanities Electives 6 Credits Sciences (7-8 semester hours){Satisfied through Major) ____ ____ Science Electives Mathematics (4 semester hours) MATH 215 - Elements of Calculus 4 Credits Social Sciences (6 semester hours from 2 different disciplines) HIST 114 - African American History to 1865 3 Credits or HIST 115 - African American History Since 1865 3 Credits ____ ___ Social Sciences Elective 3 Credits Technology Issues (4 semester hours) COSC 112 - Computer Science I 4 Credits Free General Education Electives (9 semester hours) 9 Chosen based on departmental advisement. Students are encouraged to take SUMMER courses and attend MINI-SEMESTER in order to have a manageable semester load. Note: The Department reserves the right to specify suitable general education courses, in keeping with COMAR, for its majors."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Institutional Requirements (6 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "11102"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HEED 102",
+              "title": "Life and Health",
+              "credits": "3",
+              "coid": "11148"
+            },
+            {
+              "type": "course",
+              "code": "IDIS 210",
+              "title": "Women’s Health Issues",
+              "credits": "3",
+              "coid": "11639"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "English Composition (6 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "11016"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "11017"
+        }
+      ]
+    },
+    {
+      "heading": "Arts and Humanities (6 semester hours from 2 different disciplines)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ Arts and Humanities Electives 6 Credits",
+          "credits": "6"
+        }
+      ]
+    },
+    {
+      "heading": "Sciences (7-8 semester hours){Satisfied through Major)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "7-8",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ____ Science Electives",
+          "credits": null
+        }
+      ]
+    },
+    {
+      "heading": "Mathematics (4 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "4",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 215",
+          "title": "Elements of Calculus",
+          "credits": "4",
+          "coid": "11216"
+        }
+      ]
+    },
+    {
+      "heading": "Social Sciences (6 semester hours from 2 different disciplines)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "11154"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "11155"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Social Sciences Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Technology Issues (4 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "4",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "10873"
+        }
+      ]
+    },
+    {
+      "heading": "Free General Education Electives (9 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "9",
+      "sample_plan": false,
+      "notes": [
+        "9 Chosen based on departmental advisement. Students are encouraged to take SUMMER courses and attend MINI-SEMESTER in order to have a manageable semester load. Note: The Department reserves the right to specify suitable general education courses, in keeping with COMAR, for its majors."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Bioinformatics Sample Curriculum",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Bioinformatics Sample Curriculum"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Bioinformatics Sample Curriculum",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "11016"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 102",
+          "title": "Introductory Biology",
+          "credits": "4",
+          "coid": "10744"
+        },
+        {
+          "type": "course",
+          "code": "MATH 150",
+          "title": "Comprehensive Precalculus",
+          "credits": "4",
+          "coid": "11214"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "11102"
+        },
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "11148"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Bioinformatics Sample Curriculum",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Bioinformatics Sample Curriculum",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 209",
+          "title": "General Genetics",
+          "credits": "4",
+          "coid": "10753"
+        },
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "10873"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 107",
+          "title": "General Chemistry I",
+          "credits": "4",
+          "coid": "10814"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "11017"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 18",
+      "level": 5,
+      "path": [
+        "Bioinformatics Sample Curriculum",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Bioinformatics Sample Curriculum"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Bioinformatics Sample Curriculum",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CHEM 108",
+          "title": "General Chemistry II",
+          "credits": "4",
+          "coid": "10815"
+        },
+        {
+          "type": "course",
+          "code": "MATH 225",
+          "title": "Calculus I",
+          "credits": "4",
+          "coid": "11217"
+        },
+        {
+          "type": "course",
+          "code": "COSC 113",
+          "title": "Computer Science II",
+          "credits": "4",
+          "coid": "10874"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Bioinformatics Sample Curriculum",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Bioinformatics Sample Curriculum",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CHEM 201",
+          "title": "Organic Chemistry I",
+          "credits": "4",
+          "coid": "10816"
+        },
+        {
+          "type": "course",
+          "code": "COSC 214",
+          "title": "Data Structures and Algorithms",
+          "credits": "4",
+          "coid": "10878"
+        },
+        {
+          "type": "course",
+          "code": "MATH 226",
+          "title": "Calculus II",
+          "credits": "4",
+          "coid": "11218"
+        },
+        {
+          "type": "course",
+          "code": "PHYS 353",
+          "title": "Physics for Bioinformatics",
+          "credits": "4",
+          "coid": "12683"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Bioinformatics Sample Curriculum",
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Bioinformatics Sample Curriculum"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Bioinformatics Sample Curriculum",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CHEM 202",
+          "title": "Organic Chemistry II",
+          "credits": "4",
+          "coid": "10817"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 309",
+          "title": "Microbiology I",
+          "credits": "4",
+          "coid": "10758"
+        },
+        {
+          "type": "course",
+          "code": "COSC 473",
+          "title": "Artificial Intelligence",
+          "credits": "3",
+          "coid": "10898"
+        },
+        {
+          "type": "course",
+          "code": "MATH 228",
+          "title": "Linear Algebra",
+          "credits": "3",
+          "coid": "11219"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 14",
+      "level": 5,
+      "path": [
+        "Bioinformatics Sample Curriculum",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Bioinformatics Sample Curriculum",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CHEM 309",
+          "title": "Biochemistry I",
+          "credits": "3",
+          "coid": "10820"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 303",
+          "title": "Molecular Biology",
+          "credits": "4",
+          "coid": "10756"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 313",
+          "title": "Cell Biology",
+          "credits": "4",
+          "coid": "10751"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "11154"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "11155"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Bioinformatics Sample Curriculum",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior",
+      "level": 3,
+      "path": [
+        "Bioinformatics Sample Curriculum"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Bioinformatics Sample Curriculum",
+        "Senior"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 421",
+          "title": "Bioinformatics",
+          "credits": "3",
+          "coid": "10771"
+        },
+        {
+          "type": "course",
+          "code": "MATH 155",
+          "title": "Introduction Probability & Statistics",
+          "credits": "3",
+          "coid": "11221"
+        },
+        {
+          "type": "placeholder",
+          "text": "Arts and Humanities Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 403",
+          "title": "Biology Seminar",
+          "credits": "2",
+          "coid": "10764"
+        },
+        {
+          "type": "placeholder",
+          "text": "BIOL/COSC/MATH Elective (300 level) 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Bioinformatics Sample Curriculum",
+        "Senior",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Bioinformatics Sample Curriculum",
+        "Senior"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "Arts and Humanities Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Social Sciences Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "BIOL/COSC/CHEM Elective (400 level) 4 Credits",
+          "credits": "4"
+        },
+        {
+          "type": "placeholder",
+          "text": "BIOL/COSC/CHEM Elective (400 level) 4 Credits",
+          "credits": "4"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 14",
+      "level": 5,
+      "path": [
+        "Bioinformatics Sample Curriculum",
+        "Senior",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

@@ -1,0 +1,870 @@
+{
+  "title": "Child and Adolescent Studies, BA/BS",
+  "degree": "BA/BS",
+  "catalog_year": "2020-2021",
+  "catoid": 10,
+  "poid": 808,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=10&poid=808&returnto=893",
+  "scraped_at": "2026-12-18T20:39:16Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "This major introduces students to the scientific study of the life, development, and socialization of children and adolescents. The Child and Adolescent Studies Program is an interdisciplinary undergraduate program that prepares the student for a wide range of research, assessment, evaluation and management opportunities in institutions and agencies serving children and adolescents, such as: juvenile correctional institutions, Head Start administration and programs, counseling centers, children’s hospitals and hospices, daycare centers, schools, social welfare agencies, adoption agencies, youth centers, clinical settings, street outreach, transitional living, entrepreneurship, and more.",
+    "Majors are required to earn at least a “C” in all courses in their major. Seniors are also required to perform one semeser (150 hours) of field placement. After completing ENGL 101 and ENGL 102, Expository Writing and Argument and Research , students must take and successfully pass the Bowie State University English Proficiency Examination . Transfer students who complete their English composition requirements must take the English Proficiency Examination during the F irst semester of enrollment at the University. Exceptions to, or substitutions for, the following major requirements are considered only through a formal process of departmental recommendations. To receive a degree in Child & Adolescent Studies, the student must complete 120 hours.",
+    "The Child and Adolescent Studies Program provides:"
+  ],
+  "courses": [
+    "CAAS 101",
+    "CAAS 206",
+    "CAAS 220",
+    "CAAS 230",
+    "CAAS 250",
+    "CAAS 270",
+    "CAAS 282",
+    "CAAS 314",
+    "CAAS 340",
+    "CAAS 350",
+    "CAAS 354",
+    "CAAS 360",
+    "CAAS 412",
+    "CAAS 424",
+    "CAAS 430",
+    "ECED 301",
+    "EDUC 101",
+    "EDUC 316",
+    "FREN 101",
+    "MGMT 101",
+    "NURS 215",
+    "PSYC 200",
+    "PSYC 311",
+    "PSYC 404",
+    "PSYC 412",
+    "SOCI 302",
+    "SOCI 309",
+    "SOCI 412",
+    "SOCI 413",
+    "SOWK 305",
+    "SOWK 306",
+    "SOWK 309",
+    "SPAN 101",
+    "SPED 403"
+  ],
+  "sections": [
+    {
+      "heading": "Core Requirements In Child Studies (54 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "54",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CAAS 101",
+          "title": "Introduction to Child & Adolescent Development",
+          "credits": "3",
+          "coid": "10797"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 250",
+          "title": "Intergenerational Aspects of Family",
+          "credits": "3",
+          "coid": "10798"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 270",
+          "title": "Sociological Issues",
+          "credits": "3",
+          "coid": "10800"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 282",
+          "title": "Child Abuse and Family Violence",
+          "credits": "3",
+          "coid": "10802"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 314",
+          "title": "Reg, Pol & Adm of Child",
+          "credits": "3",
+          "coid": "10804"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 354",
+          "title": "Legal & Ethical Standards",
+          "credits": "3",
+          "coid": "10807"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 206",
+          "title": "Introduction to Field",
+          "credits": "2",
+          "coid": "10803"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 424",
+          "title": "Field Practicum and Seminar I",
+          "credits": "3",
+          "coid": "10811"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 309",
+          "title": "Elem Statistics in Soci",
+          "credits": "3",
+          "coid": "11768"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 412",
+          "title": "Meth of Soc Research",
+          "credits": "3",
+          "coid": "11776"
+        }
+      ]
+    },
+    {
+      "heading": "CAAS Child Development Electives - 3 Semester hours chosen from:",
+      "level": 3,
+      "path": [
+        "Core Requirements In Child Studies (54 semester hours)"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [
+        "3 Credit hours (1) course) are needed to fulfill this requirement; students may select from the list below:"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "SOCI 302",
+          "title": "Juvenile Delinquency",
+          "credits": "3",
+          "coid": "11764"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 220",
+          "title": "Infancy and Toddlerhood",
+          "credits": "3",
+          "coid": "11928"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 230",
+          "title": "Adolescent Development and Social Change",
+          "credits": "3",
+          "coid": "11929"
+        }
+      ]
+    },
+    {
+      "heading": "CAAS Clincal Electives - 6 Semester hours chosen from:",
+      "level": 3,
+      "path": [
+        "Core Requirements In Child Studies (54 semester hours)"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [
+        "6 Credit hours (2 courses) are needed to fulfill this requirement; students may select from the list below:"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "CAAS 340",
+          "title": "Childhood Disorders",
+          "credits": "3",
+          "coid": "11930"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 360",
+          "title": "Art, Music, Dance & Play Thera",
+          "credits": "3",
+          "coid": "10808"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 309",
+          "title": "Social Work and Addictions",
+          "credits": "3",
+          "coid": "11790"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 412",
+          "title": "Therapy With Children Adol",
+          "credits": "3",
+          "coid": "10809"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 305",
+          "title": "Social Work Among Children",
+          "credits": "3",
+          "coid": "11786"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 306",
+          "title": "Social Work With Black Families",
+          "credits": "3",
+          "coid": "11787"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 404",
+          "title": "Psychological Testing",
+          "credits": "3",
+          "coid": "11732"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 200",
+          "title": "Introduction to Psychopathology",
+          "credits": "3",
+          "coid": "11712"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 430",
+          "title": "Child and Adolescent Assessment and Measurement",
+          "credits": "3",
+          "coid": "11931"
+        }
+      ]
+    },
+    {
+      "heading": "CAAS Edcuation Electives - 6 Semester hours chosen from:",
+      "level": 3,
+      "path": [
+        "Core Requirements In Child Studies (54 semester hours)"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [
+        "6 Credit hours (2 courses) are needed to fulfill this requirement: students my select from the list below:"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "EDUC 101",
+          "title": "Introductionto Education",
+          "credits": "3",
+          "coid": "10983"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 316",
+          "title": "Foundations of Education",
+          "credits": "3",
+          "coid": "10998"
+        },
+        {
+          "type": "course",
+          "code": "ECED 301",
+          "title": "Theory & Practices in ECED",
+          "credits": "3",
+          "coid": "10949"
+        },
+        {
+          "type": "course",
+          "code": "SPED 403",
+          "title": "Orientation to Sped",
+          "credits": "3",
+          "coid": "11824"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 412",
+          "title": "Educational Psychology",
+          "credits": "3",
+          "coid": "11735"
+        }
+      ]
+    },
+    {
+      "heading": "CAAS Free Electives - 6 Semester hours chosen from:",
+      "level": 3,
+      "path": [
+        "Core Requirements In Child Studies (54 semester hours)"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [
+        "6 Credit hours (2 courses) are needed to fulfill this requirement; students may select from the list below (Other CAAS courses not used to satisfy other portions of the major may be used as well):"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "CAAS 350",
+          "title": "Sign Language I",
+          "credits": "3",
+          "coid": "10805"
+        },
+        {
+          "type": "course",
+          "code": "FREN 101",
+          "title": "First-Year French I",
+          "credits": "3",
+          "coid": "11088"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 101",
+          "title": "Introduction to Business",
+          "credits": "3",
+          "coid": "11253"
+        },
+        {
+          "type": "course",
+          "code": "NURS 215",
+          "title": "Nutrition in Health and Disease",
+          "credits": "3",
+          "coid": "11646"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 311",
+          "title": "Cross-Cultural Psychology",
+          "credits": "3",
+          "coid": "11724"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 413",
+          "title": "Data Analysis in Socoiology",
+          "credits": "3",
+          "coid": "11777"
+        },
+        {
+          "type": "course",
+          "code": "SPAN 101",
+          "title": "First-Year Spanish I",
+          "credits": "3",
+          "coid": "11802"
+        }
+      ]
+    },
+    {
+      "heading": "Sample Program",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "11102"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "11016"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 101",
+          "title": "Introduction to Child & Adolescent Development",
+          "credits": "3",
+          "coid": "10797"
+        },
+        {
+          "type": "course",
+          "code": "MATH 127",
+          "title": "Introduction to Mathematical Ideas",
+          "credits": "3",
+          "coid": "11207"
+        },
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "11148"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 101",
+          "title": "Biological Science",
+          "credits": "4",
+          "coid": "10743"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "11017"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "11154"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "11155"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "PSYC 101",
+          "title": "General Psychology",
+          "credits": "3",
+          "coid": "11710"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Arts & Humanities Gen ED Elective",
+          "credits": null
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CAAS 250",
+          "title": "Intergenerational Aspects of Family",
+          "credits": "3",
+          "coid": "10798"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 270",
+          "title": "Sociological Issues",
+          "credits": "3",
+          "coid": "10800"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 282",
+          "title": "Child Abuse and Family Violence",
+          "credits": "3",
+          "coid": "10802"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Social Science Elective",
+          "credits": null
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ CAAS Elective",
+          "credits": null
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CAAS 206",
+          "title": "Introduction to Field",
+          "credits": "2",
+          "coid": "10803"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Natural Science Elective 3 credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Arts and Humanities Elective 3 credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 309",
+          "title": "Elem Statistics in Soci",
+          "credits": "3",
+          "coid": "11768"
+        },
+        {
+          "type": "course",
+          "code": "COSC 110",
+          "title": "Computer Literacy and Applications",
+          "credits": "3",
+          "coid": "10871"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 14",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ____ Child Development Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Clinical Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Free Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Education Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ CAAS Free Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CAAS 314",
+          "title": "Reg, Pol & Adm of Child",
+          "credits": "3",
+          "coid": "10804"
+        },
+        {
+          "type": "course",
+          "code": "CAAS 354",
+          "title": "Legal & Ethical Standards",
+          "credits": "3",
+          "coid": "10807"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Free Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Education Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Clinical Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CAAS 424",
+          "title": "Field Practicum and Seminar I",
+          "credits": "3",
+          "coid": "10811"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Social Science Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Free Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Free Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Free Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SOCI 101",
+          "title": "Introduction to Sociology",
+          "credits": "3",
+          "coid": "11757"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ General Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ General Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ General Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

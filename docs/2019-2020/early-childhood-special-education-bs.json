@@ -1,0 +1,1334 @@
+{
+  "title": "Early Childhood/Special Education, BS",
+  "degree": "BS",
+  "catalog_year": "2019-2020",
+  "catoid": 9,
+  "poid": 711,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=9&poid=711&returnto=852",
+  "scraped_at": "2026-12-18T20:32:31Z",
+  "parser_version": 1,
+  "total_credits": 126,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "The Early Childhood/Special Education Program is organized to provide prospective teachers with essential competencies needed to effectively meet the intellectual, emotional, and social needs of young children. The goal of the program is to prepare prospective teachers with the methodology, knowledge, and diagnostic skills imperative to meeting the diverse needs of typical and atypical primary students. The Early Childhood/Special Education Program views learning from a cognitive behavioral developmental perspective and universal design theory. Particular emphasis is placed on determining what the child already knows, while acknowledging the fact that many children will not have had experiences commensurate with their peers. The Program prepares prospective teachers to build on the child’s strengths, background knowledge, and experiences. From this perspective, the child is conceptualized as an active learner who functions within a broader ecological context that includes the family, the community, and a culturally and linguistically pluralistic society. Upon graduation, early childhood/special education majors qualify for dual certification by the State of Maryland. Candidates pursuing a degree in Early Childhood/Special Education must complete 126 semester hours of course work."
+  ],
+  "courses": [
+    "ART 299",
+    "BIOL 101",
+    "COMM 101",
+    "COMM 103",
+    "COSC 110",
+    "ECED 301",
+    "ECED 305",
+    "ECED 306",
+    "ECED 310",
+    "ECED 314",
+    "ECED 316",
+    "ECED 320",
+    "ECED 327",
+    "ECED 401",
+    "EDUC 101",
+    "EDUC 201",
+    "EDUC 242",
+    "EDUC 314",
+    "EDUC 315",
+    "EDUC 316",
+    "EDUC 320",
+    "EDUC 403",
+    "ENGL 101",
+    "ENGL 102",
+    "ENGL 211",
+    "ENGL 316",
+    "ENGL 317",
+    "FREN 101",
+    "FRSE 101",
+    "GEOG 101",
+    "HEED 102",
+    "HIST 114",
+    "HIST 115",
+    "HIST 201",
+    "HIST 202",
+    "MATH 125",
+    "MATH 127",
+    "MATH 128",
+    "MATH 129",
+    "MUSC 101",
+    "PHED 190",
+    "PHSC 100",
+    "PHSC 101",
+    "PSYC 101",
+    "PSYC 302",
+    "SPAN 101",
+    "SPED 401",
+    "SPED 403",
+    "SPED 405",
+    "SPED 406",
+    "SPED 407",
+    "SPED 409"
+  ],
+  "sections": [
+    {
+      "heading": "Early Childhood/Special Education",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Core Professional Requirements (65 semester hours)",
+      "level": 3,
+      "path": [
+        "Early Childhood/Special Education"
+      ],
+      "credits": "65",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Education",
+      "level": 4,
+      "path": [
+        "Early Childhood/Special Education",
+        "Core Professional Requirements (65 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "EDUC 101",
+          "title": "Introduction to Education",
+          "credits": "3",
+          "coid": "9529"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 201",
+          "title": "Human Grwth and Dvmt",
+          "credits": "3",
+          "coid": "9532"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 242",
+          "title": "Literature for Children",
+          "credits": "3",
+          "coid": "9538"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 315",
+          "title": "Processes and Acquisi of Rdng",
+          "credits": "3",
+          "coid": "9543"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 316",
+          "title": "Foundations of Education",
+          "credits": "3",
+          "coid": "9544"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 320",
+          "title": "Instruc Tech for the Classroom",
+          "credits": "1",
+          "coid": "9545"
+        }
+      ]
+    },
+    {
+      "heading": "Curriculum And Methods/Early Childhood/Special Education",
+      "level": 4,
+      "path": [
+        "Early Childhood/Special Education",
+        "Core Professional Requirements (65 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ECED 301",
+          "title": "Theory & Practices in ECED",
+          "credits": "3",
+          "coid": "9495"
+        },
+        {
+          "type": "course",
+          "code": "ECED 305",
+          "title": "Meth Tchg Reading in ECED",
+          "credits": "3",
+          "coid": "9497"
+        },
+        {
+          "type": "course",
+          "code": "ECED 306",
+          "title": "Meth Tchg Science in ECED",
+          "credits": "2",
+          "coid": "9498"
+        },
+        {
+          "type": "course",
+          "code": "ECED 310",
+          "title": "Meth Tchg Soc Stds in ECED",
+          "credits": "2",
+          "coid": "9499"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 314",
+          "title": "Assess for Reading Instruction",
+          "credits": "3",
+          "coid": "9542"
+        },
+        {
+          "type": "course",
+          "code": "ECED 314",
+          "title": "Meth Tchg Math in ECED",
+          "credits": "3",
+          "coid": "9500"
+        },
+        {
+          "type": "course",
+          "code": "ECED 316",
+          "title": "Practicum III - Yr Long Intern",
+          "credits": "1",
+          "coid": "9501"
+        },
+        {
+          "type": "course",
+          "code": "ECED 320",
+          "title": "Creative Lrng Exps ECED",
+          "credits": "3",
+          "coid": "9502"
+        },
+        {
+          "type": "course",
+          "code": "ECED 327",
+          "title": "Chld Care/Parent Involve",
+          "credits": "3",
+          "coid": "9504"
+        },
+        {
+          "type": "course",
+          "code": "ECED 401",
+          "title": "Directed Tch Sem ECED",
+          "credits": "6",
+          "coid": "9505"
+        },
+        {
+          "type": "course",
+          "code": "SPED 401",
+          "title": "Directed Teaching and Seminar in Special Education",
+          "credits": "6",
+          "coid": "10368"
+        },
+        {
+          "type": "course",
+          "code": "SPED 403",
+          "title": "Orientation to Sped",
+          "credits": "3",
+          "coid": "10370"
+        },
+        {
+          "type": "course",
+          "code": "SPED 405",
+          "title": "Diagnosis in Sped",
+          "credits": "3",
+          "coid": "10371"
+        },
+        {
+          "type": "course",
+          "code": "SPED 406",
+          "title": "Observation and Participation with Mild and Moderately Disabled",
+          "credits": "2",
+          "coid": "10372"
+        },
+        {
+          "type": "course",
+          "code": "SPED 407",
+          "title": "Theory and Research in Special Education",
+          "credits": "3",
+          "coid": "10373"
+        },
+        {
+          "type": "course",
+          "code": "SPED 409",
+          "title": "Management and Program Planning for Special Education",
+          "credits": "3",
+          "coid": "10374"
+        }
+      ]
+    },
+    {
+      "heading": "Total Core Professional Sequence Requirements = 65",
+      "level": 4,
+      "path": [
+        "Early Childhood/Special Education",
+        "Core Professional Requirements (65 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Core Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 129",
+          "title": "Math for Elem Sch Teach",
+          "credits": "4",
+          "coid": "9752"
+        },
+        {
+          "type": "course",
+          "code": "MATH 128",
+          "title": "Elementary Geometry",
+          "credits": "3",
+          "coid": "9761"
+        },
+        {
+          "type": "course",
+          "code": "PHED 190",
+          "title": "Elementary Activities",
+          "credits": "1",
+          "coid": "10218"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 302",
+          "title": "Childhood and Adolescence",
+          "credits": "3",
+          "coid": "10265"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "SPAN 101",
+              "title": "First-Year Spanish I",
+              "credits": "3",
+              "coid": "10348"
+            },
+            {
+              "type": "course",
+              "code": "FREN 101",
+              "title": "First-Year French I",
+              "credits": "3",
+              "coid": "9634"
+            },
+            {
+              "type": "course",
+              "code": "EDUC 403",
+              "title": "Fund of Sign Lang Comm",
+              "credits": "3",
+              "coid": "9548"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Total Core Requirements = 14",
+      "level": 3,
+      "path": [
+        "Core Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "General Education And Institutional Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Look for the full list of University General Education and Institutional Requirements ."
+      ],
+      "items": []
+    },
+    {
+      "heading": "English Composition (6 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "9562"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "9563"
+        }
+      ]
+    },
+    {
+      "heading": "Arts and Humanities (6 semester hours and 3 additional departmental requirements)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "ART 299",
+              "title": "Art Survey",
+              "credits": "3",
+              "coid": "9219"
+            },
+            {
+              "type": "course",
+              "code": "MUSC 101",
+              "title": "Fundamentals of Music",
+              "credits": "3",
+              "coid": "10139"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "ENGL 316",
+              "title": "American Literature I",
+              "credits": "3",
+              "coid": "9581"
+            },
+            {
+              "type": "course",
+              "code": "ENGL 317",
+              "title": "American Literature II",
+              "credits": "3",
+              "coid": "9582"
+            },
+            {
+              "type": "course",
+              "code": "ENGL 211",
+              "title": "Literatures of the World",
+              "credits": "3",
+              "coid": "9565"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "COMM 101",
+              "title": "Oral Communication",
+              "credits": "3",
+              "coid": "9375"
+            },
+            {
+              "type": "course",
+              "code": "COMM 103",
+              "title": "Public Speaking",
+              "credits": "3",
+              "coid": "9376"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Sciences (7-8 semester hours and additional departmental requirements)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "7-8",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 101",
+          "title": "Biological Science",
+          "credits": "4",
+          "coid": "9289"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "PHSC 100",
+              "title": "Physical Science",
+              "credits": "4",
+              "coid": "10236"
+            },
+            {
+              "type": "course",
+              "code": "PHSC 101",
+              "title": "Earth Science I",
+              "credits": "4",
+              "coid": "10238"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Mathematics (3 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MATH 125",
+              "title": "College Algebra",
+              "credits": "3",
+              "coid": "9755"
+            },
+            {
+              "type": "course",
+              "code": "MATH 127",
+              "title": "Introduction to Mathematical Ideas",
+              "credits": "3",
+              "coid": "9753"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Social Sciences (6 semester hours and 6 additional departmental requirements)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "GEOG 101",
+          "title": "Elements of Geography",
+          "credits": "3",
+          "coid": "9649"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "9700"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "9701"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 201",
+              "title": "United States History to 1865",
+              "credits": "3",
+              "coid": "9702"
+            },
+            {
+              "type": "course",
+              "code": "HIST 202",
+              "title": "United States History Since 1865",
+              "credits": "3",
+              "coid": "9703"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "PSYC 101",
+          "title": "General Psychology",
+          "credits": "3",
+          "coid": "10256"
+        }
+      ]
+    },
+    {
+      "heading": "Technology (3 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 110",
+          "title": "Computer Literacy and Applications",
+          "credits": "3",
+          "coid": "9417"
+        }
+      ]
+    },
+    {
+      "heading": "Institutional Requirements (6 semester hours and additional departmental requirements)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "9648"
+        },
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "9694"
+        }
+      ]
+    },
+    {
+      "heading": "Program Total Semester hours = 126",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Note:",
+      "level": 3,
+      "path": [
+        "Program Total Semester hours = 126"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Candidates are encouraged to take SUMMER courses and attend MINI-SEMESTER in order to have a manageable semester load.",
+        "The Department reserves the right to adjust candidates’ programs to provide the best possible option for graduation and certification requirements"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Sample Program",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "9648"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "9562"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 101",
+          "title": "Fundamentals of Music",
+          "credits": "3",
+          "coid": "10139"
+        },
+        {
+          "type": "course",
+          "code": "GEOG 101",
+          "title": "Elements of Geography",
+          "credits": "3",
+          "coid": "9649"
+        },
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "9694"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "9563"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MATH 127",
+              "title": "Introduction to Mathematical Ideas",
+              "credits": "3",
+              "coid": "9753"
+            },
+            {
+              "type": "course",
+              "code": "MATH 125",
+              "title": "College Algebra",
+              "credits": "3",
+              "coid": "9755"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "EDUC 101",
+          "title": "Introduction to Education",
+          "credits": "3",
+          "coid": "9529"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 101",
+          "title": "Biological Science",
+          "credits": "4",
+          "coid": "9289"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 101",
+          "title": "General Psychology",
+          "credits": "3",
+          "coid": "10256"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "COMM 101",
+              "title": "Oral Communication",
+              "credits": "3",
+              "coid": "9375"
+            },
+            {
+              "type": "course",
+              "code": "COMM 103",
+              "title": "Public Speaking",
+              "credits": "3",
+              "coid": "9376"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "COSC 110",
+          "title": "Computer Literacy and Applications",
+          "credits": "3",
+          "coid": "9417"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 201",
+          "title": "Human Grwth and Dvmt",
+          "credits": "3",
+          "coid": "9532"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 302",
+          "title": "Childhood and Adolescence",
+          "credits": "3",
+          "coid": "10265"
+        },
+        {
+          "type": "course",
+          "code": "MATH 129",
+          "title": "Math for Elem Sch Teach",
+          "credits": "4",
+          "coid": "9752"
+        },
+        {
+          "type": "course",
+          "code": "PHED 190",
+          "title": "Elementary Activities",
+          "credits": "1",
+          "coid": "10218"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 17",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Note:",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [
+        "Recommended to take PRAXIS Core Examinations"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [
+        "Initial Program Acceptance Interview"
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "9700"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "9701"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "PHSC 100",
+              "title": "Physical Science",
+              "credits": "4",
+              "coid": "10236"
+            },
+            {
+              "type": "course",
+              "code": "PHSC 101",
+              "title": "Earth Science I",
+              "credits": "4",
+              "coid": "10238"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "SPED 403",
+          "title": "Orientation to Sped",
+          "credits": "3",
+          "coid": "10370"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 211",
+          "title": "Literatures of the World",
+          "credits": "3",
+          "coid": "9565"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 316",
+          "title": "Foundations of Education",
+          "credits": "3",
+          "coid": "9544"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 201",
+              "title": "United States History to 1865",
+              "credits": "3",
+              "coid": "9702"
+            },
+            {
+              "type": "course",
+              "code": "HIST 202",
+              "title": "United States History Since 1865",
+              "credits": "3",
+              "coid": "9703"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "MATH 128",
+          "title": "Elementary Geometry",
+          "credits": "3",
+          "coid": "9761"
+        },
+        {
+          "type": "course",
+          "code": "SPED 407",
+          "title": "Theory and Research in Special Education",
+          "credits": "3",
+          "coid": "10373"
+        },
+        {
+          "type": "course",
+          "code": "SPED 409",
+          "title": "Management and Program Planning for Special Education",
+          "credits": "3",
+          "coid": "10374"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 242",
+          "title": "Literature for Children",
+          "credits": "3",
+          "coid": "9538"
+        },
+        {
+          "type": "course",
+          "code": "ECED 301",
+          "title": "Theory & Practices in ECED",
+          "credits": "3",
+          "coid": "9495"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 18",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [
+        "Yearlong Internship Entrance Interview"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "SPED 405",
+          "title": "Diagnosis in Sped",
+          "credits": "3",
+          "coid": "10371"
+        },
+        {
+          "type": "course",
+          "code": "SPED 406",
+          "title": "Observation and Participation with Mild and Moderately Disabled",
+          "credits": "2",
+          "coid": "10372"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "SPAN 101",
+              "title": "First-Year Spanish I",
+              "credits": "3",
+              "coid": "10348"
+            },
+            {
+              "type": "course",
+              "code": "FREN 101",
+              "title": "First-Year French I",
+              "credits": "3",
+              "coid": "9634"
+            },
+            {
+              "type": "course",
+              "code": "EDUC 403",
+              "title": "Fund of Sign Lang Comm",
+              "credits": "3",
+              "coid": "9548"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "ECED 327",
+          "title": "Chld Care/Parent Involve",
+          "credits": "3",
+          "coid": "9504"
+        },
+        {
+          "type": "course",
+          "code": "ECED 320",
+          "title": "Creative Lrng Exps ECED",
+          "credits": "3",
+          "coid": "9502"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 320",
+          "title": "Instruc Tech for the Classroom",
+          "credits": "1",
+          "coid": "9545"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 315",
+          "title": "Processes and Acquisi of Rdng",
+          "credits": "3",
+          "coid": "9543"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 18",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ECED 305",
+          "title": "Meth Tchg Reading in ECED",
+          "credits": "3",
+          "coid": "9497"
+        },
+        {
+          "type": "course",
+          "code": "ECED 306",
+          "title": "Meth Tchg Science in ECED",
+          "credits": "2",
+          "coid": "9498"
+        },
+        {
+          "type": "course",
+          "code": "ECED 314",
+          "title": "Meth Tchg Math in ECED",
+          "credits": "3",
+          "coid": "9500"
+        },
+        {
+          "type": "course",
+          "code": "ECED 310",
+          "title": "Meth Tchg Soc Stds in ECED",
+          "credits": "2",
+          "coid": "9499"
+        },
+        {
+          "type": "course",
+          "code": "ECED 316",
+          "title": "Practicum III - Yr Long Intern",
+          "credits": "1",
+          "coid": "9501"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 314",
+          "title": "Assess for Reading Instruction",
+          "credits": "3",
+          "coid": "9542"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 14",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ECED 401",
+          "title": "Directed Tch Sem ECED",
+          "credits": "6",
+          "coid": "9505"
+        },
+        {
+          "type": "course",
+          "code": "SPED 401",
+          "title": "Directed Teaching and Seminar in Special Education",
+          "credits": "6",
+          "coid": "10368"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 12",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Total Semester hours: 126",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

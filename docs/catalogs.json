@@ -1,0 +1,55 @@
+{
+  "source": "https://catalog.bowiestate.edu/",
+  "updated": "2026-12-18T21:18:53Z",
+  "parser_version": 1,
+  "catalogs": [
+    {
+      "catalog_year": "2019-2020",
+      "catoid": 9,
+      "programs": 92,
+      "index": "2019-2020/index.json"
+    },
+    {
+      "catalog_year": "2020-2021",
+      "catoid": 10,
+      "programs": 94,
+      "index": "2020-2021/index.json"
+    },
+    {
+      "catalog_year": "2021-2022",
+      "catoid": 15,
+      "programs": 99,
+      "index": "2021-2022/index.json"
+    },
+    {
+      "catalog_year": "2022-2023",
+      "catoid": 17,
+      "programs": 105,
+      "index": "2022-2023/index.json"
+    },
+    {
+      "catalog_year": "2023-2024",
+      "catoid": 20,
+      "programs": 104,
+      "index": "2023-2024/index.json"
+    },
+    {
+      "catalog_year": "2024-2025",
+      "catoid": 28,
+      "programs": 105,
+      "index": "2024-2025/index.json"
+    },
+    {
+      "catalog_year": "2025-2026",
+      "catoid": 29,
+      "programs": 110,
+      "index": "2025-2026/index.json"
+    },
+    {
+      "catalog_year": "2026-2027",
+      "catoid": 35,
+      "programs": 110,
+      "index": "2026-2027/index.json"
+    }
+  ]
+}

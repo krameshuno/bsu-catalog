@@ -1,0 +1,71 @@
+{
+  "title": "Literature of the African Diaspora Minor",
+  "degree": null,
+  "catalog_year": "2023-2024",
+  "catoid": 20,
+  "poid": 1894,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=20&poid=1894&returnto=1430",
+  "scraped_at": "2026-12-18T20:58:19Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "A minor in literature of the African diaspora consists of 18 semester hours and is designed for students who desire exposure to other cultures via the best in literary expression and seek enhancement of their analytical and writing skills."
+  ],
+  "courses": [
+    "ENGL 212",
+    "ENGL 324",
+    "ENGL 325",
+    "ENGL 326"
+  ],
+  "sections": [
+    {
+      "heading": "Core Requirements (18 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "18",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 212",
+          "title": "The African American Literary Imagination",
+          "credits": "3",
+          "coid": "28129"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 324",
+          "title": "African American Literature I to 1926",
+          "credits": "3",
+          "coid": "28148"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 325",
+          "title": "African American Literature II, 1926 to the Present",
+          "credits": "3",
+          "coid": "28149"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 326",
+          "title": "Literature of the Caribbean",
+          "credits": "3",
+          "coid": "28150"
+        },
+        {
+          "type": "placeholder",
+          "text": "ENGL 300-level Elective 3 Credits (Choose from ENGL 327, ENGL 329, ENGL 330, ENGL 331, or ENGL 370)",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "ENGL 400-Level Elective 3 Credits (Choose from ENGL 424, ENGL 425, or ENGL 439)",
+          "credits": "3"
+        }
+      ]
+    }
+  ]
+}

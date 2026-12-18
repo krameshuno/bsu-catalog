@@ -1,0 +1,1193 @@
+{
+  "title": "Immersive Media, Entertainment and Gaming (IMEG), BS",
+  "degree": "BS",
+  "catalog_year": "2026-2027",
+  "catoid": 35,
+  "poid": 4102,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=35&poid=4102&returnto=2417",
+  "scraped_at": "2026-12-18T21:14:08Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Library & Research",
+    "Students in IMEG have access to research materials from a variety of sources such as art and design periodicals, journals, resources, and more, that cover various software training and tutorials, including subscriptions such as Business of Fashion and other professional art/design, animation, history, theory & criticism, fashion design, media arts, books, DVDs, films, magazines, and online resources. The Thurgood Marshall Library is an excellent resource at Bowie State University. The Fine and Performing Arts Center (FPAC) also provides an Art Resource room for students to conduct research, prepare portfolios and demos, have meetings and more.",
+    "Graduation Requirements",
+    "Students majoring in Immersive Media, Entertainment and Gaming (IMEG), or other Department of Fine and Performing Arts (DFPA) programs must earn a minimum grade of",
+    "“C” in all courses required for their major. This requirement includes, but is not limited to, courses in:",
+    "Any required course completed with a grade below “C” must be repeated successfully to satisfy graduation requirements. In addition, if a student demonstrates significant deficiencies in a particular area of study, the Program Coordinator, Academic Advisor, and/or Department Chair may require the student to complete additional coursework, training, or other academic activities to strengthen competencies and ensure successful completion of the program learning outcomes. Students are expected to maintain satisfactory academic progress and meet all University and departmental requirements for graduation. The Department and program retain the right to keep examples of student work for exhibitions, galleries, educational, and/or for marketing purposes."
+  ],
+  "courses": [
+    "ART 101",
+    "ART 110",
+    "BIOL 101",
+    "BIOL 203",
+    "COMM 101",
+    "COMM 103",
+    "COSC 109",
+    "COSC 112",
+    "COSC 113",
+    "COSC 208",
+    "COSC 209",
+    "COSC 214",
+    "COSC 309",
+    "COSC 317",
+    "COSC 477",
+    "COSC 487",
+    "COSC 499",
+    "ENGL 101",
+    "ENGL 102",
+    "ENTR 101",
+    "FINA 222",
+    "FRSE 101",
+    "HEED 102",
+    "HEED 200",
+    "HIST 114",
+    "HIST 115",
+    "HIST 210",
+    "IDIS 210",
+    "MATH 150",
+    "MATH 155",
+    "MATH 228",
+    "MGMT 101",
+    "PHSC 101",
+    "PSYC 101",
+    "SOCI 101",
+    "VCDM 215",
+    "VCDM 219",
+    "VCDM 220",
+    "VCDM 230",
+    "VCDM 320",
+    "VCDM 368",
+    "VCDM 378",
+    "VCDM 419",
+    "VCDM 468",
+    "VCDM 491",
+    "VCDM 496"
+  ],
+  "sections": [
+    {
+      "heading": "General Education Requirements (48 credits)",
+      "level": 2,
+      "path": [],
+      "credits": "48",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "English Composition (6 semester hours)- choose two",
+      "level": 3,
+      "path": [
+        "General Education Requirements (48 credits)"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "54227"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "54228"
+        }
+      ]
+    },
+    {
+      "heading": "Arts and Humanities (6 Semester hours) - choose two",
+      "level": 3,
+      "path": [
+        "General Education Requirements (48 credits)"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ART 101",
+          "title": "2D Design",
+          "credits": "3",
+          "coid": "53871"
+        },
+        {
+          "type": "course",
+          "code": "ART 110",
+          "title": "Introduction to Drawing",
+          "credits": "3",
+          "coid": "53874"
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "54040"
+        },
+        {
+          "type": "course",
+          "code": "COMM 103",
+          "title": "Public Speaking",
+          "credits": "3",
+          "coid": "54041"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 230",
+          "title": "Introduction to Computer Graphics",
+          "credits": "3",
+          "coid": "53881"
+        }
+      ]
+    },
+    {
+      "heading": "Natural Sciences (7- 8 semester hours; at least one of which shall be a laboratory course)",
+      "level": 3,
+      "path": [
+        "General Education Requirements (48 credits)"
+      ],
+      "credits": "7-8",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 101",
+          "title": "Biological Science",
+          "credits": "4",
+          "coid": "53955"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 203",
+          "title": "Oceanus",
+          "credits": "3",
+          "coid": "53962"
+        },
+        {
+          "type": "course",
+          "code": "PHSC 101",
+          "title": "Earth Science I",
+          "credits": "4",
+          "coid": "54902"
+        }
+      ]
+    },
+    {
+      "heading": "Mathematics (3-4 semester hours) - Choose one",
+      "level": 3,
+      "path": [
+        "General Education Requirements (48 credits)"
+      ],
+      "credits": "3-4",
+      "sample_plan": false,
+      "notes": [
+        "MATH 150 Comprehensive Precalculus is mandatory for IMEG students"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 150",
+          "title": "Comprehensive Precalculus",
+          "credits": "4",
+          "coid": "54424"
+        }
+      ]
+    },
+    {
+      "heading": "Social & Behavioral Sciences (6 semester hours)- choose two",
+      "level": 3,
+      "path": [
+        "General Education Requirements (48 credits)"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [
+        "HIST 114 or 115 is mandatory"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "SOCI 101",
+          "title": "Introduction to Sociology",
+          "credits": "3",
+          "coid": "54967"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 101",
+          "title": "General Psychology",
+          "credits": "3",
+          "coid": "54920"
+        },
+        {
+          "type": "course",
+          "code": "HIST 114",
+          "title": "African American History to 1865",
+          "credits": "3",
+          "coid": "54365"
+        },
+        {
+          "type": "course",
+          "code": "HIST 115",
+          "title": "African American History Since 1865",
+          "credits": "3",
+          "coid": "54366"
+        },
+        {
+          "type": "course",
+          "code": "HIST 210",
+          "title": "History of Science and Technology",
+          "credits": "3",
+          "coid": "55306"
+        },
+        {
+          "type": "course",
+          "code": "FINA 222",
+          "title": "Personal Finance",
+          "credits": "3",
+          "coid": "54293"
+        }
+      ]
+    },
+    {
+      "heading": "Technology (4 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education Requirements (48 credits)"
+      ],
+      "credits": "4",
+      "sample_plan": false,
+      "notes": [
+        "Both COSC 112 and 113 are mandatory for IMEG"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "54084"
+        }
+      ]
+    },
+    {
+      "heading": "Health & Wellness (3 semester hours) - choose one",
+      "level": 3,
+      "path": [
+        "General Education Requirements (48 credits)"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "54359"
+        },
+        {
+          "type": "course",
+          "code": "HEED 200",
+          "title": "Fundamentals of Sex Education",
+          "credits": "3",
+          "coid": "54360"
+        },
+        {
+          "type": "course",
+          "code": "IDIS 210",
+          "title": "Women’s Health Issues",
+          "credits": "3",
+          "coid": "54849"
+        }
+      ]
+    },
+    {
+      "heading": "Freshman Seminar (3 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education Requirements (48 credits)"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [
+        "Substitute 3- credit course if transferring in more than 12 credits"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "54313"
+        }
+      ]
+    },
+    {
+      "heading": "Free General Education Electives (9 semester hours) - choose three",
+      "level": 3,
+      "path": [
+        "General Education Requirements (48 credits)"
+      ],
+      "credits": "9",
+      "sample_plan": false,
+      "notes": [
+        "For the IMEG Bachelor of Science (BS) degree, students are required to complete (9) nine semester hours of free General Education (GE) electives. These electives consist of three courses that must be selected from the approved General Education course list. However, students must choose courses from categories not already being used to fulfill other General Education requirements to avoid duplication. Students should consult the Program of Study or four-year plan, meet with their academic advisor, and review the undergraduate catalog for a full list of approved courses."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Fine and Performing Arts (DFPA, VCDMA) and Computer Science (CS) required courses (72 credits)",
+      "level": 2,
+      "path": [],
+      "credits": "72",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 109",
+          "title": "Gaming I",
+          "credits": "3",
+          "coid": "55133"
+        },
+        {
+          "type": "course",
+          "code": "COSC 113",
+          "title": "Computer Science II",
+          "credits": "4",
+          "coid": "54085"
+        },
+        {
+          "type": "course",
+          "code": "COSC 208",
+          "title": "Discrete Structures",
+          "credits": "3",
+          "coid": "54087"
+        },
+        {
+          "type": "course",
+          "code": "COSC 209",
+          "title": "Gaming II",
+          "credits": "3",
+          "coid": "55134"
+        },
+        {
+          "type": "course",
+          "code": "COSC 214",
+          "title": "Data Structures and Algorithms",
+          "credits": "4",
+          "coid": "54089"
+        },
+        {
+          "type": "course",
+          "code": "COSC 309",
+          "title": "Gaming III and Animation",
+          "credits": "3",
+          "coid": "55135"
+        },
+        {
+          "type": "course",
+          "code": "COSC 317",
+          "title": "Augmented, Virtual & Mixed Reality",
+          "credits": "3",
+          "coid": "55480"
+        },
+        {
+          "type": "course",
+          "code": "COSC 477",
+          "title": "Virtual Reality and its Principles",
+          "credits": "3",
+          "coid": "55137"
+        },
+        {
+          "type": "course",
+          "code": "COSC 487",
+          "title": "Immersive Virtual Reality",
+          "credits": "3",
+          "coid": "55458"
+        },
+        {
+          "type": "course",
+          "code": "COSC 499",
+          "title": "Gaming IV",
+          "credits": "3",
+          "coid": "55136"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "ENTR 101",
+              "title": "Introduction to Entrepreneurship: Developing the Entrepreneurship Mindset",
+              "credits": "3",
+              "coid": "55323"
+            },
+            {
+              "type": "course",
+              "code": "MGMT 101",
+              "title": "Introduction to Business",
+              "credits": "3",
+              "coid": "54463"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "MATH 155",
+          "title": "Introduction to Probability & Statistics",
+          "credits": "3",
+          "coid": "54431"
+        },
+        {
+          "type": "course",
+          "code": "MATH 228",
+          "title": "Linear Algebra",
+          "credits": "3",
+          "coid": "54429"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 215",
+          "title": "Animation: Design, Concepts and Principle",
+          "credits": "3",
+          "coid": "55529"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 219",
+          "title": "Portfolio Review & Assessment I",
+          "credits": "0",
+          "coid": "55116"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 220",
+          "title": "Gaming, Animation, and Entertainment Design I",
+          "credits": "3",
+          "coid": "55530"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 320",
+          "title": "Gaming, Animation and Entertainment Design II",
+          "credits": "3",
+          "coid": "55531"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 368",
+          "title": "Game Design and Production I",
+          "credits": "3",
+          "coid": "55538"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 378",
+          "title": "Immersive Media Arts and Design",
+          "credits": "3",
+          "coid": "55540"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 419",
+          "title": "Portfolio & Assessment II",
+          "credits": "0",
+          "coid": "55124"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 468",
+          "title": "Game Design and Production II",
+          "credits": "3",
+          "coid": "55539"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 491",
+          "title": "Internship in Art and Visual Communication",
+          "credits": "1",
+          "coid": "55282"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 496",
+          "title": "3D Modeling & Animation I",
+          "credits": "3",
+          "coid": "53952"
+        }
+      ]
+    },
+    {
+      "heading": "Four Year Plan",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Four Year Plan"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Four Year Plan",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "ART 101",
+              "title": "2D Design",
+              "credits": "3",
+              "coid": "53871"
+            },
+            {
+              "type": "course",
+              "code": "ART 110",
+              "title": "Introduction to Drawing",
+              "credits": "3",
+              "coid": "53874"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "54227"
+        },
+        {
+          "type": "course",
+          "code": "COSC 109",
+          "title": "Gaming I",
+          "credits": "3",
+          "coid": "55133"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "54313"
+        },
+        {
+          "type": "course",
+          "code": "MATH 150",
+          "title": "Comprehensive Precalculus",
+          "credits": "4",
+          "coid": "54424"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Four Year Plan",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Four Year Plan",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "COMM 101",
+              "title": "Oral Communication",
+              "credits": "3",
+              "coid": "54040"
+            },
+            {
+              "type": "course",
+              "code": "COMM 103",
+              "title": "Public Speaking",
+              "credits": "3",
+              "coid": "54041"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "54084"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "54228"
+        },
+        {
+          "type": "course",
+          "code": "MATH 225",
+          "title": "Calculus I",
+          "credits": "4",
+          "coid": "54427"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 230",
+          "title": "Introduction to Computer Graphics",
+          "credits": "3",
+          "coid": "53881"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 17",
+      "level": 5,
+      "path": [
+        "Four Year Plan",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Four Year Plan"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Four Year Plan",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 208",
+          "title": "Discrete Structures",
+          "credits": "3",
+          "coid": "54087"
+        },
+        {
+          "type": "course",
+          "code": "COSC 209",
+          "title": "Gaming II",
+          "credits": "3",
+          "coid": "55134"
+        },
+        {
+          "type": "course",
+          "code": "COSC 113",
+          "title": "Computer Science II",
+          "credits": "4",
+          "coid": "54085"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 215",
+          "title": "Animation: Design, Concepts and Principle",
+          "credits": "3",
+          "coid": "55529"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 220",
+          "title": "Gaming, Animation, and Entertainment Design I",
+          "credits": "3",
+          "coid": "55530"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Four Year Plan",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Four Year Plan",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 214",
+          "title": "Data Structures and Algorithms",
+          "credits": "4",
+          "coid": "54089"
+        },
+        {
+          "type": "course",
+          "code": "MATH 155",
+          "title": "Introduction to Probability & Statistics",
+          "credits": "3",
+          "coid": "54431"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MUSC 110",
+              "title": "Introduction to Electronic Music",
+              "credits": "3",
+              "coid": "54805"
+            },
+            {
+              "type": "course",
+              "code": "MUSC 230",
+              "title": "Sound Design: Film, Animation, and Game Design",
+              "credits": "3",
+              "coid": "55532"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "VCDM 219",
+          "title": "Portfolio Review & Assessment I",
+          "credits": "0",
+          "coid": "55116"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 320",
+          "title": "Gaming, Animation and Entertainment Design II",
+          "credits": "3",
+          "coid": "55531"
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ___ Science Elective (BIOL 230 or PHSC 101) 3 - 4 credits",
+          "credits": "3-4"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16 - 17 Credits",
+      "level": 5,
+      "path": [
+        "Four Year Plan",
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": "16-17",
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Four Year Plan"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Four Year Plan",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 309",
+          "title": "Gaming III and Animation",
+          "credits": "3",
+          "coid": "55135"
+        },
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "54359"
+        },
+        {
+          "type": "course",
+          "code": "MATH 228",
+          "title": "Linear Algebra",
+          "credits": "3",
+          "coid": "54429"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "ENTR 101",
+              "title": "Introduction to Entrepreneurship: Developing the Entrepreneurship Mindset",
+              "credits": "3",
+              "coid": "55323"
+            },
+            {
+              "type": "course",
+              "code": "MGMT 101",
+              "title": "Introduction to Business",
+              "credits": "3",
+              "coid": "54463"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "VCDM 496",
+          "title": "3D Modeling & Animation I",
+          "credits": "3",
+          "coid": "53952"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Four Year Plan",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Four Year Plan",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 317",
+          "title": "Augmented, Virtual & Mixed Reality",
+          "credits": "3",
+          "coid": "55480"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "54365"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "54366"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "VCDM 497",
+          "title": "3D Modeling & Animation II",
+          "credits": "3",
+          "coid": "55130"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 378",
+          "title": "Immersive Media Arts and Design",
+          "credits": "3",
+          "coid": "55540"
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ___ Social & Behavioral Sciences Elective 3 credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Four Year Plan",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Four Year Plan"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Four Year Plan",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "VCDM 368",
+          "title": "Game Design and Production I",
+          "credits": "3",
+          "coid": "55538"
+        },
+        {
+          "type": "course",
+          "code": "COSC 477",
+          "title": "Virtual Reality and its Principles",
+          "credits": "3",
+          "coid": "55137"
+        },
+        {
+          "type": "course",
+          "code": "COSC 487",
+          "title": "Immersive Virtual Reality",
+          "credits": "3",
+          "coid": "55458"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 491",
+          "title": "Internship in Art and Visual Communication",
+          "credits": "1",
+          "coid": "55282"
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ___ Special Topics course TBD",
+          "credits": null
+        }
+      ]
+    },
+    {
+      "heading": "Total: 13",
+      "level": 5,
+      "path": [
+        "Four Year Plan",
+        "Senior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Four Year Plan",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 499",
+          "title": "Gaming IV",
+          "credits": "3",
+          "coid": "55136"
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ___ IMEG History Elective 3 credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ___ Science Elective 3 credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 419",
+          "title": "Portfolio & Assessment II",
+          "credits": "0",
+          "coid": "55124"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 468",
+          "title": "Game Design and Production II",
+          "credits": "3",
+          "coid": "55539"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 13",
+      "level": 5,
+      "path": [
+        "Four Year Plan",
+        "Senior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Total Program Credits: 121-122",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "IMEG Graduation, Portfolio, Senior Capstone & Internship Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "*** VCDM 219 Portfolio Review & Assessment (1st Review): 0 Credits, Pass/Fail Students must submit a portfolio and successfully pass the 1st and 2nd portfolio review/ assessment. In addition, they must submit a proposal for a senior capstone for a game design, or immersive media (XR) project. Proposal must be min. 2 pages, typed with sketches, references, storyboards, prototype, etc.",
+        "*** VCDM 419 Portfolio Review & Assessment II (2nd Review): 0 Credits, Pass/Fail; required. Students must submit a portfolio and successfully pass the 1st and 2nd portfolio review/ assessment. In addition, they must submit a senior capstone for a game design, or immersive media (XR) project, virtual production, and/or prototype.",
+        "*** VCDM 468 Senior Capstone: The Product. 3 Credits; required. Students must submit, test, display and/or exhibit to VCDM faculty for a successful senior capstone product or prototype such as a game, virtual production and/or XR experience and based on the approved project proposal. A written evaluation of the product is required as well as documentation from concept to completion, blog, sketches, iterations, website (portfolio). *** VCDM 491 Internship in Art & Visual Communication: 1 Credit. Students must successfully complete an approved internship/apprenticeship (experiential learning) in the industry of game design, animation, visual effects, and/or immersive media. *** Assessment/Internship/Graduation Requirements IMEG Supporting courses:",
+        "Please consult with Program Coordinator or Academic Advisor and refer to the BSU undergraduate catalog for additional course listings and descriptions."
+      ],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "COMM/VCDM 221 Gaming Industry: Principles, Strategies and Fundamentals - 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "ENTR 101 Introduction to Entrepreneurship - 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "ENTR 201 Problem Solving Using Design Thinking - 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "HIST 210 History of Science and Technology - 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "MGMT 101 Introduction to Business - 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "MKTG 341 Entertainment Marketing - 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSC 230 Introduction to Sound Design for Visual Media - 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "note",
+          "text": "Others: VCDM 315, 360, 396, 407, 408, 450, 470, 451, ENGL 254, 333, 361, MKTG 341."
+        }
+      ]
+    }
+  ]
+}

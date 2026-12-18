@@ -1,0 +1,1103 @@
+{
+  "title": "Fine Arts - Music Technology Concentration, BA",
+  "degree": "BA",
+  "catalog_year": "2022-2023",
+  "catoid": 17,
+  "poid": 1626,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1626&returnto=1266",
+  "scraped_at": "2026-12-18T20:53:30Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "This program will provide students with solid instruction in the variety of ways computer technology is employed in the music industry. It will cover essentials such as computer software, basic studio design, arranging, songwriting, and internet applications. It is offered as a Major and Minor course of study. Courses in music theory and past and contemporary music history give a broad background in the understanding of music styles and genres. A course in business rounds out the curriculum and allows for the understanding of law as it applies to contracts, copyright, and electronic media. A Senior Project prepared for internet presentation is required to complete the concentration. In addition to the 28 semester hours of the Music Technology Concentration, students must successfully complete 93 semester hours of General Education, Institutional, and Fine Arts Requirements. It is suggested that students who are proficient on an instrument or voice enroll in an applied lesson each semester of enrollment and participate in one of the several performance opportunities.",
+    "Expected Student Learning Outcomes and Competencies",
+    "All students applying for admission into the Music Technology Concentration must take a music fundamentals and theory placement test. Contact the department for the time and date of the online exam. It will be offered during and prior to advisement. The results of this test will determine the student’s level of understanding of music fundamentals and basic theory principles and assist in the advisement of the appropriate theory level.",
+    "Music Technology Minor",
+    "A minor is Music Technology, which provides an overview of the technology tools and software utilized in music production and performance. The following required course of study is recommended for a Minor in Music Technology Concentration. All MUTE students must meet with the Program Advisor to prepare the appropriate course of study to complete the degree requirements for Music Technology. It requires passing with 18 or 19 credits of selected music technology courses with a grade of “C” or better."
+  ],
+  "courses": [
+    "COSC 110",
+    "COSC 111",
+    "COSC 112",
+    "COSC 113",
+    "CTEC 111",
+    "CTEC 114",
+    "CTEC 125",
+    "ENGL 101",
+    "ENGL 102",
+    "FRSE 101",
+    "HEED 102",
+    "HEED 200",
+    "HIST 114",
+    "HIST 115",
+    "IDIS 210",
+    "MATH 127",
+    "MUSA 411",
+    "MUSC 110",
+    "MUSC 111",
+    "MUSC 155",
+    "MUSC 211",
+    "MUSC 212",
+    "MUSC 311",
+    "MUSC 312",
+    "MUSC 408",
+    "MUSC 410",
+    "MUSC 411",
+    "MUSC 499"
+  ],
+  "sections": [
+    {
+      "heading": "General Education And Institutional Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "See the full list of University General Education and Institutional Requirements for all options.",
+        "Requirements English Composition (6 semester hours) ENGL 101 - Expository Writing 3 Credits ENGL 102 - Argument and Research 3 Credits Arts and Humanities (6 semester hours) ____ ___ Arts and Humanities Electives 3 Credits (Students with a Studio Arts Concentration will take ART 101) ____ ___ Arts and Humanities Electives 3 Credits Sciences (7-8 semester hours; at least one of which shall be a laboratory course) ____ ___ Science Elective 3/4 Credits ____ ___ Science Elective w/laboratory course 4 Credits Mathematics (3 semester hours) - choose one MATH 127 - Introduction to Mathematical Ideas 3 Credits or other approved course above MATH 99 (i.e., MATH 118, MATH 125, etc.) Social & Behavioral Sciences (6 semester hours) _____ _____ Social/Behavioral Elective 3 Credits HIST 114 - African American History to 1865 3 Credits or HIST 115 - African American History Since 1865 3 Credits Technology (3 semester hours) - choose one COSC 110 - Computer Literacy and Applications 3 Credits COSC 111 - Fundamentals of Computer Science and Data Concepts 3 Credits COSC 112 - Computer Science I 4 Credits COSC 113 - Computer Science II 4 Credits CTEC 111 - Cybersecurity for All 3 Credits CTEC 114 - Computing Tools and Environments 3 Credits CTEC 125 - Intro to Python Programming 3 Credits Free General Education Electives (9 semester hours) Bachelor of Science (BS) degree: 9 semester credits. Bachelor of Arts (BA) degree: 12 semester credits of a foreign language. Selected courses chosen from any category within the General Education Course List. See advisor and refer to catalog for approved courses. Institutional Requirements (6 semester hours) FRSE 101 - Freshman Seminar 3 Credits * IDIS 210 - Women’s Health Issues 3 Credits or HEED 102 - Life and Health 3 Credits or HEED 200 - Fundamentals of Sex Education 3 Credits Total General Education and Institutional Requirements: 46 semester hours Note: All Fine Arts, Theatre Arts and VCDMA majors must pass all major courses (ART, ENGL, VCDM, THEA, MGMT, MKTG, MUSC & THEA) w/grade of “C” or better; maintain a 2.0 GPA in major *Transfer students bringing in 12 credits or more can substitute the Freshman Seminar requirement"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Requirements",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "English Composition (6 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "23925"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "23926"
+        }
+      ]
+    },
+    {
+      "heading": "Arts and Humanities (6 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ___ Arts and Humanities Electives 3 Credits (Students with a Studio Arts Concentration will take ART 101)",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Arts and Humanities Electives 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Sciences (7-8 semester hours; at least one of which shall be a laboratory course)",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "Requirements"
+      ],
+      "credits": "7-8",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ___ Science Elective 3/4 Credits",
+          "credits": "3/4"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Science Elective w/laboratory course 4 Credits",
+          "credits": "4"
+        }
+      ]
+    },
+    {
+      "heading": "Mathematics (3 semester hours) - choose one",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 127",
+          "title": "Introduction to Mathematical Ideas",
+          "credits": "3",
+          "coid": "24115"
+        }
+      ]
+    },
+    {
+      "heading": "Social & Behavioral Sciences (6 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "_____ _____ Social/Behavioral Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "24063"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "24064"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Technology (3 semester hours) - choose one",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 110",
+          "title": "Computer Literacy and Applications",
+          "credits": "3",
+          "coid": "23780"
+        },
+        {
+          "type": "course",
+          "code": "COSC 111",
+          "title": "Fundamentals of Computer Science and Data Concepts",
+          "credits": "3",
+          "coid": "23781"
+        },
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "23782"
+        },
+        {
+          "type": "course",
+          "code": "COSC 113",
+          "title": "Computer Science II",
+          "credits": "4",
+          "coid": "23783"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 111",
+          "title": "Cybersecurity for All",
+          "credits": "3",
+          "coid": "24974"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 114",
+          "title": "Computing Tools and Environments",
+          "credits": "3",
+          "coid": "23824"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 125",
+          "title": "Intro to Python Programming",
+          "credits": "3",
+          "coid": "23825"
+        }
+      ]
+    },
+    {
+      "heading": "Free General Education Electives (9 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "Requirements"
+      ],
+      "credits": "9",
+      "sample_plan": false,
+      "notes": [
+        "Bachelor of Science (BS) degree: 9 semester credits. Bachelor of Arts (BA) degree: 12 semester credits of a foreign language. Selected courses chosen from any category within the General Education Course List. See advisor and refer to catalog for approved courses."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Institutional Requirements (6 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "24011"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "IDIS 210",
+              "title": "Women’s Health Issues",
+              "credits": "3",
+              "coid": "24547"
+            },
+            {
+              "type": "course",
+              "code": "HEED 102",
+              "title": "Life and Health",
+              "credits": "3",
+              "coid": "24057"
+            },
+            {
+              "type": "course",
+              "code": "HEED 200",
+              "title": "Fundamentals of Sex Education",
+              "credits": "3",
+              "coid": "24058"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Total General Education and Institutional Requirements: 46 semester hours",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "46",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Note:",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "All Fine Arts, Theatre Arts and VCDMA majors must pass all major courses (ART, ENGL, VCDM, THEA, MGMT, MKTG, MUSC & THEA) w/grade of “C” or better; maintain a 2.0 GPA in major",
+        "*Transfer students bringing in 12 credits or more can substitute the Freshman Seminar requirement"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Music Technology Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Courses in music theory and music give a broad background in the understanding of music styles and genres. A course in business rounds out the curriculum and allows for the understanding of law as it applies to contracts, copyright, and electronic media. A Performance Senior Project is required to complete the concentration. In addition to the 28 semester hours of the Music Technology Concentration, students must successfully complete 93 semester hours of General Education and Fine Arts Requirements. It is suggested that all students enroll in an applied lesson each semester of enrollment and participate in one of the several performance opportunities."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Core Curriculum Requirements (30 credits)",
+      "level": 3,
+      "path": [
+        "Music Technology Requirements"
+      ],
+      "credits": "30",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MUSC 110",
+          "title": "Introduction to Electronic Music",
+          "credits": "3",
+          "coid": "24503"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 111",
+          "title": "Keyboard Technology 1",
+          "credits": "2",
+          "coid": "24504"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 155",
+          "title": "Basic Music Theory (Theory I)",
+          "credits": "3",
+          "coid": "24508"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 211",
+          "title": "Keyboard & Computer Sequencing",
+          "credits": "3",
+          "coid": "24514"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 212",
+          "title": "Computer Notations",
+          "credits": "3",
+          "coid": "24515"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 311",
+          "title": "Electronic Composition and Arranging I",
+          "credits": "2",
+          "coid": "24528"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 312",
+          "title": "Electronic Composition and Arranging II",
+          "credits": "3",
+          "coid": "24529"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 408",
+          "title": "Music Business",
+          "credits": "3",
+          "coid": "24539"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 410",
+          "title": "Multimedia Recording and Production I",
+          "credits": "2",
+          "coid": "24540"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 411",
+          "title": "Multimedia Recording and Production II",
+          "credits": "3",
+          "coid": "24541"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 499",
+          "title": "Independent Study",
+          "credits": "3",
+          "coid": "25009"
+        }
+      ]
+    },
+    {
+      "heading": "Applied Courses Required (2 credits)",
+      "level": 3,
+      "path": [
+        "Music Technology Requirements"
+      ],
+      "credits": "2",
+      "sample_plan": false,
+      "notes": [
+        "Students are required to have 2 credits of Class Piano or Applied Piano"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "MUSA 411",
+          "title": "Recital/Senior Project",
+          "credits": "0",
+          "coid": "24257"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA *** Music Seminar (5 semesters) 0 credits",
+          "credits": "0"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA *** Class Piano 2 credits ​ Or",
+          "credits": "2"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA *** Applied Piano (2 semesters) 1 credit",
+          "credits": "1"
+        }
+      ]
+    },
+    {
+      "heading": "Sample Profile",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Listed is a Sample Profile and suggested sequence of classes. This would be best determined during advisement with the program coordinator each semester to assure the program of study is accurate and complete."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Sample Profile"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Profile",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MUSC 155",
+          "title": "Basic Music Theory (Theory I)",
+          "credits": "3",
+          "coid": "24508"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "23925"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "24011"
+        },
+        {
+          "type": "course",
+          "code": "MATH 127",
+          "title": "Introduction to Mathematical Ideas",
+          "credits": "3",
+          "coid": "24115"
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "23738"
+        },
+        {
+          "type": "course",
+          "code": "MUSA 109",
+          "title": "Seminar",
+          "credits": "0",
+          "coid": "24243"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 110",
+          "title": "Introduction to Electronic Music",
+          "credits": "3",
+          "coid": "24503"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 18",
+      "level": 5,
+      "path": [
+        "Sample Profile",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Profile",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "23926"
+        },
+        {
+          "type": "course",
+          "code": "COSC 110",
+          "title": "Computer Literacy and Applications",
+          "credits": "3",
+          "coid": "23780"
+        },
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "24057"
+        },
+        {
+          "type": "course",
+          "code": "MUSA 110",
+          "title": "Seminar",
+          "credits": "0",
+          "coid": "24244"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 211",
+          "title": "Keyboard & Computer Sequencing",
+          "credits": "3",
+          "coid": "24514"
+        },
+        {
+          "type": "placeholder",
+          "text": "Natural Science - 3-4 credits",
+          "credits": "3-4"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15-16",
+      "level": 5,
+      "path": [
+        "Sample Profile",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Sample Profile"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Profile",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "24063"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "24064"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "MUSC 111",
+          "title": "Keyboard Technology 1",
+          "credits": "2",
+          "coid": "24504"
+        },
+        {
+          "type": "course",
+          "code": "THEA 105",
+          "title": "Introduction to Theatre",
+          "credits": "3",
+          "coid": "24753"
+        },
+        {
+          "type": "course",
+          "code": "MUSA 209",
+          "title": "Seminar",
+          "credits": "0",
+          "coid": "24245"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA 293 – Class Piano - 2 credit",
+          "credits": "2"
+        },
+        {
+          "type": "placeholder",
+          "text": "Foreign Language - 3 credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Social Science - 3 credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16-17",
+      "level": 5,
+      "path": [
+        "Sample Profile",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Profile",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ART 299",
+          "title": "Art Survey",
+          "credits": "3",
+          "coid": "23585"
+        },
+        {
+          "type": "course",
+          "code": "MUSA 210",
+          "title": "Seminar",
+          "credits": "0",
+          "coid": "24246"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 302",
+          "title": "Introduction to Music",
+          "credits": "3",
+          "coid": "24524"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 211",
+          "title": "Keyboard & Computer Sequencing",
+          "credits": "3",
+          "coid": "24514"
+        },
+        {
+          "type": "placeholder",
+          "text": "Natural Science - 3-4 credits",
+          "credits": "3-4"
+        },
+        {
+          "type": "placeholder",
+          "text": "Social Sciences Electives 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Foreign Language 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 18",
+      "level": 5,
+      "path": [
+        "Sample Profile",
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Sample Profile"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Profile",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MUSC 408",
+          "title": "Music Business",
+          "credits": "3",
+          "coid": "24539"
+        },
+        {
+          "type": "course",
+          "code": "MUSA 309",
+          "title": "Seminar",
+          "credits": "0",
+          "coid": "24247"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 212",
+          "title": "Computer Notations",
+          "credits": "3",
+          "coid": "24515"
+        },
+        {
+          "type": "placeholder",
+          "text": "THEA elective - 3 credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Foreign Language - 3 credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "ART elective - 3 credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Arts and Humanities elective - 3 credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 18",
+      "level": 5,
+      "path": [
+        "Sample Profile",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Profile",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MUSC 409",
+              "title": "Black Contemporary Music",
+              "credits": "3",
+              "coid": "24940"
+            },
+            {
+              "type": "course",
+              "code": "MUSC 345",
+              "title": "Black American Music",
+              "credits": "3",
+              "coid": "24530"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "MUSA 310",
+          "title": "Seminar",
+          "credits": "0",
+          "coid": "24248"
+        },
+        {
+          "type": "placeholder",
+          "text": "Music Elective (3 credits)",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Gen-ed Elecitve (3 credits)",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Foreign Language Elective (3 credits)",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 12",
+      "level": 5,
+      "path": [
+        "Sample Profile",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Sample Profile"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Profile",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MUSC 311",
+          "title": "Electronic Composition and Arranging I",
+          "credits": "2",
+          "coid": "24528"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 410",
+          "title": "Multimedia Recording and Production I",
+          "credits": "2",
+          "coid": "24540"
+        },
+        {
+          "type": "placeholder",
+          "text": "Electives ( 9 Credits)",
+          "credits": "9"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 14",
+      "level": 5,
+      "path": [
+        "Sample Profile",
+        "Senior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Profile",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MUSC 312",
+          "title": "Electronic Composition and Arranging II",
+          "credits": "3",
+          "coid": "24529"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 411",
+          "title": "Multimedia Recording and Production II",
+          "credits": "3",
+          "coid": "24541"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 499",
+          "title": "Independent Study",
+          "credits": "3",
+          "coid": "25009"
+        },
+        {
+          "type": "placeholder",
+          "text": "Elective of Choice 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "MUSA 411",
+          "title": "Recital/Senior Project",
+          "credits": "0",
+          "coid": "24257"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 12",
+      "level": 5,
+      "path": [
+        "Sample Profile",
+        "Senior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Project Guidelines",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "The Senior Project is developed and guided in enrollment in Independent Study (MUSC 499). This course provides an opportunity for the student to research and develop a multimedia project that reflects the focus of study by the student. It is inclusive of a personal background and topic materials of the student’s focus in either music production, music composition and/or arranging, studio engineering, and music business."
+      ],
+      "items": [
+        {
+          "type": "note",
+          "text": "All materials should be constructed with the consideration of being upload to the BSU Music Technology YouTube Channel and/or for live presentation."
+        },
+        {
+          "type": "note",
+          "text": "It should focus on the student’s preferred knowledge of interest in the studies of music technology. to assure a good balance of sound, and maximum audience enjoyment."
+        },
+        {
+          "type": "note",
+          "text": "Appropriate credit should be given to all participants for their contributions, and each should adhere to the rules that establish good concert ethics throughout the presentation."
+        },
+        {
+          "type": "note",
+          "text": "Permission for taping, use of materials, images and videotaping should be discussed with the coordinator to assure that all legal and copyright responsibilities are met."
+        },
+        {
+          "type": "note",
+          "text": "It is prepared and reviewed by the Music Tech Faculty for approval and assessment."
+        }
+      ]
+    }
+  ]
+}

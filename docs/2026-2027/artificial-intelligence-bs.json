@@ -1,0 +1,872 @@
+{
+  "title": "Artificial Intelligence, BS",
+  "degree": "BS",
+  "catalog_year": "2026-2027",
+  "catoid": 35,
+  "poid": 4103,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=35&poid=4103&returnto=2417",
+  "scraped_at": "2026-12-18T21:12:43Z",
+  "parser_version": 1,
+  "total_credits": 120,
+  "description": [
+    "Complete 24 credits of supporting coursework, including calculus, probability and statistics, linear algebra, technical writing, and two science courses for science majors.",
+    "Complete 24 credits of specified General Education and institutional requirements. The Technology General Education requirement is fulfilled through coursework in the major.",
+    "Complete 9 credits of free electives.",
+    "Complete COSC 495 Senior Seminar and COSC 480 Senior Capstone.",
+    "Meet with the assigned academic advisor at least twice each academic year before registration.",
+    "No specialized accreditation or graduate certification is required for students in the program."
+  ],
+  "courses": [
+    "COMM 101",
+    "COSC 112",
+    "COSC 113",
+    "COSC 173",
+    "COSC 208",
+    "COSC 214",
+    "COSC 274",
+    "COSC 279",
+    "COSC 379",
+    "COSC 381",
+    "COSC 439",
+    "COSC 471",
+    "COSC 473",
+    "COSC 474",
+    "COSC 476",
+    "COSC 477",
+    "COSC 478",
+    "COSC 479",
+    "COSC 480",
+    "COSC 486",
+    "COSC 495",
+    "ENGL 101",
+    "ENGL 102",
+    "ENGL 362",
+    "FRSE 101",
+    "HEED 102",
+    "HIST 114",
+    "HIST 115",
+    "MATH 155",
+    "MATH 225",
+    "MATH 226",
+    "MATH 228",
+    "MATH 460",
+    "MATH 461"
+  ],
+  "sections": [
+    {
+      "heading": "Required Artificial Intelligence Core (57 credits)",
+      "level": 2,
+      "path": [],
+      "credits": "57",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "54084"
+        },
+        {
+          "type": "course",
+          "code": "COSC 113",
+          "title": "Computer Science II",
+          "credits": "4",
+          "coid": "54085"
+        },
+        {
+          "type": "course",
+          "code": "COSC 173",
+          "title": "Artificial Intelligence Concepts and Applications",
+          "credits": "4",
+          "coid": "55516"
+        },
+        {
+          "type": "course",
+          "code": "COSC 208",
+          "title": "Discrete Structures",
+          "credits": "3",
+          "coid": "54087"
+        },
+        {
+          "type": "course",
+          "code": "COSC 214",
+          "title": "Data Structures and Algorithms",
+          "credits": "4",
+          "coid": "54089"
+        },
+        {
+          "type": "course",
+          "code": "COSC 279",
+          "title": "Introduction to Mechatronics",
+          "credits": "4",
+          "coid": "55517"
+        },
+        {
+          "type": "course",
+          "code": "COSC 379",
+          "title": "Robotic Operating System",
+          "credits": "4",
+          "coid": "55492"
+        },
+        {
+          "type": "course",
+          "code": "COSC 381",
+          "title": "Cloud Essentials for Developers",
+          "credits": "3",
+          "coid": "55408"
+        },
+        {
+          "type": "course",
+          "code": "COSC 473",
+          "title": "Artificial Intelligence",
+          "credits": "3",
+          "coid": "54109"
+        },
+        {
+          "type": "course",
+          "code": "COSC 474",
+          "title": "Machine Learning and Discovery",
+          "credits": "3",
+          "coid": "54110"
+        },
+        {
+          "type": "course",
+          "code": "COSC 476",
+          "title": "Natural Language Processing",
+          "credits": "3",
+          "coid": "55380"
+        },
+        {
+          "type": "course",
+          "code": "COSC 478",
+          "title": "Deep Learning for Visual Recognition",
+          "credits": "3",
+          "coid": "55381"
+        },
+        {
+          "type": "course",
+          "code": "COSC 479",
+          "title": "Robotics",
+          "credits": "3",
+          "coid": "55514"
+        },
+        {
+          "type": "course",
+          "code": "COSC 480",
+          "title": "Senior Capstone",
+          "credits": "3",
+          "coid": "54112"
+        },
+        {
+          "type": "course",
+          "code": "COSC 486",
+          "title": "Parallel and Distributed Computing",
+          "credits": "3",
+          "coid": "55350"
+        },
+        {
+          "type": "course",
+          "code": "COSC 495",
+          "title": "Senior Seminar",
+          "credits": "3",
+          "coid": "54117"
+        },
+        {
+          "type": "placeholder",
+          "text": "COSC 328 Applied Algorithms and Structures* 3 credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Artificial Intelligence Electives: Select Two Courses (6 credits)",
+      "level": 2,
+      "path": [],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 274",
+          "title": "Prompt Engineering",
+          "credits": "3",
+          "coid": "55515"
+        },
+        {
+          "type": "course",
+          "code": "COSC 439",
+          "title": "Big Data Systems",
+          "credits": "3",
+          "coid": "55351"
+        },
+        {
+          "type": "course",
+          "code": "COSC 471",
+          "title": "Social Network Analysis",
+          "credits": "3",
+          "coid": "55379"
+        },
+        {
+          "type": "course",
+          "code": "COSC 477",
+          "title": "Virtual Reality and its Principles",
+          "credits": "3",
+          "coid": "55137"
+        },
+        {
+          "type": "course",
+          "code": "MATH 460",
+          "title": "Numerical Analysis I",
+          "credits": "3",
+          "coid": "54451"
+        },
+        {
+          "type": "course",
+          "code": "MATH 461",
+          "title": "Numerical Analysis II",
+          "credits": "3",
+          "coid": "54452"
+        }
+      ]
+    },
+    {
+      "heading": "Supporting Courses (24 credits)",
+      "level": 2,
+      "path": [],
+      "credits": "24",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 155",
+          "title": "Introduction to Probability & Statistics",
+          "credits": "3",
+          "coid": "54431"
+        },
+        {
+          "type": "course",
+          "code": "MATH 225",
+          "title": "Calculus I",
+          "credits": "4",
+          "coid": "54427"
+        },
+        {
+          "type": "course",
+          "code": "MATH 226",
+          "title": "Calculus II",
+          "credits": "4",
+          "coid": "54428"
+        },
+        {
+          "type": "course",
+          "code": "MATH 228",
+          "title": "Linear Algebra",
+          "credits": "3",
+          "coid": "54429"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 362",
+          "title": "Tech & Report Writing",
+          "credits": "3",
+          "coid": "54267"
+        },
+        {
+          "type": "placeholder",
+          "text": "__ __Two science electives for science majors 7 credits",
+          "credits": "7"
+        }
+      ]
+    },
+    {
+      "heading": "General Education and Institutional Requirements (24 credits)",
+      "level": 2,
+      "path": [],
+      "credits": "24",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "54313"
+        },
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "54359"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "54227"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "54228"
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "54040"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "54365"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "54366"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ___Arts and Humanities elective 3 credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ___ Social/Behavioral Science elective 3 credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Sample Four Year Plan",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Year",
+      "level": 3,
+      "path": [
+        "Sample Four Year Plan"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Four Year Plan",
+        "First Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "54227"
+        },
+        {
+          "type": "course",
+          "code": "MATH 225",
+          "title": "Calculus I",
+          "credits": "4",
+          "coid": "54427"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "54313"
+        },
+        {
+          "type": "course",
+          "code": "COSC 173",
+          "title": "Artificial Intelligence Concepts and Applications",
+          "credits": "4",
+          "coid": "55516"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 13",
+      "level": 5,
+      "path": [
+        "Sample Four Year Plan",
+        "First Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Four Year Plan",
+        "First Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "54084"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "54228"
+        },
+        {
+          "type": "course",
+          "code": "MATH 226",
+          "title": "Calculus II",
+          "credits": "4",
+          "coid": "54428"
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "54040"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 14",
+      "level": 5,
+      "path": [
+        "Sample Four Year Plan",
+        "First Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Year",
+      "level": 3,
+      "path": [
+        "Sample Four Year Plan"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Four Year Plan",
+        "Second Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 113",
+          "title": "Computer Science II",
+          "credits": "4",
+          "coid": "54085"
+        },
+        {
+          "type": "course",
+          "code": "COSC 279",
+          "title": "Introduction to Mechatronics",
+          "credits": "4",
+          "coid": "55517"
+        },
+        {
+          "type": "course",
+          "code": "MATH 155",
+          "title": "Introduction to Probability & Statistics",
+          "credits": "3",
+          "coid": "54431"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Science Elective 4 credits",
+          "credits": "4"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 14",
+      "level": 5,
+      "path": [
+        "Sample Four Year Plan",
+        "Second Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Four Year Plan",
+        "Second Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 208",
+          "title": "Discrete Structures",
+          "credits": "3",
+          "coid": "54087"
+        },
+        {
+          "type": "course",
+          "code": "COSC 214",
+          "title": "Data Structures and Algorithms",
+          "credits": "4",
+          "coid": "54089"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "54365"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "54366"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "54359"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Science Elective 3 credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Four Year Plan",
+        "Second Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Third Year",
+      "level": 3,
+      "path": [
+        "Sample Four Year Plan"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Four Year Plan",
+        "Third Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 379",
+          "title": "Robotic Operating System",
+          "credits": "4",
+          "coid": "55492"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 362",
+          "title": "Tech & Report Writing",
+          "credits": "3",
+          "coid": "54267"
+        },
+        {
+          "type": "course",
+          "code": "MATH 228",
+          "title": "Linear Algebra",
+          "credits": "3",
+          "coid": "54429"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Free Elective",
+          "credits": null
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Social/ Behavioral Science Elective 3 credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Four Year Plan",
+        "Third Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Four Year Plan",
+        "Third Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 381",
+          "title": "Cloud Essentials for Developers",
+          "credits": "3",
+          "coid": "55408"
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ___ COSC 328 Applied Algorithms and Structures* 3 credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ___Free Elective 3 credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ___Free Elective 3 credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ___ Arts and Humanities Elective 3 credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Four Year Plan",
+        "Third Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Fourth Year",
+      "level": 3,
+      "path": [
+        "Sample Four Year Plan"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Four Year Plan",
+        "Fourth Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 473",
+          "title": "Artificial Intelligence",
+          "credits": "3",
+          "coid": "54109"
+        },
+        {
+          "type": "course",
+          "code": "COSC 474",
+          "title": "Machine Learning and Discovery",
+          "credits": "3",
+          "coid": "54110"
+        },
+        {
+          "type": "course",
+          "code": "COSC 486",
+          "title": "Parallel and Distributed Computing",
+          "credits": "3",
+          "coid": "55350"
+        },
+        {
+          "type": "course",
+          "code": "COSC 495",
+          "title": "Senior Seminar",
+          "credits": "3",
+          "coid": "54117"
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ___Artificial Intelligence Elective 3 credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Four Year Plan",
+        "Fourth Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Four Year Plan",
+        "Fourth Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 476",
+          "title": "Natural Language Processing",
+          "credits": "3",
+          "coid": "55380"
+        },
+        {
+          "type": "course",
+          "code": "COSC 478",
+          "title": "Deep Learning for Visual Recognition",
+          "credits": "3",
+          "coid": "55381"
+        },
+        {
+          "type": "course",
+          "code": "COSC 479",
+          "title": "Robotics",
+          "credits": "3",
+          "coid": "55514"
+        },
+        {
+          "type": "course",
+          "code": "COSC 480",
+          "title": "Senior Capstone",
+          "credits": "3",
+          "coid": "54112"
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ___ Artificial Intelligence Elective 3 credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Four Year Plan",
+        "Fourth Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

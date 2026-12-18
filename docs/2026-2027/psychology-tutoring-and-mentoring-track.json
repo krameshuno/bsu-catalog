@@ -1,0 +1,79 @@
+{
+  "title": "Psychology Tutoring and Mentoring Track",
+  "degree": null,
+  "catalog_year": "2026-2027",
+  "catoid": 35,
+  "poid": 4078,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=35&poid=4078&returnto=2417",
+  "scraped_at": "2026-12-18T21:15:49Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality."
+  ],
+  "courses": [
+    "ENGL 210",
+    "PSYC 403",
+    "PSYC 410",
+    "PSYC 411",
+    "PSYC 414"
+  ],
+  "sections": [
+    {
+      "heading": "Track in Psychology Tutoring and Mentoring Courses",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PSYC 403",
+          "title": "Industrial/Organizational Psychology",
+          "credits": "3",
+          "coid": "54941"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 410",
+          "title": "Group Dynamics",
+          "credits": "3",
+          "coid": "54944"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 411",
+          "title": "Psychology Teaching and Mentorship Experience I",
+          "credits": "3",
+          "coid": "55111"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 414",
+          "title": "Psychology of Teachng and Mentorship Experience II",
+          "credits": "3",
+          "coid": "55112"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 210",
+          "title": "Introduction to English Grammar",
+          "credits": "3",
+          "coid": "54229"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 3,
+      "path": [
+        "Track in Psychology Tutoring and Mentoring Courses"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

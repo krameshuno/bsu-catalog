@@ -1,0 +1,1386 @@
+{
+  "title": "Criminal Justice Major, BA/BS",
+  "degree": "BA/BS",
+  "catalog_year": "2019-2020",
+  "catoid": 9,
+  "poid": 736,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=9&poid=736&returnto=852",
+  "scraped_at": "2026-12-18T20:34:10Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "Students who major in Criminal Justice have the option of pursuing the Bachelor of Arts (BA) degree (language required) or the Bachelor of Science degree. This major provides students with 39 semester hours of a “core” that emphasizes training in theory, research methods, and statistics.",
+    "Majors are required to earn a least a “C” grade in all Criminal Justice courses. After completing ENGL 101 and ENGL 102, Composition and Literature I and II, students must take and successfully pass the Bowie State University English Proficiency Examination. Transfer students who completed their English composition requirements should take the English Proficiency Examination during their first semester of enrollment at the University. Majors must select and complete 21 credits in one of the three concentrations within the program: Social Justice, Community Based Corrections or Forensic Science.",
+    "Exception to, or substitutions for the following major requirements are considered only through a formal process of department recommendations.",
+    "In order to earn a degree, a student must complete 120 hours. Of these, 40-41 are General Education Requirements and 6 are Institutional Requirements as follows:"
+  ],
+  "courses": [
+    "CHEM 107",
+    "CHEM 108",
+    "CHEM 201",
+    "COSC 110",
+    "CRJU 201",
+    "CRJU 202",
+    "CRJU 203",
+    "CRJU 204",
+    "CRJU 301",
+    "CRJU 302",
+    "CRJU 303",
+    "CRJU 310",
+    "CRJU 311",
+    "CRJU 312",
+    "CRJU 314",
+    "CRJU 315",
+    "CRJU 316",
+    "CRJU 317",
+    "CRJU 318",
+    "CRJU 319",
+    "CRJU 321",
+    "CRJU 322",
+    "CRJU 323",
+    "CRJU 324",
+    "CRJU 325",
+    "CRJU 326",
+    "CRJU 327",
+    "CRJU 328",
+    "CRJU 401",
+    "CRJU 403",
+    "CRJU 404",
+    "CRJU 405",
+    "CRJU 406",
+    "CRJU 407",
+    "CRJU 408",
+    "CRJU 409",
+    "CRJU 410",
+    "CRJU 411",
+    "CRJU 412",
+    "CRJU 413",
+    "CRJU 415",
+    "CRJU 416",
+    "CRJU 417",
+    "CRJU 418",
+    "ENGL 101",
+    "ENGL 102",
+    "FRSE 101",
+    "HEED 102",
+    "HIST 114",
+    "HIST 115",
+    "IDIS 210",
+    "MATH 118",
+    "MATH 125",
+    "MATH 127",
+    "PSYC 407",
+    "SOCI 101",
+    "SOCI 302",
+    "SOCI 309",
+    "SOCI 400",
+    "SOCI 412",
+    "SOCI 413"
+  ],
+  "sections": [
+    {
+      "heading": "Criminal Justice Major",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "In order to earn a degree, a student must complete 120 hours. Of these, 40-41 are General Education Requirements and 6 are Institutional Requirements as follows:"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "9648"
+        }
+      ]
+    },
+    {
+      "heading": "Institutional Requirement (6 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "9648"
+        },
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "9694"
+        },
+        {
+          "type": "course",
+          "code": "IDIS 210",
+          "title": "Women’s Health Issues",
+          "credits": "3",
+          "coid": "10185"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 3,
+      "path": [
+        "Institutional Requirement (6 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Transfer students not taking Freshman Seminar MUST SUBSTITUTE THREE (3) OTHER SEMESTER HOURS TO BE INCLUDED IN THEIR TOTAL OF 120 HOURS."
+      ],
+      "items": []
+    },
+    {
+      "heading": "General Education Requirements (40-41 semester hours)",
+      "level": 3,
+      "path": [
+        "Institutional Requirement (6 semester hours)"
+      ],
+      "credits": "40-41",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "English Composition (6 semester hours)",
+      "level": 4,
+      "path": [
+        "Institutional Requirement (6 semester hours)",
+        "General Education Requirements (40-41 semester hours)"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "9562"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "9563"
+        }
+      ]
+    },
+    {
+      "heading": "Arts and Humanities (6 semeser hours) - One course in each of two disciplines",
+      "level": 4,
+      "path": [
+        "Institutional Requirement (6 semester hours)",
+        "General Education Requirements (40-41 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "DISCIPLINE COURSES: Philosophy, Speech, Theatre, Art, Music (except workshops), Modern Languages, Interdisciplinary African-American Studies."
+      ],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ____ Arts/Humanities Electives 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Arts/Huamnities Electives 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Social Science and Behavioral Sciences (6 semester hours)",
+      "level": 4,
+      "path": [
+        "Institutional Requirement (6 semester hours)",
+        "General Education Requirements (40-41 semester hours)"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [
+        "Criminal Justice Majors must take Sociology 101",
+        "Must include 3 semester hours of African American History and 3 Semester hours Introduction to Sociology"
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "9700"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "9701"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "SOCI 101",
+          "title": "Introduction to Sociology",
+          "credits": "3",
+          "coid": "10303"
+        }
+      ]
+    },
+    {
+      "heading": "Natural Science (7-8 semester hours) - Two science courses, at least one of which shall be a laboratory course",
+      "level": 4,
+      "path": [
+        "Institutional Requirement (6 semester hours)",
+        "General Education Requirements (40-41 semester hours)"
+      ],
+      "credits": "7-8",
+      "sample_plan": false,
+      "notes": [
+        "DISCIPLINE COURSES: Biology, Chemistry, Physics, and Physical Science. Students may not take two courses from the same area, and a Biology course must have an associated lab."
+      ],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ____ Science 4 Credits",
+          "credits": "4"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Science 3-4 Credits",
+          "credits": "3-4"
+        }
+      ]
+    },
+    {
+      "heading": "Mathematics (3 semester hours) - One course in mathematics",
+      "level": 4,
+      "path": [
+        "Institutional Requirement (6 semester hours)",
+        "General Education Requirements (40-41 semester hours)"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 118",
+          "title": "Finite Mathematics",
+          "credits": "3",
+          "coid": "9754"
+        },
+        {
+          "type": "course",
+          "code": "MATH 125",
+          "title": "College Algebra",
+          "credits": "3",
+          "coid": "9755"
+        },
+        {
+          "type": "course",
+          "code": "MATH 127",
+          "title": "Introduction to Mathematical Ideas",
+          "credits": "3",
+          "coid": "9753"
+        }
+      ]
+    },
+    {
+      "heading": "Technology (3 semester hours) - one course in technology",
+      "level": 4,
+      "path": [
+        "Institutional Requirement (6 semester hours)",
+        "General Education Requirements (40-41 semester hours)"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [
+        "DISCIPLINE COURSES: Business Information systems or Computer Science"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 110",
+          "title": "Computer Literacy and Applications",
+          "credits": "3",
+          "coid": "9417"
+        }
+      ]
+    },
+    {
+      "heading": "Free General Education Elective (9 semester hours)",
+      "level": 4,
+      "path": [
+        "Institutional Requirement (6 semester hours)",
+        "General Education Requirements (40-41 semester hours)"
+      ],
+      "credits": "9",
+      "sample_plan": false,
+      "notes": [
+        "Departmental advisement, chosen from any category within the General Education Course List.",
+        "Courses numbered “100” or less in Communication Skills and in Mathematics are developmental courses and as such are not included in the 120 credit hour graduation requirement, and thus constitute additional semester hours beyond 120 hour requirement."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Note:",
+      "level": 4,
+      "path": [
+        "Institutional Requirement (6 semester hours)",
+        "General Education Requirements (40-41 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Required for Major - Criminal Justice Core Courses (39 hours)",
+      "level": 3,
+      "path": [
+        "Institutional Requirement (6 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CRJU 201",
+          "title": "Introduction to Law Enf & CRJU",
+          "credits": "3",
+          "coid": "9453"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 202",
+          "title": "American Judicial System",
+          "credits": "3",
+          "coid": "10478"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 203",
+          "title": "American Corrections",
+          "credits": "3",
+          "coid": "10479"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 204",
+          "title": "Introduction to Law Enforcement",
+          "credits": "3",
+          "coid": "10570"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 316",
+          "title": "Adv Crim Proc & Evidence",
+          "credits": "3",
+          "coid": "9456"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 327",
+          "title": "Theories",
+          "credits": "3",
+          "coid": "10494"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 328",
+          "title": "Race Class Gender and Criminal Justice",
+          "credits": "3",
+          "coid": "10495"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 403",
+          "title": "Criminalistics I",
+          "credits": "3",
+          "coid": "9458"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 309",
+          "title": "Elem Statistics in Soci",
+          "credits": "3",
+          "coid": "10314"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 412",
+          "title": "Meth of Soc Research",
+          "credits": "3",
+          "coid": "10322"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 413",
+          "title": "Data Analysis in Sociology",
+          "credits": "3",
+          "coid": "10323"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 400",
+          "title": "Prac in Soc/Crim Jus",
+          "credits": "3",
+          "coid": "10317"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 418",
+          "title": "Seminar in Criminal Justice",
+          "credits": "3",
+          "coid": "10507"
+        }
+      ]
+    },
+    {
+      "heading": "Social Justice Concentration (24 hours)",
+      "level": 4,
+      "path": [
+        "Institutional Requirement (6 semester hours)",
+        "Required for Major - Criminal Justice Core Courses (39 hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Courses for Social Justice Concentration (Student must select seven courses along with the Practicum in Criminal Justice-24 hrs)"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "CRJU 301",
+          "title": "Constitutional Law/Civil Rights",
+          "credits": "3",
+          "coid": "10480"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 302",
+          "title": "Legal Research/Writing",
+          "credits": "3",
+          "coid": "10481"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 303",
+          "title": "Society and the Law",
+          "credits": "3",
+          "coid": "10482"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 310",
+          "title": "Conflict Resolution/ADR",
+          "credits": "3",
+          "coid": "10483"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 314",
+          "title": "Stress Mgmt in CRJU",
+          "credits": "3",
+          "coid": "9454"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 315",
+          "title": "Victim and Crim Justice",
+          "credits": "3",
+          "coid": "9455"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 312",
+          "title": "Women and the Law",
+          "credits": "3",
+          "coid": "10485"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 325",
+          "title": "Multicultural Issues in Criminal Justice",
+          "credits": "3",
+          "coid": "10492"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 401",
+          "title": "Trial Advocacy",
+          "credits": "3",
+          "coid": "10496"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 404",
+          "title": "Criminal Law: Elements and Principles",
+          "credits": "3",
+          "coid": "9459"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 406",
+          "title": "International and Domestic Terrorism",
+          "credits": "3",
+          "coid": "10500"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 407",
+          "title": "White Collar Crime",
+          "credits": "3",
+          "coid": "10497"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 410",
+          "title": "Special Topics in Criminal Justice",
+          "credits": "3",
+          "coid": "10501"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 411",
+          "title": "Special Topics in Criminal Justice II",
+          "credits": "3",
+          "coid": "10571"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 412",
+          "title": "Professional Ethics",
+          "credits": "3",
+          "coid": "10502"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 413",
+          "title": "Independent Research in Criminal Justice",
+          "credits": "3",
+          "coid": "10503"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 415",
+          "title": "Global Security",
+          "credits": "3",
+          "coid": "10504"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 416",
+          "title": "Homeland Security",
+          "credits": "3",
+          "coid": "10505"
+        }
+      ]
+    },
+    {
+      "heading": "Community-Based Corrections Concentration (24 hours)",
+      "level": 4,
+      "path": [
+        "Institutional Requirement (6 semester hours)",
+        "Required for Major - Criminal Justice Core Courses (39 hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Courses for Community Based Corrections Concentration (Student must select seven courses along with the Practicum in Criminal Justice-24 hrs)"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "CRJU 310",
+          "title": "Conflict Resolution/ADR",
+          "credits": "3",
+          "coid": "10483"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 311",
+          "title": "Legal Issues In Corrections",
+          "credits": "3",
+          "coid": "10484"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 314",
+          "title": "Stress Mgmt in CRJU",
+          "credits": "3",
+          "coid": "9454"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 317",
+          "title": "Corrections: the Prison Industrial Complex",
+          "credits": "3",
+          "coid": "9457"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 318",
+          "title": "Community-Based Corrections",
+          "credits": "3",
+          "coid": "10486"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 319",
+          "title": "Probation and Parole",
+          "credits": "3",
+          "coid": "10487"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 321",
+          "title": "Juvenile Justice System",
+          "credits": "3",
+          "coid": "10488"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 322",
+          "title": "Drugs and Crime",
+          "credits": "3",
+          "coid": "10489"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 323",
+          "title": "Criminal Justice Administration",
+          "credits": "3",
+          "coid": "10490"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 325",
+          "title": "Multicultural Issues in Criminal Justice",
+          "credits": "3",
+          "coid": "10492"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 408",
+          "title": "Current Issues in Corrections",
+          "credits": "3",
+          "coid": "10498"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 409",
+          "title": "Comparative Criminal Justice",
+          "credits": "3",
+          "coid": "10499"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 410",
+          "title": "Special Topics in Criminal Justice",
+          "credits": "3",
+          "coid": "10501"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 411",
+          "title": "Special Topics in Criminal Justice II",
+          "credits": "3",
+          "coid": "10571"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 412",
+          "title": "Professional Ethics",
+          "credits": "3",
+          "coid": "10502"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 413",
+          "title": "Independent Research in Criminal Justice",
+          "credits": "3",
+          "coid": "10503"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 302",
+          "title": "Juvenile Delinquency",
+          "credits": "3",
+          "coid": "10310"
+        }
+      ]
+    },
+    {
+      "heading": "Forensic Science Concentration (24 hours)",
+      "level": 4,
+      "path": [
+        "Institutional Requirement (6 semester hours)",
+        "Required for Major - Criminal Justice Core Courses (39 hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Courses for Forensic Science concentration (Student must select six courses along with the Practicum in Criminal Justice-24 hrs)"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "CHEM 107",
+          "title": "General Chemistry I",
+          "credits": "4",
+          "coid": "9360"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 108",
+          "title": "General Chemistry II",
+          "credits": "4",
+          "coid": "9361"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 201",
+          "title": "Organic Chemistry I",
+          "credits": "4",
+          "coid": "9362"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 405",
+          "title": "Criminalistics II",
+          "credits": "3",
+          "coid": "9460"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 324",
+          "title": "Criminal Investigation",
+          "credits": "3",
+          "coid": "10491"
+        },
+        {
+          "type": "note",
+          "text": "Select one course from the following:"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 326",
+          "title": "Forensic Anthropology",
+          "credits": "3",
+          "coid": "10493"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 410",
+          "title": "Special Topics in Criminal Justice",
+          "credits": "3",
+          "coid": "10501"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 417",
+          "title": "Forensic Entomology",
+          "credits": "3",
+          "coid": "10506"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 407",
+          "title": "Forensic Psychology",
+          "credits": "3",
+          "coid": "10279"
+        },
+        {
+          "type": "note",
+          "text": "*Required courses for concentration"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 4,
+      "path": [
+        "Institutional Requirement (6 semester hours)",
+        "Required for Major - Criminal Justice Core Courses (39 hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "All Criminal Justice Majors must enroll in CRJU 418 Seminar in Criminal Justice during their senior year (3 credits).",
+        "Students are also required to complete a practicum in their respective field by taking SOCI 400 Practicum in Criminal Justice prior to graduation. Students will work closely with SOCI 400 Practicum Coordinator and BSU Career Services Office, to identify practicum and future employment opportunities.",
+        "ENGL 361 Technical and Report Writing or SOCI 201 Writing for the Social Sciences is strongly recommended. For Bachelor of Arts Program, Twelve (12) of these free elective hours are in Foreign Language (French or Spanish)"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Free Electives:",
+      "level": 4,
+      "path": [
+        "Institutional Requirement (6 semester hours)",
+        "Required for Major - Criminal Justice Core Courses (39 hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Free Electives: 13/14 Credits for Criminal Justice Majors. Transfers students must take an additional 3 credits elective (16/17) due to the omission of Freshman Seminar in the Institutional Requirement section."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Sample Program",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SOCI 101",
+          "title": "Introduction to Sociology",
+          "credits": "3",
+          "coid": "10303"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "9562"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "9648"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Math Gen Ed 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Arts & Humanities Gen Ed 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CRJU 201",
+          "title": "Introduction to Law Enf & CRJU",
+          "credits": "3",
+          "coid": "9453"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "9563"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Technology Gen Ed 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Natural Science Gen Ed 4 Credits",
+          "credits": "4"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Econ 211 Macroeconomics 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HEED 102",
+              "title": "Life and Health",
+              "credits": "3",
+              "coid": "9694"
+            },
+            {
+              "type": "course",
+              "code": "IDIS 210",
+              "title": "Women’s Health Issues",
+              "credits": "3",
+              "coid": "10185"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "9700"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "9701"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "CRJU 202",
+          "title": "American Judicial System",
+          "credits": "3",
+          "coid": "10478"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Natural Science Gen Ed 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Gen Ed Free Elective or Foreign Language 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 204",
+          "title": "Introduction to Law Enforcement",
+          "credits": "3",
+          "coid": "10570"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CRJU 203",
+          "title": "American Corrections",
+          "credits": "3",
+          "coid": "10479"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 327",
+          "title": "Theories",
+          "credits": "3",
+          "coid": "10494"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 412",
+          "title": "Meth of Soc Research",
+          "credits": "3",
+          "coid": "10322"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Arts/Humanities Gen Ed 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Foreign Language or General Ed Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Natural Science Gen Ed 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CRJU 316",
+          "title": "Adv Crim Proc & Evidence",
+          "credits": "3",
+          "coid": "9456"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 403",
+          "title": "Criminalistics I",
+          "credits": "3",
+          "coid": "9458"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 328",
+          "title": "Race Class Gender and Criminal Justice",
+          "credits": "3",
+          "coid": "10495"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 309",
+          "title": "Elem Statistics in Soci",
+          "credits": "3",
+          "coid": "10314"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Criminal Justice Electives 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ____ Criminal Justice Electives 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Criminal Justice Electives 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Criminal Justice Electives 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Criminal Justice Electives 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ General Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SOCI 413",
+          "title": "Data Analysis in Sociology",
+          "credits": "3",
+          "coid": "10323"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ General Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ General Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ General Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Criminal Justice Electives 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CRJU 418",
+          "title": "Seminar in Criminal Justice",
+          "credits": "3",
+          "coid": "10507"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 400",
+          "title": "Prac in Soc/Crim Jus",
+          "credits": "3",
+          "coid": "10317"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ General Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ General Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ General Elective 2 Credits",
+          "credits": "2"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 14",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

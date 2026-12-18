@@ -1,0 +1,1350 @@
+{
+  "title": "Mathematics - Applied and Computational Mathematics Concentration, BS",
+  "degree": "BS",
+  "catalog_year": "2024-2025",
+  "catoid": 28,
+  "poid": 3188,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=28&poid=3188&returnto=2041",
+  "scraped_at": "2026-12-18T21:01:30Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "(42 semester hours in addition to the course requirements listed above)",
+    "Applied Mathematics is the application of classical and modern mathematical techniques to solve practical problems in science, engineering, and business. At the heart of an education in Applied Mathematics is the development of analytical reasoning and its application to practical problems. The applied mathematician develops and analyzes mathematical models of physical phenomena and collects/interprets data in order to identify relationships, patterns, and the likely impact of modifying one or more parameters. Several of the courses in this program illustrate exactly how mathematics is used in real applications such as predicting the evolution and behavior of physical phenomena. Applied mathematicians have the skills needed to obtain employment in fields as diverse as aerospace, oil exploration, manufacturing, geology, actuarial science, chemistry, communications, and computing. Health sciences, Applied sciences, and Engineering offer additional prospects to Applied mathematicians in the academic, business, industrial, and government sectors. The basic skills required to succeed in any of these fields are acquired in the Applied and Computational Mathematics Program. This program also provides a strong foundation for graduate school."
+  ],
+  "courses": [
+    "ANTH 102",
+    "CHEM 107",
+    "COMM 103",
+    "COSC 112",
+    "COSC 113",
+    "COSC 214",
+    "COSC 254",
+    "COSC 330",
+    "COSC 350",
+    "COSC 354",
+    "ECON 211",
+    "ENGL 361",
+    "FRSE 101",
+    "HEED 102",
+    "HEED 200",
+    "HIST 114",
+    "HIST 115",
+    "MATH 225",
+    "MATH 226",
+    "MATH 228",
+    "MATH 232",
+    "MATH 252",
+    "MATH 265",
+    "MATH 300",
+    "MATH 305",
+    "MATH 310",
+    "MATH 320",
+    "MATH 342",
+    "MATH 344",
+    "MATH 365",
+    "MATH 400",
+    "MATH 410",
+    "MATH 428",
+    "MATH 430",
+    "MATH 431",
+    "MATH 440",
+    "MATH 450",
+    "MATH 460",
+    "MATH 461",
+    "MATH 470",
+    "MATH 485",
+    "MATH 490",
+    "MATH 491",
+    "MATH 492",
+    "MATH 493",
+    "MATH 494",
+    "MATH 499",
+    "PHIL 103",
+    "PHYS 271",
+    "PHYS 272",
+    "PSYC 101"
+  ],
+  "sections": [
+    {
+      "heading": "Bachelor of Science - Mathematics",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "The Department offers a Bachelor of Science Degree in Mathematics with three options: Pure Mathematics, Secondary Mathematics Education, and Applied and Computational Mathematics. The agreement with UMDCP recently has been revised to span six (6) years instead of just five (5) years. Under the DDME program, the student attends Bowie State University for the first three academic years, followed by two (three in the case of UMDCP) additional years at the receiving institution.",
+        "G RADUATION REQUIREMENTS",
+        "Every student majoring in Mathematics must meet three sets of requirements:",
+        "I. General Education and Institutional Requirements The following list of General Education and Institutional requirements applies only to students in the Pure Mathematics, Applied and Computational Mathematics and Mathematics Education tracks. Students in the Dual Degree Mathematics/Engineering Program are subject to a special set of General Education and Institutional requirements as described further below. All Tracks Except Dual Degree Math/Engineering See catalog for the full list of University General Education and Institutional Requirements. English Composition (6 semester hours) Total: 6 Arts and Humanities (6 semester hours) COMM 103 - Public Speaking 3 Credits PHIL 103 - Introduction to the Principles of Reasoning 3 Credits Total: 6 Social Sciences (6 semester hours) HIST 114 - African American History to 1865 3 Credits or HIST 115 - African American History Since 1865 3 Credits ECON 211 - Prin of Macroeconomics 3 Credits Total: 6 Sciences (8 semester hours) PHYS 271 - General Physics I 4 Credits CHEM 107 - General Chemistry I 4 Credits Total: 8 Mathematics (3 semester hours) MATH ____ Mathematics Elective* 3 Credits Total: 3 Technology (3 semester hours) COSC 112 - Computer Science I 4 Credits Total: 4 General Education Electives (9 semester hours) PSYC 101 - General Psychology 3 Credits ANTH 102 - Introduction to Anthropology 3 Credits COMM 103 - Public Speaking 3 Credits Total: 9 Institutional Requirements (6 semester hours) FRSE 101 - Freshman Seminar 3 Credits HEED 102 - Life and Health 3 Credits or HEED 200 - Fundamentals of Sex Education 3 Credits Total: 6 Note: * Mathematics Education majors must take MATH 450 - Overview of College Math as their general education mathematics elective. According to COMAR policy, the Department of Mathematics reserves the right to specify suitable, program specific, general education courses. Students are strongly advised not to deviate from the specified courses. II. Core Courses for All Mathematics Majors (27 to 30 semester hours, depending on track) In addition to the General Education and Institutional Requirements listed above, every Mathematics major (specializing in any track: Pure Mathematics, Applied and Computational Mathematics, or Mathematics Education program) must complete all of the following core requirements (in Mathematics and English), except where indicated with an asterisk (read carefully): ENGL 361 - Technical and Professional Writing 3 Credits MATH 225 - Calculus I 4 Credits MATH 226 - Calculus II 4 Credits MATH 228 - Linear Algebra 3 Credits MATH 232 - Multivariable Calculus 4 Credits MATH 252 - Computational Methods 3 Credits * MATH 305 - Prelude to Advanced Math 3 Credits MATH 320 - Introductionto Number Theory 3 Credits * Note: * Exceptions: MATH 252 is not required for Mathematics Education majors. MATH 320 is not required for Dual Degree Math/Engineering majors. No other exceptions apply. III. Requirements and Sample Program for Specific Track"
+      ],
+      "items": [
+        {
+          "type": "note",
+          "text": "A grade of “C” or better is required in all courses designated as part of the mathematics major, including all courses in Mathematics, the Natural Sciences, English and Computer Science."
+        },
+        {
+          "type": "note",
+          "text": "Math/Education (MAED) majors must pass both parts (Praxis I and Praxis II) of the state- approved teacher competency exams to be eligible for the BS degree, major in mathematics."
+        },
+        {
+          "type": "note",
+          "text": "In addition to the above requirements, a number of institutional requirements also must be satisfied. For further information, please consult your advisor."
+        }
+      ]
+    },
+    {
+      "heading": "I. General Education and Institutional Requirements",
+      "level": 3,
+      "path": [
+        "Bachelor of Science - Mathematics"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "The following list of General Education and Institutional requirements applies only to students in the Pure Mathematics, Applied and Computational Mathematics and Mathematics Education tracks. Students in the Dual Degree Mathematics/Engineering Program are subject to a special set of General Education and Institutional requirements as described further below."
+      ],
+      "items": []
+    },
+    {
+      "heading": "All Tracks Except Dual Degree Math/Engineering",
+      "level": 4,
+      "path": [
+        "Bachelor of Science - Mathematics",
+        "I. General Education and Institutional Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "See catalog for the full list of University General Education and Institutional Requirements."
+      ],
+      "items": []
+    },
+    {
+      "heading": "English Composition (6 semester hours)",
+      "level": 5,
+      "path": [
+        "Bachelor of Science - Mathematics",
+        "I. General Education and Institutional Requirements",
+        "All Tracks Except Dual Degree Math/Engineering"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Total: 6",
+      "level": 6,
+      "path": [
+        "Bachelor of Science - Mathematics",
+        "I. General Education and Institutional Requirements",
+        "All Tracks Except Dual Degree Math/Engineering",
+        "English Composition (6 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Arts and Humanities (6 semester hours)",
+      "level": 5,
+      "path": [
+        "Bachelor of Science - Mathematics",
+        "I. General Education and Institutional Requirements",
+        "All Tracks Except Dual Degree Math/Engineering"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 103",
+          "title": "Public Speaking",
+          "credits": "3",
+          "coid": "43487"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 103",
+          "title": "Introduction to the Principles of Reasoning",
+          "credits": "3",
+          "coid": "44334"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 6",
+      "level": 6,
+      "path": [
+        "Bachelor of Science - Mathematics",
+        "I. General Education and Institutional Requirements",
+        "All Tracks Except Dual Degree Math/Engineering",
+        "Arts and Humanities (6 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Social Sciences (6 semester hours)",
+      "level": 5,
+      "path": [
+        "Bachelor of Science - Mathematics",
+        "I. General Education and Institutional Requirements",
+        "All Tracks Except Dual Degree Math/Engineering"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "43811"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "43812"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "ECON 211",
+          "title": "Prin of Macroeconomics",
+          "credits": "3",
+          "coid": "43617"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 6",
+      "level": 6,
+      "path": [
+        "Bachelor of Science - Mathematics",
+        "I. General Education and Institutional Requirements",
+        "All Tracks Except Dual Degree Math/Engineering",
+        "Social Sciences (6 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sciences (8 semester hours)",
+      "level": 5,
+      "path": [
+        "Bachelor of Science - Mathematics",
+        "I. General Education and Institutional Requirements",
+        "All Tracks Except Dual Degree Math/Engineering"
+      ],
+      "credits": "8",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PHYS 271",
+          "title": "General Physics I",
+          "credits": "4",
+          "coid": "44354"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 107",
+          "title": "General Chemistry I",
+          "credits": "4",
+          "coid": "43471"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 8",
+      "level": 6,
+      "path": [
+        "Bachelor of Science - Mathematics",
+        "I. General Education and Institutional Requirements",
+        "All Tracks Except Dual Degree Math/Engineering",
+        "Sciences (8 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Mathematics (3 semester hours)",
+      "level": 5,
+      "path": [
+        "Bachelor of Science - Mathematics",
+        "I. General Education and Institutional Requirements",
+        "All Tracks Except Dual Degree Math/Engineering"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "MATH ____ Mathematics Elective* 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 3",
+      "level": 6,
+      "path": [
+        "Bachelor of Science - Mathematics",
+        "I. General Education and Institutional Requirements",
+        "All Tracks Except Dual Degree Math/Engineering",
+        "Mathematics (3 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Technology (3 semester hours)",
+      "level": 5,
+      "path": [
+        "Bachelor of Science - Mathematics",
+        "I. General Education and Institutional Requirements",
+        "All Tracks Except Dual Degree Math/Engineering"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "43530"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 4",
+      "level": 6,
+      "path": [
+        "Bachelor of Science - Mathematics",
+        "I. General Education and Institutional Requirements",
+        "All Tracks Except Dual Degree Math/Engineering",
+        "Technology (3 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "General Education Electives (9 semester hours)",
+      "level": 5,
+      "path": [
+        "Bachelor of Science - Mathematics",
+        "I. General Education and Institutional Requirements",
+        "All Tracks Except Dual Degree Math/Engineering"
+      ],
+      "credits": "9",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PSYC 101",
+          "title": "General Psychology",
+          "credits": "3",
+          "coid": "44366"
+        },
+        {
+          "type": "course",
+          "code": "ANTH 102",
+          "title": "Introduction to Anthropology",
+          "credits": "3",
+          "coid": "43310"
+        },
+        {
+          "type": "course",
+          "code": "COMM 103",
+          "title": "Public Speaking",
+          "credits": "3",
+          "coid": "43487"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 9",
+      "level": 6,
+      "path": [
+        "Bachelor of Science - Mathematics",
+        "I. General Education and Institutional Requirements",
+        "All Tracks Except Dual Degree Math/Engineering",
+        "General Education Electives (9 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Institutional Requirements (6 semester hours)",
+      "level": 5,
+      "path": [
+        "Bachelor of Science - Mathematics",
+        "I. General Education and Institutional Requirements",
+        "All Tracks Except Dual Degree Math/Engineering"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "43759"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HEED 102",
+              "title": "Life and Health",
+              "credits": "3",
+              "coid": "43805"
+            },
+            {
+              "type": "course",
+              "code": "HEED 200",
+              "title": "Fundamentals of Sex Education",
+              "credits": "3",
+              "coid": "43806"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Total: 6",
+      "level": 6,
+      "path": [
+        "Bachelor of Science - Mathematics",
+        "I. General Education and Institutional Requirements",
+        "All Tracks Except Dual Degree Math/Engineering",
+        "Institutional Requirements (6 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Note:",
+      "level": 5,
+      "path": [
+        "Bachelor of Science - Mathematics",
+        "I. General Education and Institutional Requirements",
+        "All Tracks Except Dual Degree Math/Engineering"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "* Mathematics Education majors must take MATH 450 - Overview of College Math as their general education mathematics elective.",
+        "According to COMAR policy, the Department of Mathematics reserves the right to specify suitable, program specific, general education courses. Students are strongly advised not to deviate from the specified courses."
+      ],
+      "items": []
+    },
+    {
+      "heading": "II. Core Courses for All Mathematics Majors",
+      "level": 3,
+      "path": [
+        "Bachelor of Science - Mathematics"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "(27 to 30 semester hours, depending on track)",
+        "In addition to the General Education and Institutional Requirements listed above, every Mathematics major (specializing in any track: Pure Mathematics, Applied and Computational Mathematics, or Mathematics Education program) must complete all of the following core requirements (in Mathematics and English), except where indicated with an asterisk (read carefully):"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 361",
+          "title": "Technical and Professional Writing",
+          "credits": "3",
+          "coid": "43712"
+        },
+        {
+          "type": "course",
+          "code": "MATH 225",
+          "title": "Calculus I",
+          "credits": "4",
+          "coid": "43873"
+        },
+        {
+          "type": "course",
+          "code": "MATH 226",
+          "title": "Calculus II",
+          "credits": "4",
+          "coid": "43874"
+        },
+        {
+          "type": "course",
+          "code": "MATH 228",
+          "title": "Linear Algebra",
+          "credits": "3",
+          "coid": "43875"
+        },
+        {
+          "type": "course",
+          "code": "MATH 232",
+          "title": "Multivariable Calculus",
+          "credits": "4",
+          "coid": "43876"
+        },
+        {
+          "type": "course",
+          "code": "MATH 252",
+          "title": "Computational Methods",
+          "credits": "3",
+          "coid": "43878"
+        },
+        {
+          "type": "course",
+          "code": "MATH 305",
+          "title": "Prelude to Advanced Math",
+          "credits": "3",
+          "coid": "43881"
+        },
+        {
+          "type": "course",
+          "code": "MATH 320",
+          "title": "Introductionto Number Theory",
+          "credits": "3",
+          "coid": "43883"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 4,
+      "path": [
+        "Bachelor of Science - Mathematics",
+        "II. Core Courses for All Mathematics Majors"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "* Exceptions: MATH 252 is not required for Mathematics Education majors. MATH 320 is not required for Dual Degree Math/Engineering majors. No other exceptions apply."
+      ],
+      "items": []
+    },
+    {
+      "heading": "III. Requirements and Sample Program for Specific Track",
+      "level": 3,
+      "path": [
+        "Bachelor of Science - Mathematics"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Requirements for a Major in Applied and Computational Math",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Required Courses in Mathematics (15 semester hours)",
+      "level": 3,
+      "path": [
+        "Requirements for a Major in Applied and Computational Math"
+      ],
+      "credits": "15",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 300",
+          "title": "Differential Equations",
+          "credits": "3",
+          "coid": "43880"
+        },
+        {
+          "type": "course",
+          "code": "MATH 400",
+          "title": "Partial Differential Eqs",
+          "credits": "3",
+          "coid": "43887"
+        },
+        {
+          "type": "course",
+          "code": "MATH 430",
+          "title": "Advanced Calculus I",
+          "credits": "3",
+          "coid": "43893"
+        },
+        {
+          "type": "course",
+          "code": "MATH 460",
+          "title": "Numerical Analysis I",
+          "credits": "3",
+          "coid": "43897"
+        },
+        {
+          "type": "course",
+          "code": "MATH 470",
+          "title": "Complex Analysis",
+          "credits": "3",
+          "coid": "43899"
+        }
+      ]
+    },
+    {
+      "heading": "Elective Courses in Math/Computer Science (12 semester hours)",
+      "level": 3,
+      "path": [
+        "Requirements for a Major in Applied and Computational Math"
+      ],
+      "credits": "12",
+      "sample_plan": false,
+      "notes": [
+        "(Choose 3 credits in COSC and 9 semester hours in MATH. At least 6 MATH semester hours at the 400 level.)"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 330",
+          "title": "Systems Programming I",
+          "credits": "3",
+          "coid": "43537"
+        },
+        {
+          "type": "course",
+          "code": "COSC 350",
+          "title": "Programming Languages",
+          "credits": "3",
+          "coid": "43539"
+        },
+        {
+          "type": "course",
+          "code": "COSC 354",
+          "title": "Computer Architecture",
+          "credits": "3",
+          "coid": "43541"
+        },
+        {
+          "type": "course",
+          "code": "MATH 265",
+          "title": "Introduction to Engineering",
+          "credits": "3",
+          "coid": "43879"
+        },
+        {
+          "type": "course",
+          "code": "MATH 310",
+          "title": "Introductionto Geometries",
+          "credits": "3",
+          "coid": "43882"
+        },
+        {
+          "type": "course",
+          "code": "MATH 342",
+          "title": "Mathematical Probability",
+          "credits": "3",
+          "coid": "43884"
+        },
+        {
+          "type": "course",
+          "code": "MATH 344",
+          "title": "Math Statistics",
+          "credits": "3",
+          "coid": "43885"
+        },
+        {
+          "type": "course",
+          "code": "MATH 365",
+          "title": "Introduction to Reverse Engineering",
+          "credits": "3",
+          "coid": "44627"
+        },
+        {
+          "type": "course",
+          "code": "MATH 410",
+          "title": "History of Mathematics",
+          "credits": "3",
+          "coid": "43888"
+        },
+        {
+          "type": "course",
+          "code": "MATH 428",
+          "title": "Advanced Linear Algebra",
+          "credits": "3",
+          "coid": "43892"
+        },
+        {
+          "type": "course",
+          "code": "MATH 431",
+          "title": "Advanced Calculus II",
+          "credits": "3",
+          "coid": "43894"
+        },
+        {
+          "type": "course",
+          "code": "MATH 440",
+          "title": "Introductionto Optimization Theory",
+          "credits": "3",
+          "coid": "43895"
+        },
+        {
+          "type": "course",
+          "code": "MATH 450",
+          "title": "Overview of College Math",
+          "credits": "3",
+          "coid": "43896"
+        },
+        {
+          "type": "course",
+          "code": "MATH 461",
+          "title": "Numerical Analysis II",
+          "credits": "3",
+          "coid": "43898"
+        },
+        {
+          "type": "course",
+          "code": "MATH 485",
+          "title": "General Topology",
+          "credits": "3",
+          "coid": "43900"
+        },
+        {
+          "type": "course",
+          "code": "MATH 490",
+          "title": "Selected Topics in Mathematics",
+          "credits": "3",
+          "coid": "43901"
+        },
+        {
+          "type": "course",
+          "code": "MATH 491",
+          "title": "Selected Topics in Math",
+          "credits": "3",
+          "coid": "43902"
+        },
+        {
+          "type": "course",
+          "code": "MATH 492",
+          "title": "Selected Topics",
+          "credits": "3",
+          "coid": "43903"
+        },
+        {
+          "type": "course",
+          "code": "MATH 493",
+          "title": "IntroductionOptim Theory",
+          "credits": "3",
+          "coid": "43904"
+        },
+        {
+          "type": "course",
+          "code": "MATH 494",
+          "title": "Selected Topics in Math",
+          "credits": "3",
+          "coid": "43905"
+        },
+        {
+          "type": "course",
+          "code": "MATH 499",
+          "title": "Senior Seminar",
+          "credits": "2",
+          "coid": "43906"
+        }
+      ]
+    },
+    {
+      "heading": "Other requirements (18 semester hours)",
+      "level": 3,
+      "path": [
+        "Requirements for a Major in Applied and Computational Math"
+      ],
+      "credits": "18",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ___ Free Elective (no restriction) 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "PHYS 272",
+          "title": "General Physics II",
+          "credits": "4",
+          "coid": "44355"
+        },
+        {
+          "type": "course",
+          "code": "COSC 113",
+          "title": "Computer Science II",
+          "credits": "4",
+          "coid": "43531"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "COSC 214",
+              "title": "Data Structures and Algorithms",
+              "credits": "4",
+              "coid": "43535"
+            },
+            {
+              "type": "course",
+              "code": "COSC 254",
+              "title": "Computer Organization",
+              "credits": "3",
+              "coid": "43536"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Free Elective (no restriction) 6 Credit",
+          "credits": "6"
+        }
+      ]
+    },
+    {
+      "heading": "Sample Program",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 225",
+          "title": "Calculus I",
+          "credits": "4",
+          "coid": "43873"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "43673"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "43759"
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "43486"
+        },
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "43805"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 226",
+          "title": "Calculus II",
+          "credits": "4",
+          "coid": "43874"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "43674"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 107",
+          "title": "General Chemistry I",
+          "credits": "4",
+          "coid": "43471"
+        },
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "43530"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 228",
+          "title": "Linear Algebra",
+          "credits": "3",
+          "coid": "43875"
+        },
+        {
+          "type": "course",
+          "code": "MATH 155",
+          "title": "Introduction to Probability & Statistics",
+          "credits": "3",
+          "coid": "43877"
+        },
+        {
+          "type": "course",
+          "code": "COSC 113",
+          "title": "Computer Science II",
+          "credits": "4",
+          "coid": "43531"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "43811"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "43812"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Arts and Humanities 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 232",
+          "title": "Multivariable Calculus",
+          "credits": "4",
+          "coid": "43876"
+        },
+        {
+          "type": "course",
+          "code": "MATH 252",
+          "title": "Computational Methods",
+          "credits": "3",
+          "coid": "43878"
+        },
+        {
+          "type": "course",
+          "code": "COSC 214",
+          "title": "Data Structures and Algorithms",
+          "credits": "4",
+          "coid": "43535"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Gen Ed Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Social Sciences 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 18",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 300",
+          "title": "Differential Equations",
+          "credits": "3",
+          "coid": "43880"
+        },
+        {
+          "type": "course",
+          "code": "MATH 305",
+          "title": "Prelude to Advanced Math",
+          "credits": "3",
+          "coid": "43881"
+        },
+        {
+          "type": "course",
+          "code": "PHYS 271",
+          "title": "General Physics I",
+          "credits": "4",
+          "coid": "44354"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 361",
+          "title": "Technical and Professional Writing",
+          "credits": "3",
+          "coid": "43712"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Social Sciences 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 320",
+          "title": "Introductionto Number Theory",
+          "credits": "3",
+          "coid": "43883"
+        },
+        {
+          "type": "course",
+          "code": "PHYS 272",
+          "title": "General Physics II",
+          "credits": "4",
+          "coid": "44355"
+        },
+        {
+          "type": "placeholder",
+          "text": "MATH ___ Mathematics Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "MATH ___ Mathematics Elective 3/4 Credits",
+          "credits": "3/4"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 14",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 430",
+          "title": "Advanced Calculus I",
+          "credits": "3",
+          "coid": "43893"
+        },
+        {
+          "type": "course",
+          "code": "MATH 460",
+          "title": "Numerical Analysis I",
+          "credits": "3",
+          "coid": "43897"
+        },
+        {
+          "type": "course",
+          "code": "COSC 350",
+          "title": "Programming Languages",
+          "credits": "3",
+          "coid": "43539"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Free Elective (no restriction) 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 12",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 470",
+          "title": "Complex Analysis",
+          "credits": "3",
+          "coid": "43899"
+        },
+        {
+          "type": "placeholder",
+          "text": "MATH ___ Mathematics Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "MATH ___ Mathematics Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "__ ___ Social Sciences 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 12",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

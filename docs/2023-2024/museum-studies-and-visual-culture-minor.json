@@ -1,0 +1,119 @@
+{
+  "title": "Museum Studies and Visual Culture Minor",
+  "degree": null,
+  "catalog_year": "2023-2024",
+  "catoid": 20,
+  "poid": 1900,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=20&poid=1900&returnto=1430",
+  "scraped_at": "2026-12-18T20:58:26Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "VCDM/ART 490 Museum, Gallery & Studio Seminar 3 Credits",
+    "ART/VCDM Art Studio course as approved by advisor 3 Credits (Choose one: ART 101, 102, 110, 210, 230, 250, 295, 270, 310, 320, 310, 390)",
+    "Choose one:",
+    "HIST 114 AFRICAN AMERICAN HISTORY BEFORE 1865 (GEN ED - SOCIAL SCIENCE) ANH 101 INTRO TO ANTHROPOLOGY (GEN ED - SOCIAL SCIENCE)",
+    "FACILITIES",
+    "The Studio Art concentration in the Department of Fine & Performing Arts is always working on providing students with access to the latest in technology, equipment, art preparation materials and innovation. The Fine and Performing Arts Center houses five (5) art studios; Drawing and Painting, Printmaking, Sculpture, Ceramics, and Photography, in which courses are held. In addition, there is one (1) darkroom and state-of-the-art Apple digital media labs. Students also have access to the latest technology and equipment in digital video production, visual effects, lighting and digital photography, green screen and backdrops. Studio Art students may also have access (with permission from VCDMA faculty and requests from Art faculty) for research, printing, scanning, and limited Internet access in the VCDMA digital arts lab, usually 6 to 7 days a week, as scheduled."
+  ],
+  "courses": [
+    "ANTH 102",
+    "ART 200",
+    "ART 301",
+    "ART 302",
+    "ART 404",
+    "ART 405",
+    "HIST 114",
+    "VCDM 408",
+    "VCDM 490"
+  ],
+  "sections": [
+    {
+      "heading": "Museum Studies and Visual Culture Minor 25-27 Credits total:",
+      "level": 2,
+      "path": [],
+      "credits": "25-27",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ART 200",
+          "title": "African Art: Past and Present",
+          "credits": "3",
+          "coid": "29013"
+        },
+        {
+          "type": "course",
+          "code": "ART 301",
+          "title": "Art History I (Prehistoric through Gothic)",
+          "credits": "3",
+          "coid": "27786"
+        },
+        {
+          "type": "course",
+          "code": "ART 302",
+          "title": "Art History II (Renaissance Through Romantic)",
+          "credits": "3",
+          "coid": "27787"
+        },
+        {
+          "type": "course",
+          "code": "ART 404",
+          "title": "History of Modern Art",
+          "credits": "3",
+          "coid": "27802"
+        },
+        {
+          "type": "course",
+          "code": "ART 405",
+          "title": "African American Art History",
+          "credits": "3",
+          "coid": "27803"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 408",
+          "title": "Visual Culture",
+          "credits": "3",
+          "coid": "27804"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 490",
+          "title": "Museum, Gallery, and Studio Seminar",
+          "credits": "3",
+          "coid": "27847"
+        },
+        {
+          "type": "note",
+          "text": "Choose one:"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "28263"
+            },
+            {
+              "type": "course",
+              "code": "ANTH 102",
+              "title": "Introduction to Anthropology",
+              "credits": "3",
+              "coid": "27762"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "ART/VCDM - Art Studio course as approved by advisor 3 Credits (Choose one: ART 101, 102, 110, 210, 230, 250, 295, 270, 310, 320, 310, 390)",
+          "credits": "3"
+        }
+      ]
+    }
+  ]
+}

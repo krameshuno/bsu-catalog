@@ -1,0 +1,355 @@
+{
+  "title": "Nursing - RN to BS",
+  "degree": null,
+  "catalog_year": "2019-2020",
+  "catoid": 9,
+  "poid": 723,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=9&poid=723&returnto=852",
+  "scraped_at": "2026-12-18T20:33:18Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality."
+  ],
+  "courses": [
+    "HIST 114",
+    "HIST 115",
+    "IDIS 460",
+    "MATH 155",
+    "NURS 215",
+    "NURS 302",
+    "NURS 315",
+    "NURS 350",
+    "NURS 368",
+    "NURS 400",
+    "NURS 401",
+    "NURS 406",
+    "NURS 409",
+    "NURS 412",
+    "NURS 425",
+    "PSYC 204"
+  ],
+  "sections": [
+    {
+      "heading": "Sample RN TO BS Progression Plan",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Program Course Requirements",
+      "level": 3,
+      "path": [
+        "Sample RN TO BS Progression Plan"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "CR CR Composition & Literature I 3 General Chemistry w/Lab 4 Composition & Literature II 3 Human Anatomy and Physiology I & II 8 General Psychology 3 Microbiology II 4 Introduction to Sociology 3 Computer Literacy Application 3 Stages of Development 3 Mathematics, Pre Calculus 3 Oral Communications 3 Introduction to Principles of Reasoning 3 TOTAL 43"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Year Three",
+      "level": 4,
+      "path": [
+        "Sample RN TO BS Progression Plan",
+        "Program Course Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Fall",
+      "level": 5,
+      "path": [
+        "Sample RN TO BS Progression Plan",
+        "Program Course Requirements",
+        "Year Three"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "9700"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "9701"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "PSYC 204",
+              "title": "Statistics I",
+              "credits": "3",
+              "coid": "10260"
+            },
+            {
+              "type": "course",
+              "code": "MATH 155",
+              "title": "Introduction Probability & Statistics",
+              "credits": "3",
+              "coid": "9767"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "NURS 215",
+          "title": "Nutrition in Health and Disease",
+          "credits": "3",
+          "coid": "10192"
+        },
+        {
+          "type": "course",
+          "code": "NURS 350",
+          "title": "Nursing Practice: Concepts",
+          "credits": "3",
+          "coid": "10198"
+        },
+        {
+          "type": "course",
+          "code": "NURS 302",
+          "title": "Health Assessment",
+          "credits": "3",
+          "coid": "10193"
+        }
+      ]
+    },
+    {
+      "heading": "Spring",
+      "level": 5,
+      "path": [
+        "Sample RN TO BS Progression Plan",
+        "Program Course Requirements",
+        "Year Three"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "NURS 315",
+          "title": "Pathophysiology",
+          "credits": "3",
+          "coid": "10195"
+        },
+        {
+          "type": "course",
+          "code": "NURS 368",
+          "title": "Gerontological Nursing",
+          "credits": "2",
+          "coid": "10199"
+        },
+        {
+          "type": "course",
+          "code": "NURS 400",
+          "title": "Introduction to Nursing Research",
+          "credits": "3",
+          "coid": "10205"
+        },
+        {
+          "type": "placeholder",
+          "text": "Humanities Elective 3 Credits **",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 26",
+      "level": 5,
+      "path": [
+        "Sample RN TO BS Progression Plan",
+        "Program Course Requirements",
+        "Year Three"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Year Four",
+      "level": 4,
+      "path": [
+        "Sample RN TO BS Progression Plan",
+        "Program Course Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Fall",
+      "level": 5,
+      "path": [
+        "Sample RN TO BS Progression Plan",
+        "Program Course Requirements",
+        "Year Four"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "NURS 401",
+          "title": "Concepts in Family Health",
+          "credits": "3",
+          "coid": "10206"
+        },
+        {
+          "type": "course",
+          "code": "NURS 406",
+          "title": "Nursing Practice: Community",
+          "credits": "3",
+          "coid": "10207"
+        },
+        {
+          "type": "course",
+          "code": "NURS 409",
+          "title": "Clinical Concepts in Community Health",
+          "credits": "2",
+          "coid": "10208"
+        },
+        {
+          "type": "placeholder",
+          "text": "Nursing Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Spring",
+      "level": 5,
+      "path": [
+        "Sample RN TO BS Progression Plan",
+        "Program Course Requirements",
+        "Year Four"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "NURS 425",
+          "title": "Transition Into Professional Nursing Practice",
+          "credits": "3",
+          "coid": "10214"
+        },
+        {
+          "type": "course",
+          "code": "NURS 412",
+          "title": "Transition Into Profession Nursing Practice Clinical",
+          "credits": "2",
+          "coid": "10211"
+        },
+        {
+          "type": "course",
+          "code": "IDIS 460",
+          "title": "Transcultural Health and Wellness",
+          "credits": "3",
+          "coid": "10187"
+        },
+        {
+          "type": "placeholder",
+          "text": "Nursing Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 22",
+      "level": 5,
+      "path": [
+        "Sample RN TO BS Progression Plan",
+        "Program Course Requirements",
+        "Year Four"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Note:",
+      "level": 4,
+      "path": [
+        "Sample RN TO BS Progression Plan",
+        "Program Course Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "** Choose from Art, Music (except applied courses), Philosophy, Foreign Language, Literature, Theatre, and Speech"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Nursing Credits 39",
+      "level": 3,
+      "path": [
+        "Sample RN TO BS Progression Plan"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Maryland Nursing Articulation Model: 30",
+      "level": 3,
+      "path": [
+        "Sample RN TO BS Progression Plan"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "General Education Credits: 52",
+      "level": 3,
+      "path": [
+        "Sample RN TO BS Progression Plan"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Total Credits: 121",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

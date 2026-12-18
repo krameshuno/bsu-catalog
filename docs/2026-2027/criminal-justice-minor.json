@@ -1,0 +1,84 @@
+{
+  "title": "Criminal Justice Minor",
+  "degree": null,
+  "catalog_year": "2026-2027",
+  "catoid": 35,
+  "poid": 4049,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=35&poid=4049&returnto=2417",
+  "scraped_at": "2026-12-18T21:16:33Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality."
+  ],
+  "courses": [
+    "CRJU 201",
+    "CRJU 202",
+    "CRJU 203",
+    "CRJU 316"
+  ],
+  "sections": [
+    {
+      "heading": "Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CRJU 201",
+          "title": "Introductionto Law Enf & CRJU",
+          "credits": "3",
+          "coid": "54118"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 202",
+          "title": "American Judicial System",
+          "credits": "3",
+          "coid": "55142"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 203",
+          "title": "American Corrections",
+          "credits": "3",
+          "coid": "55143"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 316",
+          "title": "Adv Crim Proc & Evidence",
+          "credits": "3",
+          "coid": "54121"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ CRJU Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ CRJU Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ CRJU Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total Semester Hours: 21",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

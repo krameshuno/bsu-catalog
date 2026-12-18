@@ -1,0 +1,825 @@
+{
+  "title": "Health Services Administration, BS",
+  "degree": "BS",
+  "catalog_year": "2024-2025",
+  "catoid": 28,
+  "poid": 3257,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=28&poid=3257&returnto=2041",
+  "scraped_at": "2026-12-18T21:01:24Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "4. Demonstrate appropriate professional behaviors, effective communication and leadership skills in interactions with clients and others in the health care system.",
+    "5. Explain how economic and socio-cultural factors affect health care.",
+    "6. Utilize strategies to influence health care policy and to improve community health among various cultural groups.",
+    "7. Apply basic management theories and principles in health care settings.",
+    "8. Utilize various technologies to access and manage information in a variety of health care settings.",
+    "9. Utilize evidence-based research data to facilitate decision making about policies and practices."
+  ],
+  "courses": [
+    "BIOL 101",
+    "BIOL 102",
+    "COMM 101",
+    "COSC 110",
+    "ENGL 101",
+    "ENGL 102",
+    "FRSE 101",
+    "HIST 114",
+    "HIST 115",
+    "MATH 125",
+    "SOCI 101"
+  ],
+  "sections": [
+    {
+      "heading": "General Education and Institutional Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "See catalog for the full list of University General Education and Institutional Requirements."
+      ],
+      "items": []
+    },
+    {
+      "heading": "English Composition (6 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "43673"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "43674"
+        }
+      ]
+    },
+    {
+      "heading": "Arts and Humanities (6 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "43486"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Arts and Humanities Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Social Sciences (6 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SOCI 101",
+          "title": "Introduction to Sociology",
+          "credits": "3",
+          "coid": "44413"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "43811"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "43812"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Sciences (8 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "8",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "BIOL 101",
+              "title": "Biological Science",
+              "credits": "4",
+              "coid": "43401"
+            },
+            {
+              "type": "course",
+              "code": "BIOL 102",
+              "title": "Introductory Biology",
+              "credits": "4",
+              "coid": "43402"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Science Elective 4 Credits",
+          "credits": "4"
+        }
+      ]
+    },
+    {
+      "heading": "Mathematics (3 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 125",
+          "title": "College Algebra",
+          "credits": "3",
+          "coid": "43865"
+        }
+      ]
+    },
+    {
+      "heading": "Technology (3 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 110",
+          "title": "Computer Literacy/Application",
+          "credits": "3",
+          "coid": "43528"
+        }
+      ]
+    },
+    {
+      "heading": "General Education Electives (9 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "9",
+      "sample_plan": false,
+      "notes": [
+        "(Any course from the General Education list of courses)"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Institutional Requirement (6 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "43759"
+        },
+        {
+          "type": "placeholder",
+          "text": "_____ ___ Health and Wellness Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "SAMPLE PROGRAM - HSAM",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 3,
+      "path": [
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "43759"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "43673"
+        },
+        {
+          "type": "course",
+          "code": "COSC 110",
+          "title": "Computer Literacy/Application",
+          "credits": "3",
+          "coid": "43528"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "BIOL 101",
+              "title": "Biological Science",
+              "credits": "4",
+              "coid": "43401"
+            },
+            {
+              "type": "course",
+              "code": "BIOL 102",
+              "title": "Introductory Biology",
+              "credits": "4",
+              "coid": "43402"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MATH 125",
+              "title": "College Algebra",
+              "credits": "3",
+              "coid": "43865"
+            },
+            {
+              "type": "course",
+              "code": "MATH 141",
+              "title": "Precalculus I",
+              "credits": "3",
+              "coid": "43868"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16 Credits",
+      "level": 4,
+      "path": [
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": "16",
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 3,
+      "path": [
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SOCI 101",
+          "title": "Introduction to Sociology",
+          "credits": "3",
+          "coid": "44413"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "43674"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "COMM 101",
+              "title": "Oral Communication",
+              "credits": "3",
+              "coid": "43486"
+            },
+            {
+              "type": "course",
+              "code": "COMM 103",
+              "title": "Public Speaking",
+              "credits": "3",
+              "coid": "43487"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "PSYC 101",
+          "title": "General Psychology",
+          "credits": "3",
+          "coid": "44366"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "43811"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "43812"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15 Credits",
+      "level": 4,
+      "path": [
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": "15",
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 3,
+      "path": [
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PHIL 103",
+          "title": "Introduction to the Principles of Reasoning",
+          "credits": "3",
+          "coid": "44334"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MATH 155",
+              "title": "Introduction to Probability & Statistics",
+              "credits": "3",
+              "coid": "43877"
+            },
+            {
+              "type": "course",
+              "code": "PSYC 204",
+              "title": "Statistics I",
+              "credits": "3",
+              "coid": "44370"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "ENGL 210",
+          "title": "Introduction to English Grammar",
+          "credits": "3",
+          "coid": "43675"
+        },
+        {
+          "type": "course",
+          "code": "ECON 211",
+          "title": "Prin of Macroeconomics",
+          "credits": "3",
+          "coid": "43617"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 101",
+          "title": "Introduction to Business",
+          "credits": "3",
+          "coid": "43909"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15 Credits",
+      "level": 4,
+      "path": [
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": "15",
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 3,
+      "path": [
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "HSAM 200",
+          "title": "U.S Health Systems",
+          "credits": "3",
+          "coid": "44881"
+        },
+        {
+          "type": "course",
+          "code": "ACCT 211",
+          "title": "Principles of Accounting I",
+          "credits": "3",
+          "coid": "43299"
+        },
+        {
+          "type": "course",
+          "code": "ECON 212",
+          "title": "Prin of Microeconomics",
+          "credits": "3",
+          "coid": "43618"
+        },
+        {
+          "type": "course",
+          "code": "IDIS 215",
+          "title": "Nutrition in Health and Disease",
+          "credits": "3",
+          "coid": "44302"
+        },
+        {
+          "type": "placeholder",
+          "text": "Health Elective* 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Science Elective** 4 Credits",
+          "credits": "4"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16 Credits",
+      "level": 4,
+      "path": [
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": "16",
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 3,
+      "path": [
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "HSAM 202",
+          "title": "Health Care Management I",
+          "credits": "3",
+          "coid": "44882"
+        },
+        {
+          "type": "course",
+          "code": "HSAM 204",
+          "title": "Health Care Policy",
+          "credits": "3",
+          "coid": "44901"
+        },
+        {
+          "type": "course",
+          "code": "MKTG 231",
+          "title": "Principles of Marketing",
+          "credits": "3",
+          "coid": "43949"
+        },
+        {
+          "type": "course",
+          "code": "HSAM 300",
+          "title": "Quality Assessment for Health Care",
+          "credits": "3",
+          "coid": "44895"
+        },
+        {
+          "type": "course",
+          "code": "IDIS 240",
+          "title": "Medical Terminology",
+          "credits": "3",
+          "coid": "44793"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15 Credits",
+      "level": 4,
+      "path": [
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": "15",
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 3,
+      "path": [
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "HSAM 302",
+          "title": "Health Care Management II",
+          "credits": "3",
+          "coid": "44897"
+        },
+        {
+          "type": "course",
+          "code": "HSAM 304",
+          "title": "Population Community Health",
+          "credits": "3",
+          "coid": "44917"
+        },
+        {
+          "type": "course",
+          "code": "HSAM 306",
+          "title": "Healthcare Law",
+          "credits": "3",
+          "coid": "44903"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 241",
+          "title": "Principles of Management",
+          "credits": "3",
+          "coid": "43912"
+        },
+        {
+          "type": "course",
+          "code": "BUIS 360",
+          "title": "Information Systems for Management",
+          "credits": "3",
+          "coid": "43447"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15 Credits",
+      "level": 4,
+      "path": [
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": "15",
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 3,
+      "path": [
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "HSAM 308",
+          "title": "Ethics in Healthcare",
+          "credits": "3",
+          "coid": "44902"
+        },
+        {
+          "type": "course",
+          "code": "HSAM 310",
+          "title": "Professional Development",
+          "credits": "3",
+          "coid": "44896"
+        },
+        {
+          "type": "placeholder",
+          "text": "HSAM ____ ___ 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "IDIS 460",
+          "title": "Transcultural Health and Wellness",
+          "credits": "3",
+          "coid": "44297"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ HSAM Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "ECON 353",
+          "title": "Health Economics",
+          "credits": "3",
+          "coid": "43627"
+        },
+        {
+          "type": "course",
+          "code": "HSAM 480",
+          "title": "Health Services Administration Internship I",
+          "credits": "3",
+          "coid": "44913"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15 Credits",
+      "level": 4,
+      "path": [
+        "Senior Year",
+        "First Semester"
+      ],
+      "credits": "15",
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 3,
+      "path": [
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "HSAM ____ ___ 4 Credits",
+          "credits": "4"
+        },
+        {
+          "type": "course",
+          "code": "HSAM 400",
+          "title": "Leadership and Governance",
+          "credits": "3",
+          "coid": "44918"
+        },
+        {
+          "type": "course",
+          "code": "HSAM 402",
+          "title": "Long Term Care Administration",
+          "credits": "3",
+          "coid": "44898"
+        },
+        {
+          "type": "course",
+          "code": "HSAM 490",
+          "title": "Health Services Administration Internship II",
+          "credits": "3",
+          "coid": "44912"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 13 Credits",
+      "level": 4,
+      "path": [
+        "Senior Year",
+        "Second Semester"
+      ],
+      "credits": "13",
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

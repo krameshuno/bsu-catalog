@@ -1,0 +1,1039 @@
+{
+  "title": "English - Creative Writing Concentration, BA",
+  "degree": "BA",
+  "catalog_year": "2024-2025",
+  "catoid": 28,
+  "poid": 3156,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=28&poid=3156&returnto=2041",
+  "scraped_at": "2026-12-18T21:05:20Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality."
+  ],
+  "courses": [
+    "ENGL 101",
+    "ENGL 102",
+    "ENGL 210",
+    "ENGL 236",
+    "ENGL 301",
+    "ENGL 302",
+    "ENGL 316",
+    "ENGL 317",
+    "ENGL 324",
+    "ENGL 325",
+    "ENGL 345",
+    "ENGL 437",
+    "ENGL 438",
+    "ENGL 445",
+    "ENGL 446",
+    "FREN 101",
+    "FREN 102",
+    "FREN 201",
+    "FREN 202",
+    "HIST 114",
+    "HIST 115",
+    "SPAN 101",
+    "SPAN 102",
+    "SPAN 201",
+    "SPAN 202"
+  ],
+  "sections": [
+    {
+      "heading": "General Education and Institutional Requirements for the Bachelor of Arts and Bachelor of Science Degrees*",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Special BA and BS Degree Requirements All English majors must: Pass the Bowie State University English Proficiency Examination immediately after completing ENGL 102, Argument and Research. Transfer students should take the English Proficiency Examination the first semester of matriculation. Effective Fall 2017, the English Proficiency Examination will no longer be a graduation requirement for students with the admit term of 2017. Take the Senior Comprehensive Examination. Present an original research-based paper, creative work, or investigative report at the Senior Symposium. English Composition (6 semester hours—two courses in English composition) ENGL 101 - Expository Writing 3 Credits ENGL 102 - Argument and Research 3 Credits Arts and Humanities (6 semester hours—one course in each of two disciplines) ____ ___ Arts and Humanities Elective 6 Credits Natural Sciences (7-8 semester hours—two science course, at least one of which shall be a laboratory ____ ___ Natural Sciences Electives 7/8 Credits Mathematics (3 semester hours—one course in mathematics at or above the college level) MATH ___ Mathematics Elective 3 Credits Social Sciences (6 semester hours—one course in each of two disciplines in social and behavioral sciences) HIST 114 - African American History to 1865 3 Credits or HIST 115 - African American History Since 1865 3 Credits ____ ___ Social Sciences Elective 3 Credits Technology (3 semester hours—one course in technology) ____ ___ Technology Elective 3 Credits Free General Education Electives (9 semester hours—chosen from any category within the General Education Course List) ____ ___ General Education Electives 9 Credits Institutional Requirements Freshman (6 semester hours) Health and Wellness ____ ____ Health and Wellness Elective 3 Credits Freshman Seminar/Information Literacy FRSE 101 - Freshman Seminar 3 Credits"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Special BA and BS Degree Requirements",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements for the Bachelor of Arts and Bachelor of Science Degrees*"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "All English majors must:"
+      ],
+      "items": [
+        {
+          "type": "note",
+          "text": "Pass the Bowie State University English Proficiency Examination immediately after completing ENGL 102, Argument and Research. Transfer students should take the English Proficiency Examination the first semester of matriculation. Effective Fall 2017, the English Proficiency Examination will no longer be a graduation requirement for students with the admit term of 2017."
+        },
+        {
+          "type": "note",
+          "text": "Take the Senior Comprehensive Examination."
+        },
+        {
+          "type": "note",
+          "text": "Present an original research-based paper, creative work, or investigative report at the Senior Symposium."
+        }
+      ]
+    },
+    {
+      "heading": "English Composition (6 semester hours—two courses in English composition)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements for the Bachelor of Arts and Bachelor of Science Degrees*"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "43673"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "43674"
+        }
+      ]
+    },
+    {
+      "heading": "Arts and Humanities (6 semester hours—one course in each of two disciplines)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements for the Bachelor of Arts and Bachelor of Science Degrees*"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ___ Arts and Humanities Elective 6 Credits",
+          "credits": "6"
+        }
+      ]
+    },
+    {
+      "heading": "Natural Sciences (7-8 semester hours—two science course, at least one of which shall be a laboratory",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements for the Bachelor of Arts and Bachelor of Science Degrees*"
+      ],
+      "credits": "7-8",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ___ Natural Sciences Electives 7/8 Credits",
+          "credits": "7/8"
+        }
+      ]
+    },
+    {
+      "heading": "Mathematics (3 semester hours—one course in mathematics at or above the college level)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements for the Bachelor of Arts and Bachelor of Science Degrees*"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "MATH ___ Mathematics Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Social Sciences (6 semester hours—one course in each of two disciplines in social and behavioral sciences)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements for the Bachelor of Arts and Bachelor of Science Degrees*"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "43811"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "43812"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Social Sciences Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Technology (3 semester hours—one course in technology)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements for the Bachelor of Arts and Bachelor of Science Degrees*"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ___ Technology Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Free General Education Electives (9 semester hours—chosen from any category within the General Education Course List)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements for the Bachelor of Arts and Bachelor of Science Degrees*"
+      ],
+      "credits": "9",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ___ General Education Electives 9 Credits",
+          "credits": "9"
+        }
+      ]
+    },
+    {
+      "heading": "Institutional Requirements Freshman (6 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements for the Bachelor of Arts and Bachelor of Science Degrees*"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [
+        "Health and Wellness"
+      ],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ____ Health and Wellness Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Freshman Seminar/Information Literacy",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements for the Bachelor of Arts and Bachelor of Science Degrees*"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "FRSE 101 - Freshman Seminar 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Language Requirements For the B.A. Degree* (12 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "12",
+      "sample_plan": false,
+      "notes": [
+        "Note: *The language requirement is for BA majors only. Students must pursue 12 hours in either French or Spanish"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "FREN 101",
+          "title": "First-Year French I",
+          "credits": "3",
+          "coid": "43745"
+        },
+        {
+          "type": "course",
+          "code": "FREN 102",
+          "title": "First-Year French II",
+          "credits": "3",
+          "coid": "43746"
+        },
+        {
+          "type": "course",
+          "code": "FREN 201",
+          "title": "Second -Year French I",
+          "credits": "3",
+          "coid": "43747"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "FREN 202",
+              "title": "Second-Year French II",
+              "credits": "3",
+              "coid": "43748"
+            },
+            {
+              "type": "course",
+              "code": "SPAN 101",
+              "title": "First-Year Spanish I",
+              "credits": "3",
+              "coid": "44458"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "SPAN 102",
+          "title": "First-Year Spanish II",
+          "credits": "3",
+          "coid": "44459"
+        },
+        {
+          "type": "course",
+          "code": "SPAN 201",
+          "title": "Second-Year Spanish I",
+          "credits": "3",
+          "coid": "44460"
+        },
+        {
+          "type": "course",
+          "code": "SPAN 202",
+          "title": "Second-Year Spanish II",
+          "credits": "3",
+          "coid": "44461"
+        },
+        {
+          "type": "note",
+          "text": "Students are encouraged to take SUMMER courses and attend MINI-SEMESTER in order to have a manageable semester load and still graduate in four years. Note: The Department reserves the right to specify suitable general education courses for its majors, in keeping with COMAR."
+        }
+      ]
+    },
+    {
+      "heading": "Core Requirements: 48 Semester Hours",
+      "level": 2,
+      "path": [],
+      "credits": "48",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 236",
+          "title": "Introduction to Literature",
+          "credits": "3",
+          "coid": "43679"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 301",
+          "title": "British Literature I",
+          "credits": "3",
+          "coid": "43689"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 302",
+          "title": "British Literature II",
+          "credits": "3",
+          "coid": "43690"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 316",
+          "title": "American Literature I",
+          "credits": "3",
+          "coid": "43692"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 317",
+          "title": "American Literature II",
+          "credits": "3",
+          "coid": "43693"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 324",
+          "title": "African American Literature I to 1926",
+          "credits": "3",
+          "coid": "43696"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 325",
+          "title": "African American Literature II, 1926 to the Present",
+          "credits": "3",
+          "coid": "43697"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 437",
+          "title": "History of Literary Criticism and Theory",
+          "credits": "3",
+          "coid": "43730"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 438",
+          "title": "Seminar for Majors and Minors",
+          "credits": "3",
+          "coid": "43731"
+        },
+        {
+          "type": "note",
+          "text": "One Linguistics course chosen from"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 210",
+          "title": "Introduction to English Grammar",
+          "credits": "3",
+          "coid": "43675"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 345",
+          "title": "Introduction to General Linguistics I",
+          "credits": "3",
+          "coid": "43705"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 445",
+          "title": "Advanced Grammar",
+          "credits": "3",
+          "coid": "43732"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 446",
+          "title": "History of the English Language",
+          "credits": "3",
+          "coid": "43733"
+        }
+      ]
+    },
+    {
+      "heading": "SPECIALIZATION REQUIREMENTS FOR ALL B.A. TRACKS",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "SPECIALIZATION REQUIREMENTS FOR ALL B.A. TRACKS",
+        "An additional 18 credit hours of English Department electives must be chosen by the student in close consultation with the student’s advisor; these credit hours will constitute courses in the area of specialization (Africana Literature, Creative Writing, or Language and Literature). All B.A. majors must also take 12 credit hours in a World Language.",
+        "All Students are required to have at least 32 hours of their classes at the 300-400 level.",
+        "An additional 15 credit hours of free electives are required in addition to the Gen Ed and Institutional credit requirements (46-47) and English B.A. credit requirement (60 credits). While most of these additional courses will be chosen from among the courses in their area of specialization, students are directed to consult with their advisors to ascertain the best courses for their plan."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Sample Four-Year Plan",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Sample Four-Year Plan"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Four-Year Plan",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "43759"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "43673"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "43811"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "43812"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "MATH 125",
+          "title": "College Algebra",
+          "credits": "3",
+          "coid": "43865"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 101",
+          "title": "Biological Science",
+          "credits": "4",
+          "coid": "43401"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Four-Year Plan",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Four-Year Plan",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "43805"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "43674"
+        },
+        {
+          "type": "course",
+          "code": "COSC 110",
+          "title": "Computer Literacy/Application",
+          "credits": "3",
+          "coid": "43528"
+        },
+        {
+          "type": "course",
+          "code": "ANTH 102",
+          "title": "Introduction to Anthropology",
+          "credits": "3",
+          "coid": "43310"
+        },
+        {
+          "type": "course",
+          "code": "PHSC 101",
+          "title": "Earth Science I",
+          "credits": "4",
+          "coid": "44348"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Four-Year Plan",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Sample Four-Year Plan"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Four-Year Plan",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PHIL 101",
+          "title": "Introduction to Philosophy",
+          "credits": "3",
+          "coid": "44333"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "FREN 101",
+              "title": "First-Year French I",
+              "credits": "3",
+              "coid": "43745"
+            },
+            {
+              "type": "course",
+              "code": "SPAN 101",
+              "title": "First-Year Spanish I",
+              "credits": "3",
+              "coid": "44458"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "ENGL 236",
+          "title": "Introduction to Literature",
+          "credits": "3",
+          "coid": "43679"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 301",
+          "title": "British Literature I",
+          "credits": "3",
+          "coid": "43689"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 316",
+          "title": "American Literature I",
+          "credits": "3",
+          "coid": "43692"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Four-Year Plan",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Four-Year Plan",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "FREN 102",
+              "title": "First-Year French II",
+              "credits": "3",
+              "coid": "43746"
+            },
+            {
+              "type": "course",
+              "code": "SPAN 102",
+              "title": "First-Year Spanish II",
+              "credits": "3",
+              "coid": "44459"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ General Education Electives 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 302",
+          "title": "British Literature II",
+          "credits": "3",
+          "coid": "43690"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 317",
+          "title": "American Literature II",
+          "credits": "3",
+          "coid": "43693"
+        },
+        {
+          "type": "course",
+          "code": "ART 101",
+          "title": "2D Design",
+          "credits": "3",
+          "coid": "43317"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Four-Year Plan",
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Sample Four-Year Plan"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Four-Year Plan",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 324",
+          "title": "African American Literature I to 1926",
+          "credits": "3",
+          "coid": "43696"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "FREN 201",
+              "title": "Second -Year French I",
+              "credits": "3",
+              "coid": "43747"
+            },
+            {
+              "type": "course",
+              "code": "SPAN 201",
+              "title": "Second-Year Spanish I",
+              "credits": "3",
+              "coid": "44460"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "ENGL 210",
+          "title": "Introduction to English Grammar",
+          "credits": "3",
+          "coid": "43675"
+        },
+        {
+          "type": "placeholder",
+          "text": "ENGL ___ World Literatures 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "GEN ED ___ General Education Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Four-Year Plan",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Four-Year Plan",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 360",
+          "title": "Creative Writing III: Non-Fiction",
+          "credits": "3",
+          "coid": "43711"
+        },
+        {
+          "type": "placeholder",
+          "text": "ENGL ___ English Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "ENGL ___ English Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "GEN ED ___ General Education Elective 6 Credits",
+          "credits": "6"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "FREN 202",
+              "title": "Second-Year French II",
+              "credits": "3",
+              "coid": "43748"
+            },
+            {
+              "type": "course",
+              "code": "SPAN 202",
+              "title": "Second-Year Spanish II",
+              "credits": "3",
+              "coid": "44461"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "ENGL 325",
+          "title": "African American Literature II, 1926 to the Present",
+          "credits": "3",
+          "coid": "43697"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Four-Year Plan",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Sample Four-Year Plan"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Four-Year Plan",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 437",
+          "title": "History of Literary Criticism and Theory",
+          "credits": "3",
+          "coid": "43730"
+        },
+        {
+          "type": "placeholder",
+          "text": "ENGL ___ English Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "ENGL ___ English Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "ENGL ___ English Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Free ____ Free Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Four-Year Plan",
+        "Senior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Four-Year Plan",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 438",
+          "title": "Seminar for Majors and Minors",
+          "credits": "3",
+          "coid": "43731"
+        },
+        {
+          "type": "placeholder",
+          "text": "Free ___ Free Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Free ___ Free Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Free ___ Free Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Free ___ Free Elective 6 Credits",
+          "credits": "6"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Four-Year Plan",
+        "Senior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

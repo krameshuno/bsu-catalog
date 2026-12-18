@@ -1,0 +1,847 @@
+{
+  "catalog_year": "2022-2023",
+  "catoid": 17,
+  "updated": "2026-12-18T21:18:53Z",
+  "programs": [
+    {
+      "title": "Africana Studies",
+      "degree": null,
+      "poid": 1582,
+      "file": "2022-2023/africana-studies.json",
+      "courses": 13,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1582&returnto=1266"
+    },
+    {
+      "title": "Bioinformatics, BS",
+      "degree": "BS",
+      "poid": 1596,
+      "file": "2022-2023/bioinformatics-bs.json",
+      "courses": 48,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1596&returnto=1266"
+    },
+    {
+      "title": "Biology, BS",
+      "degree": "BS",
+      "poid": 1595,
+      "file": "2022-2023/biology-bs.json",
+      "courses": 54,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1595&returnto=1266"
+    },
+    {
+      "title": "Biology Minor",
+      "degree": null,
+      "poid": 1646,
+      "file": "2022-2023/biology-minor.json",
+      "courses": 20,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1646&returnto=1266"
+    },
+    {
+      "title": "Biotechnology Minor",
+      "degree": null,
+      "poid": 1641,
+      "file": "2022-2023/biotechnology-minor.json",
+      "courses": 4,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1641&returnto=1266"
+    },
+    {
+      "title": "Business Administration - Accounting Concentration, BS",
+      "degree": "BS",
+      "poid": 1598,
+      "file": "2022-2023/business-administration-accounting-concentration-bs.json",
+      "courses": 78,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1598&returnto=1266"
+    },
+    {
+      "title": "Business Administration - Banking and Finance Concentration, BS",
+      "degree": "BS",
+      "poid": 1599,
+      "file": "2022-2023/business-administration-banking-and-finance-concentration-bs.json",
+      "courses": 77,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1599&returnto=1266"
+    },
+    {
+      "title": "Business Administration - Business Information Systems Concentration, BS",
+      "degree": "BS",
+      "poid": 1601,
+      "file": "2022-2023/business-administration-business-information-systems-concentration-bs.json",
+      "courses": 78,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1601&returnto=1266"
+    },
+    {
+      "title": "Business Administration - Data Analytics for Decision Making, BS",
+      "degree": "BS",
+      "poid": 1645,
+      "file": "2022-2023/business-administration-data-analytics-for-decision-making-bs.json",
+      "courses": 7,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1645&returnto=1266"
+    },
+    {
+      "title": "Business Administration - Economics Concentration, BS",
+      "degree": "BS",
+      "poid": 1600,
+      "file": "2022-2023/business-administration-economics-concentration-bs.json",
+      "courses": 88,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1600&returnto=1266"
+    },
+    {
+      "title": "Business Administration - General Business Concentration, BS",
+      "degree": "BS",
+      "poid": 1602,
+      "file": "2022-2023/business-administration-general-business-concentration-bs.json",
+      "courses": 68,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1602&returnto=1266"
+    },
+    {
+      "title": "Business Administration - Management Concentration, BS",
+      "degree": "BS",
+      "poid": 1604,
+      "file": "2022-2023/business-administration-management-concentration-bs.json",
+      "courses": 82,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1604&returnto=1266"
+    },
+    {
+      "title": "Business Administration - Management Concentration, Entrepreneurship & Small Business Track, BS",
+      "degree": "BS",
+      "poid": 1636,
+      "file": "2022-2023/business-administration-management-concentration-entrepreneurship-small-business-track-bs.json",
+      "courses": 74,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1636&returnto=1266"
+    },
+    {
+      "title": "Business Administration - Management Concentration, Industrial Relations Track, BS",
+      "degree": "BS",
+      "poid": 1605,
+      "file": "2022-2023/business-administration-management-concentration-industrial-relations-track-bs.json",
+      "courses": 80,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1605&returnto=1266"
+    },
+    {
+      "title": "Business Administration - Marketing Concentration, BS",
+      "degree": "BS",
+      "poid": 1627,
+      "file": "2022-2023/business-administration-marketing-concentration-bs.json",
+      "courses": 72,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1627&returnto=1266"
+    },
+    {
+      "title": "Business Administration Minor",
+      "degree": null,
+      "poid": 1603,
+      "file": "2022-2023/business-administration-minor.json",
+      "courses": 6,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1603&returnto=1266"
+    },
+    {
+      "title": "Business Administration - Small Business Entrepreneurship Concentration",
+      "degree": null,
+      "poid": 1637,
+      "file": "2022-2023/business-administration-small-business-entrepreneurship-concentration.json",
+      "courses": 76,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1637&returnto=1266"
+    },
+    {
+      "title": "CAAS Minor",
+      "degree": null,
+      "poid": 1616,
+      "file": "2022-2023/caas-minor.json",
+      "courses": 12,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1616&returnto=1266"
+    },
+    {
+      "title": "Chemistry Minor",
+      "degree": null,
+      "poid": 1647,
+      "file": "2022-2023/chemistry-minor.json",
+      "courses": 14,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1647&returnto=1266"
+    },
+    {
+      "title": "Chemistry",
+      "degree": null,
+      "poid": 1642,
+      "file": "2022-2023/chemistry.json",
+      "courses": 41,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1642&returnto=1266"
+    },
+    {
+      "title": "Child and Adolescent Studies, BA/BS",
+      "degree": "BA/BS",
+      "poid": 1610,
+      "file": "2022-2023/child-and-adolescent-studies-ba-bs.json",
+      "courses": 35,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1610&returnto=1266"
+    },
+    {
+      "title": "Communications - Broadcast Journalism Concentration, BA/BS",
+      "degree": "BA/BS",
+      "poid": 1552,
+      "file": "2022-2023/communications-broadcast-journalism-concentration-ba-bs.json",
+      "courses": 15,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1552&returnto=1266"
+    },
+    {
+      "title": "Communications - Emerging Media Concentration, BA/BS",
+      "degree": "BA/BS",
+      "poid": 1553,
+      "file": "2022-2023/communications-emerging-media-concentration-ba-bs.json",
+      "courses": 15,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1553&returnto=1266"
+    },
+    {
+      "title": "Communications - Print Journalism Concentration, BA/BS",
+      "degree": "BA/BS",
+      "poid": 1554,
+      "file": "2022-2023/communications-print-journalism-concentration-ba-bs.json",
+      "courses": 15,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1554&returnto=1266"
+    },
+    {
+      "title": "Communications - Strategic Public Relations, BA/BS",
+      "degree": "BA/BS",
+      "poid": 1555,
+      "file": "2022-2023/communications-strategic-public-relations-ba-bs.json",
+      "courses": 15,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1555&returnto=1266"
+    },
+    {
+      "title": "Computer Science, BS",
+      "degree": "BS",
+      "poid": 1556,
+      "file": "2022-2023/computer-science-bs.json",
+      "courses": 60,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1556&returnto=1266"
+    },
+    {
+      "title": "Computer Science - Cybersecurity Focus",
+      "degree": null,
+      "poid": 1649,
+      "file": "2022-2023/computer-science-cybersecurity-focus.json",
+      "courses": 6,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1649&returnto=1266"
+    },
+    {
+      "title": "Computer Science Minor",
+      "degree": null,
+      "poid": 1558,
+      "file": "2022-2023/computer-science-minor.json",
+      "courses": 0,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1558&returnto=1266"
+    },
+    {
+      "title": "Computer Technology, BS",
+      "degree": "BS",
+      "poid": 1557,
+      "file": "2022-2023/computer-technology-bs.json",
+      "courses": 46,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1557&returnto=1266"
+    },
+    {
+      "title": "Computer Technology Minor",
+      "degree": null,
+      "poid": 1624,
+      "file": "2022-2023/computer-technology-minor.json",
+      "courses": 0,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1624&returnto=1266"
+    },
+    {
+      "title": "Creative Writing Minor",
+      "degree": null,
+      "poid": 1563,
+      "file": "2022-2023/creative-writing-minor.json",
+      "courses": 11,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1563&returnto=1266"
+    },
+    {
+      "title": "Criminal Justice Major, BA/BS",
+      "degree": "BA/BS",
+      "poid": 1632,
+      "file": "2022-2023/criminal-justice-major-ba-bs.json",
+      "courses": 76,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1632&returnto=1266"
+    },
+    {
+      "title": "Criminal Justice Minor",
+      "degree": null,
+      "poid": 1615,
+      "file": "2022-2023/criminal-justice-minor.json",
+      "courses": 4,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1615&returnto=1266"
+    },
+    {
+      "title": "Cyber Operations Engineering, BS",
+      "degree": "BS",
+      "poid": 1744,
+      "file": "2022-2023/cyber-operations-engineering-bs.json",
+      "courses": 42,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1744&returnto=1266"
+    },
+    {
+      "title": "Dance Minor",
+      "degree": null,
+      "poid": 1575,
+      "file": "2022-2023/dance-minor.json",
+      "courses": 9,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1575&returnto=1266"
+    },
+    {
+      "title": "Data Science, BS",
+      "degree": "BS",
+      "poid": 1743,
+      "file": "2022-2023/data-science-bs.json",
+      "courses": 39,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1743&returnto=1266"
+    },
+    {
+      "title": "Early Childhood/Special Education, BS",
+      "degree": "BS",
+      "poid": 1607,
+      "file": "2022-2023/early-childhood-special-education-bs.json",
+      "courses": 52,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1607&returnto=1266"
+    },
+    {
+      "title": "Economics Minor",
+      "degree": null,
+      "poid": 1597,
+      "file": "2022-2023/economics-minor.json",
+      "courses": 0,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1597&returnto=1266"
+    },
+    {
+      "title": "Elementary Education, BS",
+      "degree": "BS",
+      "poid": 1606,
+      "file": "2022-2023/elementary-education-bs.json",
+      "courses": 45,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1606&returnto=1266"
+    },
+    {
+      "title": "English - Africana Literature Concentration, BA",
+      "degree": "BA",
+      "poid": 1559,
+      "file": "2022-2023/english-africana-literature-concentration-ba.json",
+      "courses": 25,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1559&returnto=1266"
+    },
+    {
+      "title": "English - Creative Writing Concentration, BA",
+      "degree": "BA",
+      "poid": 1560,
+      "file": "2022-2023/english-creative-writing-concentration-ba.json",
+      "courses": 25,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1560&returnto=1266"
+    },
+    {
+      "title": "English - Language and Literature Concentration, BA",
+      "degree": "BA",
+      "poid": 1561,
+      "file": "2022-2023/english-language-and-literature-concentration-ba.json",
+      "courses": 25,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1561&returnto=1266"
+    },
+    {
+      "title": "English - Teacher Education Concentration, BS",
+      "degree": "BS",
+      "poid": 1562,
+      "file": "2022-2023/english-teacher-education-concentration-bs.json",
+      "courses": 21,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1562&returnto=1266"
+    },
+    {
+      "title": "Entrepreneurship Certificate",
+      "degree": null,
+      "poid": 1749,
+      "file": "2022-2023/entrepreneurship-certificate.json",
+      "courses": 8,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1749&returnto=1266"
+    },
+    {
+      "title": "Fine Arts - Art Track Descriptions",
+      "degree": null,
+      "poid": 1648,
+      "file": "2022-2023/fine-arts-art-track-descriptions.json",
+      "courses": 0,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1648&returnto=1266"
+    },
+    {
+      "title": "Fine Arts - Music Concentration",
+      "degree": null,
+      "poid": 1573,
+      "file": "2022-2023/fine-arts-music-concentration.json",
+      "courses": 26,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1573&returnto=1266"
+    },
+    {
+      "title": "Fine Arts - Music Technology Concentration, BA",
+      "degree": "BA",
+      "poid": 1626,
+      "file": "2022-2023/fine-arts-music-technology-concentration-ba.json",
+      "courses": 28,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1626&returnto=1266"
+    },
+    {
+      "title": "Fine Arts - Studio Arts Concentration, BA",
+      "degree": "BA",
+      "poid": 1569,
+      "file": "2022-2023/fine-arts-studio-arts-concentration-ba.json",
+      "courses": 51,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1569&returnto=1266"
+    },
+    {
+      "title": "French Language Minor",
+      "degree": null,
+      "poid": 1566,
+      "file": "2022-2023/french-language-minor.json",
+      "courses": 9,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1566&returnto=1266"
+    },
+    {
+      "title": "General Education and Institutional Requirements",
+      "degree": null,
+      "poid": 1551,
+      "file": "2022-2023/general-education-and-institutional-requirements.json",
+      "courses": 78,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1551&returnto=1266"
+    },
+    {
+      "title": "Geography Minor",
+      "degree": null,
+      "poid": 1587,
+      "file": "2022-2023/geography-minor.json",
+      "courses": 6,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1587&returnto=1266"
+    },
+    {
+      "title": "Government Minor",
+      "degree": null,
+      "poid": 1585,
+      "file": "2022-2023/government-minor.json",
+      "courses": 5,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1585&returnto=1266"
+    },
+    {
+      "title": "Hip-Hop Studies & Visual Culture Minor (HHVC) -VCDMA",
+      "degree": null,
+      "poid": 1639,
+      "file": "2022-2023/hip-hop-studies-visual-culture-minor-hhvc-vcdma.json",
+      "courses": 16,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1639&returnto=1266"
+    },
+    {
+      "title": "Hispanic Culture Minor",
+      "degree": null,
+      "poid": 1568,
+      "file": "2022-2023/hispanic-culture-minor.json",
+      "courses": 2,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1568&returnto=1266"
+    },
+    {
+      "title": "Historical Management Minor",
+      "degree": null,
+      "poid": 1581,
+      "file": "2022-2023/historical-management-minor.json",
+      "courses": 16,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1581&returnto=1266"
+    },
+    {
+      "title": "History and Government - General History Concentration, BA/BS",
+      "degree": "BA/BS",
+      "poid": 1579,
+      "file": "2022-2023/history-and-government-general-history-concentration-ba-bs.json",
+      "courses": 45,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1579&returnto=1266"
+    },
+    {
+      "title": "History and Government - Government Concentration, BA/BS",
+      "degree": "BA/BS",
+      "poid": 1584,
+      "file": "2022-2023/history-and-government-government-concentration-ba-bs.json",
+      "courses": 57,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1584&returnto=1266"
+    },
+    {
+      "title": "History and Government - History (Social Studies) Education Track, BS",
+      "degree": "BS",
+      "poid": 1583,
+      "file": "2022-2023/history-and-government-history-social-studies-education-track-bs.json",
+      "courses": 29,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1583&returnto=1266"
+    },
+    {
+      "title": "History Minor",
+      "degree": null,
+      "poid": 1580,
+      "file": "2022-2023/history-minor.json",
+      "courses": 6,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1580&returnto=1266"
+    },
+    {
+      "title": "International Studies Minor",
+      "degree": null,
+      "poid": 1586,
+      "file": "2022-2023/international-studies-minor.json",
+      "courses": 5,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1586&returnto=1266"
+    },
+    {
+      "title": "Language, Literature, and Cultural Studies Minor",
+      "degree": null,
+      "poid": 1564,
+      "file": "2022-2023/language-literature-and-cultural-studies-minor.json",
+      "courses": 9,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1564&returnto=1266"
+    },
+    {
+      "title": "Literature of the African Diaspora Minor",
+      "degree": null,
+      "poid": 1565,
+      "file": "2022-2023/literature-of-the-african-diaspora-minor.json",
+      "courses": 4,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1565&returnto=1266"
+    },
+    {
+      "title": "Mathematics - Applied and Computational Mathematics Concentration, BS",
+      "degree": "BS",
+      "poid": 1592,
+      "file": "2022-2023/mathematics-applied-and-computational-mathematics-concentration-bs.json",
+      "courses": 51,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1592&returnto=1266"
+    },
+    {
+      "title": "Mathematics - Mathematics Education Concentration, BS",
+      "degree": "BS",
+      "poid": 1591,
+      "file": "2022-2023/mathematics-mathematics-education-concentration-bs.json",
+      "courses": 35,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1591&returnto=1266"
+    },
+    {
+      "title": "Mathematics Minor",
+      "degree": null,
+      "poid": 1594,
+      "file": "2022-2023/mathematics-minor.json",
+      "courses": 11,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1594&returnto=1266"
+    },
+    {
+      "title": "Mathematics - Pure Mathematics Concentration, BS",
+      "degree": "BS",
+      "poid": 1548,
+      "file": "2022-2023/mathematics-pure-mathematics-concentration-bs.json",
+      "courses": 47,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1548&returnto=1266"
+    },
+    {
+      "title": "Military Science",
+      "degree": null,
+      "poid": 1550,
+      "file": "2022-2023/military-science.json",
+      "courses": 16,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1550&returnto=1266"
+    },
+    {
+      "title": "Museum Studies and Visual Culture Minor",
+      "degree": null,
+      "poid": 1571,
+      "file": "2022-2023/museum-studies-and-visual-culture-minor.json",
+      "courses": 9,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1571&returnto=1266"
+    },
+    {
+      "title": "Music Minor",
+      "degree": null,
+      "poid": 1574,
+      "file": "2022-2023/music-minor.json",
+      "courses": 11,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1574&returnto=1266"
+    },
+    {
+      "title": "Music Technology Minor",
+      "degree": null,
+      "poid": 1634,
+      "file": "2022-2023/music-technology-minor.json",
+      "courses": 11,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1634&returnto=1266"
+    },
+    {
+      "title": "Nursing - Traditional Nursing Program Option",
+      "degree": null,
+      "poid": 1617,
+      "file": "2022-2023/nursing-traditional-nursing-program-option.json",
+      "courses": 44,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1617&returnto=1266"
+    },
+    {
+      "title": "Philosophy Minor",
+      "degree": null,
+      "poid": 1588,
+      "file": "2022-2023/philosophy-minor.json",
+      "courses": 2,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1588&returnto=1266"
+    },
+    {
+      "title": "Philosophy, Politics, and Economics, BA/BS",
+      "degree": "BA/BS",
+      "poid": 1678,
+      "file": "2022-2023/philosophy-politics-and-economics-ba-bs.json",
+      "courses": 39,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1678&returnto=1266"
+    },
+    {
+      "title": "Pre-Law Minor",
+      "degree": null,
+      "poid": 1590,
+      "file": "2022-2023/pre-law-minor.json",
+      "courses": 6,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1590&returnto=1266"
+    },
+    {
+      "title": "Psychology, BA",
+      "degree": "BA",
+      "poid": 1620,
+      "file": "2022-2023/psychology-ba.json",
+      "courses": 36,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1620&returnto=1266"
+    },
+    {
+      "title": "Psychology, BS",
+      "degree": "BS",
+      "poid": 1635,
+      "file": "2022-2023/psychology-bs.json",
+      "courses": 29,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1635&returnto=1266"
+    },
+    {
+      "title": "Psychology Minor",
+      "degree": null,
+      "poid": 1621,
+      "file": "2022-2023/psychology-minor.json",
+      "courses": 1,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1621&returnto=1266"
+    },
+    {
+      "title": "Psychology Tutoring and Mentoring Track",
+      "degree": null,
+      "poid": 1644,
+      "file": "2022-2023/psychology-tutoring-and-mentoring-track.json",
+      "courses": 5,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1644&returnto=1266"
+    },
+    {
+      "title": "Public Policy Minor",
+      "degree": null,
+      "poid": 1633,
+      "file": "2022-2023/public-policy-minor.json",
+      "courses": 6,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1633&returnto=1266"
+    },
+    {
+      "title": "Science Education",
+      "degree": null,
+      "poid": 1643,
+      "file": "2022-2023/science-education.json",
+      "courses": 39,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1643&returnto=1266"
+    },
+    {
+      "title": "Secondary Education, BS",
+      "degree": "BS",
+      "poid": 1608,
+      "file": "2022-2023/secondary-education-bs.json",
+      "courses": 15,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1608&returnto=1266"
+    },
+    {
+      "title": "Social Work (Option 1: Spanish), BS",
+      "degree": "BS",
+      "poid": 1622,
+      "file": "2022-2023/social-work-option-1-spanish-bs.json",
+      "courses": 49,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1622&returnto=1266"
+    },
+    {
+      "title": "Social Work (Option 2: Sign Language), BS",
+      "degree": "BS",
+      "poid": 1623,
+      "file": "2022-2023/social-work-option-2-sign-language-bs.json",
+      "courses": 48,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1623&returnto=1266"
+    },
+    {
+      "title": "Sociology, BA/BS",
+      "degree": "BA/BS",
+      "poid": 1611,
+      "file": "2022-2023/sociology-ba-bs.json",
+      "courses": 23,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1611&returnto=1266"
+    },
+    {
+      "title": "Sociology Minor",
+      "degree": null,
+      "poid": 1614,
+      "file": "2022-2023/sociology-minor.json",
+      "courses": 3,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1614&returnto=1266"
+    },
+    {
+      "title": "Software Engineering, BS",
+      "degree": "BS",
+      "poid": 1742,
+      "file": "2022-2023/software-engineering-bs.json",
+      "courses": 40,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1742&returnto=1266"
+    },
+    {
+      "title": "Spanish Language Minor",
+      "degree": null,
+      "poid": 1567,
+      "file": "2022-2023/spanish-language-minor.json",
+      "courses": 8,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1567&returnto=1266"
+    },
+    {
+      "title": "Sports Management, BS",
+      "degree": "BS",
+      "poid": 1609,
+      "file": "2022-2023/sports-management-bs.json",
+      "courses": 13,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1609&returnto=1266"
+    },
+    {
+      "title": "Statistics Minor",
+      "degree": null,
+      "poid": 1677,
+      "file": "2022-2023/statistics-minor.json",
+      "courses": 10,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1677&returnto=1266"
+    },
+    {
+      "title": "Technology - Criminal Justice/Law Enforcement Concentration, BA/BS",
+      "degree": "BA/BS",
+      "poid": 1613,
+      "file": "2022-2023/technology-criminal-justice-law-enforcement-concentration-ba-bs.json",
+      "courses": 29,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1613&returnto=1266"
+    },
+    {
+      "title": "The “2 + 2” Computer Technology Program",
+      "degree": null,
+      "poid": 1625,
+      "file": "2022-2023/the-2-2-computer-technology-program.json",
+      "courses": 0,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1625&returnto=1266"
+    },
+    {
+      "title": "Theatre Arts - Acting & Directing Track, BS",
+      "degree": "BS",
+      "poid": 1578,
+      "file": "2022-2023/theatre-arts-acting-directing-track-bs.json",
+      "courses": 51,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1578&returnto=1266"
+    },
+    {
+      "title": "Theatre Arts - Dance Movement Studies Track, BS",
+      "degree": "BS",
+      "poid": 1638,
+      "file": "2022-2023/theatre-arts-dance-movement-studies-track-bs.json",
+      "courses": 50,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1638&returnto=1266"
+    },
+    {
+      "title": "Theatre Minor",
+      "degree": null,
+      "poid": 1576,
+      "file": "2022-2023/theatre-minor.json",
+      "courses": 8,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1576&returnto=1266"
+    },
+    {
+      "title": "University Honors Program",
+      "degree": null,
+      "poid": 1549,
+      "file": "2022-2023/university-honors-program.json",
+      "courses": 11,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1549&returnto=1266"
+    },
+    {
+      "title": "Upper Division Certificate in Cloud Application Solutions",
+      "degree": null,
+      "poid": 1747,
+      "file": "2022-2023/upper-division-certificate-in-cloud-application-solutions.json",
+      "courses": 7,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1747&returnto=1266"
+    },
+    {
+      "title": "Upper Division Certificate in Cybersecurity",
+      "degree": null,
+      "poid": 1748,
+      "file": "2022-2023/upper-division-certificate-in-cybersecurity.json",
+      "courses": 6,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1748&returnto=1266"
+    },
+    {
+      "title": "Upper Division Certificate in Data Analytics",
+      "degree": null,
+      "poid": 1675,
+      "file": "2022-2023/upper-division-certificate-in-data-analytics.json",
+      "courses": 6,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1675&returnto=1266"
+    },
+    {
+      "title": "VCDMA Minor",
+      "degree": null,
+      "poid": 1570,
+      "file": "2022-2023/vcdma-minor.json",
+      "courses": 0,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1570&returnto=1266"
+    },
+    {
+      "title": "Visual Communication, Digital and Media Arts (VCDMA) Advertising Design Concentration, BS",
+      "degree": "BS",
+      "poid": 1628,
+      "file": "2022-2023/visual-communication-digital-and-media-arts-vcdma-advertising-design-concentration-bs.json",
+      "courses": 50,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1628&returnto=1266"
+    },
+    {
+      "title": "Visual Communication, Digital and Media Arts (VCDMA) Animation & Motion Graphics Concentration (ANMG), BS",
+      "degree": "BS",
+      "poid": 1629,
+      "file": "2022-2023/visual-communication-digital-and-media-arts-vcdma-animation-motion-graphics-concentration-anmg-bs.json",
+      "courses": 50,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1629&returnto=1266"
+    },
+    {
+      "title": "Visual Communication, Digital and Media Arts (VCDMA) Digital Cinema & Time-Based Media Concentration (DCTM), BS",
+      "degree": "BS",
+      "poid": 1630,
+      "file": "2022-2023/visual-communication-digital-and-media-arts-vcdma-digital-cinema-time-based-media-concentration-dctm.json",
+      "courses": 50,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1630&returnto=1266"
+    },
+    {
+      "title": "Visual Communication, Digital and Media Arts (VCDMA)- Digital Media Arts Concentration, BS (DMA)",
+      "degree": null,
+      "poid": 1572,
+      "file": "2022-2023/visual-communication-digital-and-media-arts-vcdma-digital-media-arts-concentration-bs-dma.json",
+      "courses": 50,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1572&returnto=1266"
+    },
+    {
+      "title": "Visual Communication, Digital and Media Arts (VCDMA) Fashion Design Concentration (FASH), BS",
+      "degree": "BS",
+      "poid": 1631,
+      "file": "2022-2023/visual-communication-digital-and-media-arts-vcdma-fashion-design-concentration-fash-bs.json",
+      "courses": 50,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1631&returnto=1266"
+    },
+    {
+      "title": "Women’s Studies Minor",
+      "degree": null,
+      "poid": 1589,
+      "file": "2022-2023/women-s-studies-minor.json",
+      "courses": 14,
+      "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1589&returnto=1266"
+    }
+  ]
+}

@@ -1,0 +1,1215 @@
+{
+  "title": "Fine Arts - Music Concentration",
+  "degree": null,
+  "catalog_year": "2024-2025",
+  "catoid": 28,
+  "poid": 3169,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=28&poid=3169&returnto=2041",
+  "scraped_at": "2026-12-18T21:05:27Z",
+  "parser_version": 1,
+  "total_credits": 120,
+  "description": [
+    "2. To provide multi-cultural experiences that will facilitate effective interaction in diverse environments, and",
+    "3. To provide experiences in the latest technology in Music.",
+    "Piano Requirements: Three contrasting pieces, five scales, Sight-reading, and Arpeggios, as well as demonstrated knowledge of history and literature of the compositions",
+    "Vocal Requirements: Four pieces in contrasting styles and two different languages, as well as know the keys and poetic content of each song",
+    "Instrumental Requirements: As designated by applied teacher in keeping with the",
+    "requirements of Department of F&PA/Music Concentration"
+  ],
+  "courses": [
+    "COSC 110",
+    "COSC 111",
+    "COSC 112",
+    "COSC 113",
+    "CTEC 111",
+    "ENGL 101",
+    "ENGL 102",
+    "FRSE 101",
+    "HEED 102",
+    "HEED 200",
+    "HIST 114",
+    "HIST 115",
+    "IDIS 210",
+    "MATH 125",
+    "MATH 127",
+    "MATH 133",
+    "MUSA 109",
+    "MUSA 110",
+    "MUSA 209",
+    "MUSA 210",
+    "MUSA 309",
+    "MUSA 310",
+    "MUSA 409",
+    "MUSA 410",
+    "MUSA 412",
+    "MUSC 110",
+    "MUSC 145",
+    "MUSC 146",
+    "MUSC 155",
+    "MUSC 156",
+    "MUSC 157",
+    "MUSC 212",
+    "MUSC 255",
+    "MUSC 256",
+    "MUSC 408"
+  ],
+  "sections": [
+    {
+      "heading": "General Education and Institutional Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "English Composition (6 semester hours) ENGL 101 - Expository Writing 3 Credits ENGL 102 - Argument and Research 3 Credits Art and Humanities (6 semester hours) Arts and Humanities Elective (ART 101) 3 Credits Arts and Humanities Elective (non-art humanities course) 3 Credits Social and Behavioral Sciences (6 semester hours) HIST 114 - African American History to 1865 3 Credits or HIST 115 - African American History Since 1865 3 Credits Social/Behavioral Elective 3 Credits Science (7-8 semester hours; at least one of which shall be a laboratory course) Science Elective 3 Credits Science Elective w/laboratory course 4 Credits Mathematics (3 semester hours) MATH 133 - Finite Mathematics 3 Credits or MATH 125 - College Algebra 3 Credits or MATH 127 - Introduction to Mathematical Ideas 3 Credits - choose one 3 Credits or other approved course above Math 99 Technology (3/4 semester hours) COSC 110 - Computer Literacy/Application 3 Credits or COSC 111 - Fundamentals of Computer Science and Data Concepts 3 Credits or COSC 112 - Computer Science I 4 Credits or COSC 113 - Computer Science II 4 Credits or CTEC 111 - Cybersecurity for All 3 Credits Health and Wellness (3 semester hours) HEED 102 - Life and Health 3 Credits or HEED 200 - Fundamentals of Sex Education 3 Credits or IDIS 210 - Women’s Health Issues 3 Credits Freshman Seminar (3 semester hours) FRSE 101 - Freshman Seminar 3 Credits Substitute course if transferring more than 12 credits Free General Education Electives (9 semester Hours) Selected courses chosen from any category within the General Education Course List (100-200 level). See advisor and refer to catalog for approved courses."
+      ],
+      "items": []
+    },
+    {
+      "heading": "English Composition (6 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "43673"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "43674"
+        }
+      ]
+    },
+    {
+      "heading": "Art and Humanities (6 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "Arts and Humanities Elective (ART 101) 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Arts and Humanities Elective (non-art humanities course) 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Social and Behavioral Sciences (6 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "43811"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "43812"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "Social/Behavioral Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Science (7-8 semester hours; at least one of which shall be a laboratory course)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "7-8",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "Science Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Science Elective w/laboratory course 4 Credits",
+          "credits": "4"
+        }
+      ]
+    },
+    {
+      "heading": "Mathematics (3 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MATH 133",
+              "title": "Finite Mathematics",
+              "credits": "3",
+              "coid": "44937"
+            },
+            {
+              "type": "course",
+              "code": "MATH 125",
+              "title": "College Algebra",
+              "credits": "3",
+              "coid": "43865"
+            },
+            {
+              "type": "course",
+              "code": "MATH 127",
+              "title": "Introduction to Mathematical Ideas",
+              "credits": "3",
+              "coid": "43863"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Technology (3/4 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "3/4",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "COSC 110",
+              "title": "Computer Literacy/Application",
+              "credits": "3",
+              "coid": "43528"
+            },
+            {
+              "type": "course",
+              "code": "COSC 111",
+              "title": "Fundamentals of Computer Science and Data Concepts",
+              "credits": "3",
+              "coid": "43529"
+            },
+            {
+              "type": "course",
+              "code": "COSC 112",
+              "title": "Computer Science I",
+              "credits": "4",
+              "coid": "43530"
+            },
+            {
+              "type": "course",
+              "code": "COSC 113",
+              "title": "Computer Science II",
+              "credits": "4",
+              "coid": "43531"
+            },
+            {
+              "type": "course",
+              "code": "CTEC 111",
+              "title": "Cybersecurity for All",
+              "credits": "3",
+              "coid": "44722"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Health and Wellness (3 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HEED 102",
+              "title": "Life and Health",
+              "credits": "3",
+              "coid": "43805"
+            },
+            {
+              "type": "course",
+              "code": "HEED 200",
+              "title": "Fundamentals of Sex Education",
+              "credits": "3",
+              "coid": "43806"
+            },
+            {
+              "type": "course",
+              "code": "IDIS 210",
+              "title": "Women’s Health Issues",
+              "credits": "3",
+              "coid": "44295"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Freshman Seminar (3 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "43759"
+        },
+        {
+          "type": "placeholder",
+          "text": "Substitute course if transferring more than 12 credits",
+          "credits": "12"
+        }
+      ]
+    },
+    {
+      "heading": "Free General Education Electives (9 semester Hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "9",
+      "sample_plan": false,
+      "notes": [
+        "Selected courses chosen from any category within the General Education Course List (100-200 level). See advisor and refer to catalog for approved courses."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Music Required Courses (28 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "28",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "note",
+          "text": "Students who major in Fine Arts with a concentration in Music are required to take the following courses as part of their core, which cannot be substituted for others and not be used to satisfy and Arts and Humanities Gen Ed requirement."
+        },
+        {
+          "type": "course",
+          "code": "MUSC 145",
+          "title": "Music History to 1810",
+          "credits": "3",
+          "coid": "44254"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 146",
+          "title": "Music History Since 1810",
+          "credits": "3",
+          "coid": "44255"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 155",
+          "title": "Basic Music Theory (Theory I)",
+          "credits": "3",
+          "coid": "44256"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 156",
+          "title": "Intermediate Music Theory (Theory II)",
+          "credits": "3",
+          "coid": "44257"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 255",
+          "title": "Advanced Music Theory (Theory III)",
+          "credits": "3",
+          "coid": "44267"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 256",
+          "title": "Contemporary Music Theory (Theory IV)",
+          "credits": "3",
+          "coid": "44268"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 110",
+          "title": "Introduction to Electronic Music",
+          "credits": "3",
+          "coid": "44251"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 212",
+          "title": "Computer Notations",
+          "credits": "3",
+          "coid": "44263"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 157",
+          "title": "Sight-Singing",
+          "credits": "2",
+          "coid": "44258"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 408",
+          "title": "Business of Music",
+          "credits": "3",
+          "coid": "44287"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA *** Applied Voice/Piano/Instrument 1 Credit",
+          "credits": "1"
+        },
+        {
+          "type": "course",
+          "code": "MUSA 412",
+          "title": "Recital",
+          "credits": "0",
+          "coid": "44006"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA *** Band/Choir Ensembles 1 Credit",
+          "credits": "1"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA *** Seminar 0 Credits",
+          "credits": "0"
+        }
+      ]
+    },
+    {
+      "heading": "Required Music Seminars for all Music Students",
+      "level": 3,
+      "path": [
+        "Music Required Courses (28 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MUSA 109",
+          "title": "Seminar",
+          "credits": "0",
+          "coid": "43991"
+        },
+        {
+          "type": "course",
+          "code": "MUSA 110",
+          "title": "Seminar",
+          "credits": "0",
+          "coid": "43992"
+        },
+        {
+          "type": "course",
+          "code": "MUSA 209",
+          "title": "Seminar",
+          "credits": "0",
+          "coid": "43993"
+        },
+        {
+          "type": "course",
+          "code": "MUSA 210",
+          "title": "Seminar",
+          "credits": "0",
+          "coid": "43994"
+        },
+        {
+          "type": "course",
+          "code": "MUSA 309",
+          "title": "Seminar",
+          "credits": "0",
+          "coid": "43995"
+        },
+        {
+          "type": "course",
+          "code": "MUSA 310",
+          "title": "Seminar",
+          "credits": "0",
+          "coid": "43996"
+        },
+        {
+          "type": "course",
+          "code": "MUSA 409",
+          "title": "Seminar",
+          "credits": "0",
+          "coid": "43997"
+        },
+        {
+          "type": "course",
+          "code": "MUSA 410",
+          "title": "Seminar",
+          "credits": "0",
+          "coid": "43998"
+        }
+      ]
+    },
+    {
+      "heading": "Senior Project Guidelines",
+      "level": 3,
+      "path": [
+        "Music Required Courses (28 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "There are two types of Senior Projects:",
+        "Recital Project: 30-40 minutes of live (real time) performance, containing original music or arranged selections prepared with sequenc- ing and notation techniques. Program will be advertised and appropriately done as guided by the standards and procedures which govern MUSA 410. It is suggested that the student employs his/her applied instrument as part of this program. Works prepared should be of con- trasting nature, (jazz, popular, blues, classical, and urban contemporary).",
+        "Collaborative Project: 30-40 minutes of live or real time performance incorporating dance, theater, film, and video or computer animation produced in conjunction with a second artist or artists. Works prepared should be of contrasting nature (jazz, popular, blues, classical, urban contemporary).",
+        "All performance materials should be constructed with the consideration of the performance arena used to assure a good balance of sound, and maximum audience enjoyment. Appropriate credit should be given to all participants for their contributions and each should adhere to the rules that establish good concert ethics throughout the presentation.",
+        "Permission for taping, use of materials, images and videotaping should be discussed with the coordinator to assure that all legal and copy- right responsibilities are met."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Prerequisite",
+      "level": 3,
+      "path": [
+        "Music Required Courses (28 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Fine Arts Music Concentration",
+        "Fine Arts Music Concentration Majors are expected to participate in at least seven seminars and receive a satisfactory grade. Others are selected to participate by recommendation of their applied instructor. All music students are required to attend each scheduled seminar (two per semester)."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Sample Program/4-year plan and Advisement Checklist",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [
+        "This profile provides comprehensive courses and preparedness for the music concentration student. It provides the required minimum of 120 credits with the additional recommended credit hours in applied lessons and/or music ensemble enrollment. This profile should be approved each semester with assigned advisor for accuracy and is contingent with student success with passing courses of enrollment."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Sample Program/4-year plan and Advisement Checklist"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program/4-year plan and Advisement Checklist",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "43673"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "43759"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MUSC 145",
+              "title": "Music History to 1810",
+              "credits": "3",
+              "coid": "44254"
+            },
+            {
+              "type": "course",
+              "code": "MUSC 146",
+              "title": "Music History Since 1810",
+              "credits": "3",
+              "coid": "44255"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "MUSC 155",
+          "title": "Basic Music Theory (Theory I)",
+          "credits": "3",
+          "coid": "44256"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA *** Band/Choir Ensembles 1 Credit",
+          "credits": "1"
+        },
+        {
+          "type": "course",
+          "code": "MUSA 109",
+          "title": "Seminar",
+          "credits": "0",
+          "coid": "43991"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA *** Applied Voice/Piano/Instrument 1 Credit",
+          "credits": "1"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 14",
+      "level": 5,
+      "path": [
+        "Sample Program/4-year plan and Advisement Checklist",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program/4-year plan and Advisement Checklist",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "43674"
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "43486"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 156",
+          "title": "Intermediate Music Theory (Theory II)",
+          "credits": "3",
+          "coid": "44257"
+        },
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "43805"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA *** Band/Choir Ensembles 1 Credit",
+          "credits": "1"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA 110 Seminar 0 Credits",
+          "credits": "0"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA *** Applied Voice/Piano/Instrument 1 Credit",
+          "credits": "1"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 14",
+      "level": 5,
+      "path": [
+        "Sample Program/4-year plan and Advisement Checklist",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Sample Program/4-year plan and Advisement Checklist"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program/4-year plan and Advisement Checklist",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "Foreign Language 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "COSC 110",
+          "title": "Computer Literacy/Application",
+          "credits": "3",
+          "coid": "43528"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "43811"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "43812"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "MUSC 255",
+          "title": "Advanced Music Theory (Theory III)",
+          "credits": "3",
+          "coid": "44267"
+        },
+        {
+          "type": "course",
+          "code": "MUSA 192",
+          "title": "Class Piano",
+          "credits": "2",
+          "coid": "44233"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA *** Band/Choir Ensembles 1 Credit",
+          "credits": "1"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA 209 Seminar 0 Credits",
+          "credits": "0"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA *** Applied Voice/Piano/Instrument 1 Credit",
+          "credits": "1"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program/4-year plan and Advisement Checklist",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program/4-year plan and Advisement Checklist",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "Foreign Language 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MATH 133",
+              "title": "Finite Mathematics",
+              "credits": "3",
+              "coid": "44937"
+            },
+            {
+              "type": "course",
+              "code": "MATH 125",
+              "title": "College Algebra",
+              "credits": "3",
+              "coid": "43865"
+            },
+            {
+              "type": "course",
+              "code": "MATH 127",
+              "title": "Introduction to Mathematical Ideas",
+              "credits": "3",
+              "coid": "43863"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "Natural Science 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 256",
+          "title": "Contemporary Music Theory (Theory IV)",
+          "credits": "3",
+          "coid": "44268"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 157",
+          "title": "Sight-Singing",
+          "credits": "2",
+          "coid": "44258"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA *** Band/Choir Ensembles 1 Credit",
+          "credits": "1"
+        },
+        {
+          "type": "course",
+          "code": "MUSA 210",
+          "title": "Seminar",
+          "credits": "0",
+          "coid": "43994"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA *** Applied Voice/Piano/Instrument 1 Credit",
+          "credits": "1"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program/4-year plan and Advisement Checklist",
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Sample Program/4-year plan and Advisement Checklist"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program/4-year plan and Advisement Checklist",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "Foreign Language 3 Credit s",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Natural Science with lab 4 Credits",
+          "credits": "4"
+        },
+        {
+          "type": "course",
+          "code": "ART 299",
+          "title": "Art Survey",
+          "credits": "3",
+          "coid": "43333"
+        },
+        {
+          "type": "course",
+          "code": "THEA 105",
+          "title": "Introduction to Theatre",
+          "credits": "3",
+          "coid": "44501"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSC 309 Introduction to Electronic Music 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA *** Band/Choir Ensembles 1 Credit",
+          "credits": "1"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA 109 Seminar 0 Credits",
+          "credits": "0"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA *** Applied Voice/Piano/Instrument 1 Credit",
+          "credits": "1"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 18",
+      "level": 5,
+      "path": [
+        "Sample Program/4-year plan and Advisement Checklist",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program/4-year plan and Advisement Checklist",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "Foreign Language 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "ART 301",
+          "title": "Art History I (Prehistoric through Gothic)",
+          "credits": "3",
+          "coid": "43334"
+        },
+        {
+          "type": "course",
+          "code": "THEA 100",
+          "title": "Acting (For Non Majors)",
+          "credits": "3",
+          "coid": "44497"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 212",
+          "title": "Computer Notations",
+          "credits": "3",
+          "coid": "44263"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA *** Band/Choir Ensembles 1 Credit",
+          "credits": "1"
+        },
+        {
+          "type": "course",
+          "code": "MUSA 310",
+          "title": "Seminar",
+          "credits": "0",
+          "coid": "43996"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA *** Applied Voice/Piano/Instrument 1 Credit",
+          "credits": "1"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 14",
+      "level": 5,
+      "path": [
+        "Sample Program/4-year plan and Advisement Checklist",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Sample Program/4-year plan and Advisement Checklist"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program/4-year plan and Advisement Checklist",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MUSC 345",
+          "title": "Black American Music",
+          "credits": "3",
+          "coid": "44278"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 408",
+          "title": "Business of Music",
+          "credits": "3",
+          "coid": "44287"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 409",
+          "title": "Contemporary Black Music",
+          "credits": "3",
+          "coid": "44688"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 302",
+          "title": "Introduction to Music",
+          "credits": "3",
+          "coid": "44272"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSC *** Music Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA *** Band/Choir Ensembles 1 Credit",
+          "credits": "1"
+        },
+        {
+          "type": "course",
+          "code": "MUSA 409",
+          "title": "Seminar",
+          "credits": "0",
+          "coid": "43997"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA *** Applied Voice/Piano/Instrument 1 Credit",
+          "credits": "1"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 17",
+      "level": 5,
+      "path": [
+        "Sample Program/4-year plan and Advisement Checklist",
+        "Senior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program/4-year plan and Advisement Checklist",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "THEA 221",
+          "title": "Stagecraft I",
+          "credits": "3",
+          "coid": "44514"
+        },
+        {
+          "type": "placeholder",
+          "text": "Social Science Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 455",
+          "title": "Vocal-Instrumental Arranging",
+          "credits": "2",
+          "coid": "44290"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSC *** Music Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA *** Band/Choir Ensembles 1 Credit",
+          "credits": "1"
+        },
+        {
+          "type": "course",
+          "code": "MUSA 410",
+          "title": "Seminar",
+          "credits": "0",
+          "coid": "43998"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA *** Applied Voice/Piano/Instrument 1 Credit",
+          "credits": "1"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 13",
+      "level": 5,
+      "path": [
+        "Sample Program/4-year plan and Advisement Checklist",
+        "Senior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [
+        "Minimum 120 credits to graduate. However, the 4-year plan may exceed the required and minimum of 120 credits with the recommendation of applied lessons or ensemble enrollment each semester"
+      ],
+      "items": []
+    }
+  ]
+}

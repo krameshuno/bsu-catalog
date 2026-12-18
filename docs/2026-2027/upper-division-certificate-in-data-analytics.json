@@ -1,0 +1,113 @@
+{
+  "title": "Upper Division Certificate in Data Analytics",
+  "degree": null,
+  "catalog_year": "2026-2027",
+  "catoid": 35,
+  "poid": 4084,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=35&poid=4084&returnto=2417",
+  "scraped_at": "2026-12-18T21:18:42Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Able to explain big data and its applications.",
+    "Able to explain data science and analytics methods, models, and processes.",
+    "Able to apply critical thinking skills for problem identification, problem solving and decision-making using data and analytics.",
+    "Able to apply data curation and management principles to prepare data resources for analytics.",
+    "Able to develop model-based solutions using datasets and statistical and machine learning techniques.",
+    "Able to prepare and effectively communicate outcomes of analytics visually, orally and in writing."
+  ],
+  "courses": [
+    "BUIS 260",
+    "BUIS 362",
+    "BUIS 462",
+    "DANL 280",
+    "DANL 340",
+    "DANL 480"
+  ],
+  "sections": [
+    {
+      "heading": "Certificate Program Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Data Analytics Upper Division Certificate is comprised of four 300 and 400 level courses covering data management and processing, data visualization and data analytics for problem solving and decision support. This Upper Division Certificate is open to any undergraduate major at Bowie State University .",
+        "The pre-requisites needed to enter the Data Analytics Certificate program are:"
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "BUIS 260",
+              "title": "Computer App In Business",
+              "credits": "3",
+              "coid": "53999"
+            },
+            {
+              "type": "course",
+              "code": "DANL 280",
+              "title": "Fundamentals of Data Science and Analytics",
+              "credits": "3",
+              "coid": "55307"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Core Courses (12 credit hours)",
+      "level": 3,
+      "path": [
+        "Certificate Program Requirements"
+      ],
+      "credits": "12",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BUIS 362",
+          "title": "Database for Business",
+          "credits": "3",
+          "coid": "54003"
+        },
+        {
+          "type": "course",
+          "code": "DANL 340",
+          "title": "Visualization and Visual Analytics",
+          "credits": "3",
+          "coid": "55308"
+        },
+        {
+          "type": "course",
+          "code": "BUIS 462",
+          "title": "Decision Science and Analytics",
+          "credits": "3",
+          "coid": "54006"
+        },
+        {
+          "type": "course",
+          "code": "DANL 480",
+          "title": "Big Data Analytics",
+          "credits": "3",
+          "coid": "55309"
+        }
+      ]
+    },
+    {
+      "heading": "Curriculum Sequence",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "The following sequence represents a typical selection of courses. The recommended course sequence is as follows:",
+        "Pre-requisite Course Offering When to Take Fundamentals of data science and analytics or Computer Applications for Business DANL 280 OR BUIS 260 OR Equivalent Fall, Winter, Spring and Summer Freshman/sophomore CORE REQUIREMENTS Database for Business (Prereq. BUIS 260 or equivalent) BUIS 362 Fall and Spring Sophomore/Junior Visualization and Visual Analytics (Prereq. DANL 280 or BUIS 260 or equivalent) DANL 340 Spring Sophomore/Junior Decision Science and Analytics (Prereq. BUIS 362 or equivalent) BUIS 462 Spring Junior/Senior Big Data Analytics (Prereq. BUIS 462) DANL 480 Fall Junior/Senior"
+      ],
+      "items": []
+    }
+  ]
+}

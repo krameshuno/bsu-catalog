@@ -1,0 +1,133 @@
+{
+  "title": "University Honors Program",
+  "degree": null,
+  "catalog_year": "2021-2022",
+  "catoid": 15,
+  "poid": 1290,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=15&poid=1290&returnto=1163",
+  "scraped_at": "2026-12-18T20:47:57Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Current students at Bowie State University may apply if they have completed at least 15 semester hours, have at least four semesters remaining in college, and meet at least one of the following criteria:",
+    "Obtain an application packet from the Director of the University Honors Program:",
+    "Complete the application form and return it to:",
+    "Director, University Honors Program Thurgood Marshall Library, Suite 279D Bowie State University Bowie, Maryland 20715",
+    "Have the required reference forms returned directly to the Director, as detailed in the application packet, and complete an interview with the Honors Committee or its designee.",
+    "Students must maintain a cumulative grade point average of 3.3 in order to remain in good standing in the Program. Students who fail to maintain a GPA of 3.3 for more than one semester will be withdrawn from the Program."
+  ],
+  "courses": [
+    "COSC 111",
+    "COSC 112",
+    "ENGL 101",
+    "ENGL 102",
+    "FRSE 101",
+    "HIST 114",
+    "HIST 115",
+    "HUMA 201",
+    "MATH 150",
+    "PSYC 101",
+    "SOCI 101"
+  ],
+  "sections": [
+    {
+      "heading": "Curriculum",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Students who enter the Honors Program as freshmen must complete a minimum of 24 credits from among the following or from their major course of study through the honors contract:"
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "COSC 111",
+              "title": "Fundamentals of Computer Science and Data Concepts",
+              "credits": "3",
+              "coid": "19638"
+            },
+            {
+              "type": "course",
+              "code": "COSC 112",
+              "title": "Computer Science I",
+              "credits": "4",
+              "coid": "19639"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "19782"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "19783"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "19868"
+        },
+        {
+          "type": "course",
+          "code": "HIST 114",
+          "title": "African American History to 1865",
+          "credits": "3",
+          "coid": "19920"
+        },
+        {
+          "type": "course",
+          "code": "HIST 115",
+          "title": "African American History Since 1865",
+          "credits": "3",
+          "coid": "19921"
+        },
+        {
+          "type": "course",
+          "code": "MATH 150",
+          "title": "Comprehensive Precalculus",
+          "credits": "4",
+          "coid": "19980"
+        },
+        {
+          "type": "course",
+          "code": "HUMA 201",
+          "title": "Culture and Humanities",
+          "credits": "3",
+          "coid": "19957"
+        },
+        {
+          "type": "placeholder",
+          "text": "PHIL 205 - Honors Ethics and Public Policy 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 101",
+          "title": "General Psychology",
+          "credits": "3",
+          "coid": "20476"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 101",
+          "title": "Introduction to Sociology",
+          "credits": "3",
+          "coid": "20523"
+        }
+      ]
+    }
+  ]
+}

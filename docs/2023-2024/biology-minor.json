@@ -1,0 +1,198 @@
+{
+  "title": "Biology Minor",
+  "degree": null,
+  "catalog_year": "2023-2024",
+  "catoid": 20,
+  "poid": 1975,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=20&poid=1975&returnto=1430",
+  "scraped_at": "2026-12-18T20:57:12Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality."
+  ],
+  "courses": [
+    "BIOL 102",
+    "BIOL 105",
+    "BIOL 209",
+    "BIOL 210",
+    "BIOL 304",
+    "BIOL 309",
+    "BIOL 310",
+    "BIOL 311",
+    "BIOL 312",
+    "BIOL 313",
+    "BIOL 402",
+    "BIOL 404",
+    "BIOL 410",
+    "BIOL 411",
+    "BIOL 415",
+    "BIOL 416",
+    "BIOL 421",
+    "BIOL 423",
+    "BIOL 424",
+    "BIOL 451"
+  ],
+  "sections": [
+    {
+      "heading": "Core Courses",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 102",
+          "title": "Introductory Biology",
+          "credits": "4",
+          "coid": "27854"
+        }
+      ]
+    },
+    {
+      "heading": "15 Elective Credits (3 courses must included labs, 2 courses must be 300-400 level)",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 411",
+          "title": "Endocrinology",
+          "credits": "4",
+          "coid": "27879"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 415",
+          "title": "Plant Physiology",
+          "credits": "4",
+          "coid": "27880"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 416",
+          "title": "Introduction to Plant Metabolomics",
+          "credits": "4",
+          "coid": "29136"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 421",
+          "title": "Bioinformatics",
+          "credits": "4",
+          "coid": "27881"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 423",
+          "title": "Applied Biotechnolgoy",
+          "credits": "4",
+          "coid": "29076"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 424",
+          "title": "Genetic Engineering",
+          "credits": "4",
+          "coid": "29135"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 451",
+          "title": "Field Biology",
+          "credits": "4",
+          "coid": "27882"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 313",
+          "title": "Cell Biology",
+          "credits": "4",
+          "coid": "27861"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 402",
+          "title": "General Physiology",
+          "credits": "4",
+          "coid": "27873"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 404",
+          "title": "Introduction to Cancer Biology",
+          "credits": "4",
+          "coid": "27875"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 410",
+          "title": "Immunology",
+          "credits": "3",
+          "coid": "27878"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 210",
+          "title": "Introduction to Biotechnology",
+          "credits": "4",
+          "coid": "29166"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 304",
+          "title": "Biology of Drug Plants",
+          "credits": "3",
+          "coid": "27867"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 309",
+          "title": "Microbiology I",
+          "credits": "4",
+          "coid": "27868"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 310",
+          "title": "Microbiology II",
+          "credits": "4",
+          "coid": "27869"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 311",
+          "title": "Hum Anat & Physlgy I",
+          "credits": "4",
+          "coid": "27870"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 312",
+          "title": "Hum. Anat. & Physiology II",
+          "credits": "4",
+          "coid": "27871"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 105",
+          "title": "General Botany",
+          "credits": "4",
+          "coid": "27856"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 209",
+          "title": "General Genetics",
+          "credits": "4",
+          "coid": "27863"
+        }
+      ]
+    }
+  ]
+}

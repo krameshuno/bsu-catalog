@@ -1,0 +1,84 @@
+{
+  "title": "Biology - Biotechnology Track",
+  "degree": null,
+  "catalog_year": "2019-2020",
+  "catoid": 9,
+  "poid": 745,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=9&poid=745&returnto=852",
+  "scraped_at": "2026-12-18T20:31:44Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality."
+  ],
+  "courses": [
+    "BIOL 210",
+    "BIOL 301",
+    "BIOL 405",
+    "BIOL 421",
+    "BIOL 423",
+    "BIOL 424",
+    "BIOL 462"
+  ],
+  "sections": [
+    {
+      "heading": "Biotechnology Track",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 210",
+          "title": "Introduction to Biotechnolgoy",
+          "credits": "4",
+          "coid": "10604"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 301",
+          "title": "Heredity & Human Affairs",
+          "credits": "3",
+          "coid": "9301"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 421",
+          "title": "Bioinformatics",
+          "credits": "3",
+          "coid": "9317"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 423",
+          "title": "Applied Biotechnolgoy",
+          "credits": "4",
+          "coid": "10514"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 424",
+          "title": "Genetic Engineering",
+          "credits": "4",
+          "coid": "10573"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 462",
+          "title": "Topics in Biology",
+          "credits": "3",
+          "coid": "9319"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 405",
+          "title": "Investigations",
+          "credits": "1",
+          "coid": "9312"
+        }
+      ]
+    }
+  ]
+}

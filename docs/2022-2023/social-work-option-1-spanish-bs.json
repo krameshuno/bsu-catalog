@@ -1,0 +1,1172 @@
+{
+  "title": "Social Work (Option 1: Spanish), BS",
+  "degree": "BS",
+  "catalog_year": "2022-2023",
+  "catoid": 17,
+  "poid": 1622,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1622&returnto=1266",
+  "scraped_at": "2026-12-18T20:49:47Z",
+  "parser_version": 1,
+  "total_credits": 120,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality."
+  ],
+  "courses": [
+    "BIOL 101",
+    "COMM 101",
+    "CTEC 111",
+    "ECON 211",
+    "ENGL 101",
+    "ENGL 102",
+    "ENGL 210",
+    "ENGL 361",
+    "FRSE 101",
+    "HEED 102",
+    "HIST 114",
+    "HIST 115",
+    "IDIS 210",
+    "MATH 127",
+    "PHIL 101",
+    "PSYC 101",
+    "PSYC 204",
+    "PSYC 410",
+    "SOCI 101",
+    "SOCI 309",
+    "SOCI 310",
+    "SOCI 407",
+    "SOCI 409",
+    "SOWK 200",
+    "SOWK 201",
+    "SOWK 202",
+    "SOWK 300",
+    "SOWK 301",
+    "SOWK 302",
+    "SOWK 303",
+    "SOWK 305",
+    "SOWK 306",
+    "SOWK 307",
+    "SOWK 308",
+    "SOWK 309",
+    "SOWK 310",
+    "SOWK 311",
+    "SOWK 312",
+    "SOWK 400",
+    "SOWK 401",
+    "SOWK 402",
+    "SOWK 403",
+    "SOWK 404",
+    "SOWK 406",
+    "SOWK 407",
+    "SOWK 499",
+    "SPAN 101",
+    "SPAN 102",
+    "SPAN 201"
+  ],
+  "sections": [
+    {
+      "heading": "Bachelor Of Science In Social Work",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "The Social Work Program is a four-year program that offers both theoretical and practical learning experiences designed to prepare graduates for entry-level professional social work practice. Using a generalist’s approach, Social Work majors must be able to utilize a variety of modes of intervention in the framework of a problem-solving practice model. The Social Work Program will enable the graduate to move into one of several employment areas or to continue studies at a graduate school of social work. A student pursuing a Bachelor of Science Degree in Social Work is not expected to take a minor. The major consists of 46 hours in Social Work. The Program is accredited by the Council on Social Work Education. Social Work majors must obtain a minimum grade of “C” in all of their social work courses. Grades below a “C” within the major are not accepted for credit toward graduation.",
+        "After completing ENGL 101 and ENGL 102, Composition and Literature I and II, students must take and successfully pass the Bowie State University English Proficiency Examination . Transfer students who completed their English composition requirements at another institution must take the Bowie State University English Proficiency Examination during their first semester of enrollment at the University. The Social Work curriculum consists of the General Education and Institutional Requirement courses, Social Work content courses, and courses from the related social science disciplines. The Social Work content phase of the curriculum consists of those areas of core knowledge that form the foundation of professional preparation. The program places great emphasis on its field instruction practicum courses that provide students with the necessary opportunities to translate theory-based learning into practice. Please refer to the Social Work Student Handbook for Admission Criteria. Exceptions to, or substitutions for, the following major requirements are considered only through a formal process of program/department recommendations. To receive a BS in Social Work, the student must complete 120 semester hours."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Course Requirements (Option 1: Spanish)",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Core Courses (37 semester hours)",
+      "level": 3,
+      "path": [
+        "Course Requirements (Option 1: Spanish)"
+      ],
+      "credits": "37",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SOWK 200",
+          "title": "Introduction to the Profession of Social Work",
+          "credits": "3",
+          "coid": "24686"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 201",
+          "title": "Social Welfare Policy I",
+          "credits": "3",
+          "coid": "24687"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 202",
+          "title": "Social Welfare Policy II",
+          "credits": "3",
+          "coid": "24688"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 300",
+          "title": "Human Behavior I",
+          "credits": "3",
+          "coid": "24690"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 301",
+          "title": "Human Behavior II",
+          "credits": "3",
+          "coid": "24691"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 302",
+          "title": "Social Work Research",
+          "credits": "3",
+          "coid": "24692"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 400",
+          "title": "Social Work Methods I",
+          "credits": "3",
+          "coid": "24701"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 401",
+          "title": "Social Work Methods II",
+          "credits": "3",
+          "coid": "24702"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 402",
+          "title": "Field Instruction I (and Seminar)",
+          "credits": "5",
+          "coid": "24703"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 403",
+          "title": "Field Instruction II (and Seminar)",
+          "credits": "5",
+          "coid": "24704"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 404",
+          "title": "Social and Ethical Issues Seminar",
+          "credits": "3",
+          "coid": "24705"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 4,
+      "path": [
+        "Course Requirements (Option 1: Spanish)",
+        "Core Courses (37 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "*SOWK 301-Human Behavior and the Social Environment and SOWK 201-Social Welfare Policy I must be taken jointly. **SOWK 400-Social Work Methods I and SOWK 202-Social Welfare Policy II must be taken jointly. ***SOWK 401-Social Work Methods II and SOWK 402-Field Instruction I and SOWK 404-Social and Ethical Issues Seminar must be taken jointly.",
+        "****ENGL 101 and ENGL 102 must be completed and passed with a “C” or better before entering SOWK 402-Field Instruction I and Seminary."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Core Electives (9 semester hours of the following)",
+      "level": 3,
+      "path": [
+        "Course Requirements (Option 1: Spanish)"
+      ],
+      "credits": "9",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SOWK 303",
+          "title": "Poverty: Myths and Realities",
+          "credits": "3",
+          "coid": "24693"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 305",
+          "title": "Social Work Among Children",
+          "credits": "3",
+          "coid": "24694"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 306",
+          "title": "Social Work With Black Families",
+          "credits": "3",
+          "coid": "24695"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 307",
+          "title": "Social Work in the Health Field",
+          "credits": "3",
+          "coid": "24696"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 308",
+          "title": "Realities of Aging",
+          "credits": "3",
+          "coid": "24697"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 309",
+          "title": "Social Work and Addictions",
+          "credits": "3",
+          "coid": "24698"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 310",
+          "title": "Law and Social Work",
+          "credits": "3",
+          "coid": "24699"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 311",
+          "title": "Social Work in Corrections",
+          "credits": "3",
+          "coid": "24700"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 312",
+          "title": "Spirituality, Religion and Helping Professions",
+          "credits": "3",
+          "coid": "24812"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 406",
+          "title": "Social Work With Communities",
+          "credits": "3",
+          "coid": "24707"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 407",
+          "title": "Male-Female Relationships",
+          "credits": "3",
+          "coid": "24708"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 499",
+          "title": "Selected Readings",
+          "credits": "3",
+          "coid": "24709"
+        }
+      ]
+    },
+    {
+      "heading": "Related Requirements (36 semester hours)",
+      "level": 3,
+      "path": [
+        "Course Requirements (Option 1: Spanish)"
+      ],
+      "credits": "36",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 210",
+          "title": "Introduction to English Grammar",
+          "credits": "3",
+          "coid": "23927"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 361",
+          "title": "Technical and Professional Writing",
+          "credits": "3",
+          "coid": "23964"
+        },
+        {
+          "type": "placeholder",
+          "text": "Govt ____ Government Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 204",
+          "title": "Statistics I",
+          "credits": "3",
+          "coid": "24622"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 410",
+          "title": "Group Dynamics",
+          "credits": "3",
+          "coid": "24642"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 309",
+          "title": "Elem Statistics in Soci",
+          "credits": "3",
+          "coid": "24676"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 310",
+          "title": "Race/Ethnic Relations",
+          "credits": "3",
+          "coid": "24677"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 407",
+          "title": "Rural Sociology",
+          "credits": "3",
+          "coid": "24680"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 409",
+          "title": "Urban Problems",
+          "credits": "3",
+          "coid": "24682"
+        },
+        {
+          "type": "course",
+          "code": "SPAN 101",
+          "title": "First-Year Spanish I",
+          "credits": "3",
+          "coid": "24710"
+        },
+        {
+          "type": "course",
+          "code": "SPAN 102",
+          "title": "First-Year Spanish II",
+          "credits": "3",
+          "coid": "24711"
+        },
+        {
+          "type": "course",
+          "code": "SPAN 201",
+          "title": "Second-Year Spanish I",
+          "credits": "3",
+          "coid": "24712"
+        },
+        {
+          "type": "course",
+          "code": "ECON 211",
+          "title": "Prin of Macroeconomics",
+          "credits": "3",
+          "coid": "23869"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 101",
+          "title": "Introduction to Sociology",
+          "credits": "3",
+          "coid": "24665"
+        }
+      ]
+    },
+    {
+      "heading": "General Education Requirements",
+      "level": 3,
+      "path": [
+        "Course Requirements (Option 1: Spanish)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "English Composition (6 semester hours)",
+      "level": 4,
+      "path": [
+        "Course Requirements (Option 1: Spanish)",
+        "General Education Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "23925"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "23926"
+        }
+      ]
+    },
+    {
+      "heading": "Arts and Humanities (6 semester hours)",
+      "level": 4,
+      "path": [
+        "Course Requirements (Option 1: Spanish)",
+        "General Education Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "23738"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 101",
+          "title": "Introduction to Philosophy",
+          "credits": "3",
+          "coid": "24585"
+        }
+      ]
+    },
+    {
+      "heading": "Social Sciences (6 semester hours)",
+      "level": 4,
+      "path": [
+        "Course Requirements (Option 1: Spanish)",
+        "General Education Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PSYC 101",
+          "title": "General Psychology",
+          "credits": "3",
+          "coid": "24618"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "24063"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "24064"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Sciences (8 semester hours)",
+      "level": 4,
+      "path": [
+        "Course Requirements (Option 1: Spanish)",
+        "General Education Requirements"
+      ],
+      "credits": "8",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 101",
+          "title": "Biological Science",
+          "credits": "4",
+          "coid": "23653"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Science Elective (with Lab) 4 Credits",
+          "credits": "4"
+        }
+      ]
+    },
+    {
+      "heading": "Mathematics (3 semester hours)",
+      "level": 4,
+      "path": [
+        "Course Requirements (Option 1: Spanish)",
+        "General Education Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 127",
+          "title": "Introduction to Mathematical Ideas",
+          "credits": "3",
+          "coid": "24115"
+        }
+      ]
+    },
+    {
+      "heading": "Technology (3 semester hours)",
+      "level": 4,
+      "path": [
+        "Course Requirements (Option 1: Spanish)",
+        "General Education Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CTEC 111",
+          "title": "Cybersecurity for All",
+          "credits": "3",
+          "coid": "24974"
+        }
+      ]
+    },
+    {
+      "heading": "Institutional Requirements (6 semester hours)",
+      "level": 4,
+      "path": [
+        "Course Requirements (Option 1: Spanish)",
+        "General Education Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "24011"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HEED 102",
+              "title": "Life and Health",
+              "credits": "3",
+              "coid": "24057"
+            },
+            {
+              "type": "course",
+              "code": "IDIS 210",
+              "title": "Women’s Health Issues",
+              "credits": "3",
+              "coid": "24547"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Free General Education Electives (0 semester hours)",
+      "level": 4,
+      "path": [
+        "Course Requirements (Option 1: Spanish)",
+        "General Education Requirements"
+      ],
+      "credits": "0",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Note:",
+      "level": 3,
+      "path": [
+        "Course Requirements (Option 1: Spanish)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Social work majors are required to complete 3 specific courses (9 credit hours) under related requirements."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Sample Program",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [
+        "(Oprtion 1 - Spanish)"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 101",
+          "title": "Biological Science",
+          "credits": "4",
+          "coid": "23653"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "23925"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "24011"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 101",
+          "title": "Introduction to Sociology",
+          "credits": "3",
+          "coid": "24665"
+        },
+        {
+          "type": "course",
+          "code": "MATH 127",
+          "title": "Introduction to Mathematical Ideas",
+          "credits": "3",
+          "coid": "24115"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 110",
+          "title": "Computer Literacy and Applications",
+          "credits": "3",
+          "coid": "23780"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "23926"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 101",
+          "title": "General Psychology",
+          "credits": "3",
+          "coid": "24618"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 200",
+          "title": "Introduction to the Profession of Social Work",
+          "credits": "3",
+          "coid": "24686"
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "23738"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "24057"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 203",
+          "title": "Writing in the Social Work Profession",
+          "credits": "3",
+          "coid": "25003"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "24063"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "24064"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "PHIL 101",
+          "title": "Introduction to Philosophy",
+          "credits": "3",
+          "coid": "24585"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Science Elective 4 Credits",
+          "credits": "4"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ECON 211",
+          "title": "Prin of Macroeconomics",
+          "credits": "3",
+          "coid": "23869"
+        },
+        {
+          "type": "placeholder",
+          "text": "GOVT ___ Government Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 409",
+          "title": "Urban Problems",
+          "credits": "3",
+          "coid": "24682"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 300",
+          "title": "Human Behavior I",
+          "credits": "3",
+          "coid": "24690"
+        },
+        {
+          "type": "course",
+          "code": "SPAN 101",
+          "title": "First-Year Spanish I",
+          "credits": "3",
+          "coid": "24710"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SOWK 201",
+          "title": "Social Welfare Policy I",
+          "credits": "3",
+          "coid": "24687"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 301",
+          "title": "Human Behavior II",
+          "credits": "3",
+          "coid": "24691"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "PSYC 204",
+              "title": "Statistics I",
+              "credits": "3",
+              "coid": "24622"
+            },
+            {
+              "type": "course",
+              "code": "SOCI 309",
+              "title": "Elem Statistics in Soci",
+              "credits": "3",
+              "coid": "24676"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "SOCI 310",
+          "title": "Race/Ethnic Relations",
+          "credits": "3",
+          "coid": "24677"
+        },
+        {
+          "type": "course",
+          "code": "SPAN 102",
+          "title": "First-Year Spanish II",
+          "credits": "3",
+          "coid": "24711"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SOWK 202",
+          "title": "Social Welfare Policy II",
+          "credits": "3",
+          "coid": "24688"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 400",
+          "title": "Social Work Methods I",
+          "credits": "3",
+          "coid": "24701"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 407",
+          "title": "Rural Sociology",
+          "credits": "3",
+          "coid": "24680"
+        },
+        {
+          "type": "course",
+          "code": "SPAN 201",
+          "title": "Second-Year Spanish I",
+          "credits": "3",
+          "coid": "24712"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 410",
+          "title": "Group Dynamics",
+          "credits": "3",
+          "coid": "24642"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SOWK 401",
+          "title": "Social Work Methods II",
+          "credits": "3",
+          "coid": "24702"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 402",
+          "title": "Field Instruction I (and Seminar)",
+          "credits": "5",
+          "coid": "24703"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 302",
+          "title": "Social Work Research",
+          "credits": "3",
+          "coid": "24692"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 404",
+          "title": "Social and Ethical Issues Seminar",
+          "credits": "3",
+          "coid": "24705"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 14",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SOWK 403",
+          "title": "Field Instruction II (and Seminar)",
+          "credits": "5",
+          "coid": "24704"
+        },
+        {
+          "type": "placeholder",
+          "text": "SOWK ___ Social Work Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "SOWK ___ Social Work Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "SOWK ___ Social Work Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 14",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

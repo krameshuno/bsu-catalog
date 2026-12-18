@@ -1,0 +1,183 @@
+{
+  "title": "Women’s Studies Minor",
+  "degree": null,
+  "catalog_year": "2022-2023",
+  "catoid": 17,
+  "poid": 1589,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1589&returnto=1266",
+  "scraped_at": "2026-12-18T20:53:09Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "At Bowie State University, the women’s studies program is part of the course offerings of the Department of History and Government. It provides an interdisciplinary approach to the study and analysis of the intersection of race, gender, and class in women’s lives. The program is designed to complement existing programs and the academic mission of the university by furnishing students with a comprehensive educational experience through developing their understanding of women’s impact in diverse fields of human activity and thought from multiple perspectives that transcend disciplinary boundaries.",
+    "The women’s studies minor, a complementary addition to most existing majors that prepares students for a variety of careers and opportunities, requires fifteen (15) credit hours that are chosen from the required courses and the elective courses. A student’s program, based on her/his interest(s), should be designed in consultation with a women’s studies academic adviser. Students interested in this course of study must earn a grade of “C” or higher in all women’s studies courses.",
+    "The required courses are as follows: Students must take Introduction to Women’s Studies, Women and American Society, and Black Women’s History. Women’s studies minors may take either Women and Philosophy or Women and Politics."
+  ],
+  "courses": [
+    "ENGL 353",
+    "GOVT 300",
+    "GOVT 483",
+    "HIST 204",
+    "HIST 205",
+    "HIST 350",
+    "HIST 380",
+    "HIST 496",
+    "IDIS 210",
+    "PHIL 200",
+    "PHIL 400",
+    "PSYC 210",
+    "SOCI 304",
+    "SOWK 407"
+  ],
+  "sections": [
+    {
+      "heading": "Core Requirements (12 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "12",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "HIST 205",
+          "title": "Introduction to Women’s Studies",
+          "credits": "3",
+          "coid": "24068"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "PHIL 200",
+              "title": "Women and Philosophy",
+              "credits": "3",
+              "coid": "24587"
+            },
+            {
+              "type": "course",
+              "code": "GOVT 300",
+              "title": "Women and Politics",
+              "credits": "3",
+              "coid": "24032"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "HIST 350",
+          "title": "Women in American Society",
+          "credits": "3",
+          "coid": "24084"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 12",
+      "level": 3,
+      "path": [
+        "Core Requirements (12 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Elective Requirements (3 semester hours required)",
+      "level": 2,
+      "path": [],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "HIST 380",
+          "title": "Special Topics in Women’s Studies",
+          "credits": "3",
+          "coid": "24088"
+        },
+        {
+          "type": "course",
+          "code": "HIST 496",
+          "title": "Independent Study in History",
+          "credits": "3",
+          "coid": "24097"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 200",
+          "title": "Women and Philosophy",
+          "credits": "3",
+          "coid": "24587"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 400",
+          "title": "Independent Study in Philosophy (Special Permission Only)",
+          "credits": "3",
+          "coid": "24597"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 300",
+          "title": "Women and Politics",
+          "credits": "3",
+          "coid": "24032"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 483",
+          "title": "Independent Study in Political Science",
+          "credits": "3",
+          "coid": "24056"
+        },
+        {
+          "type": "course",
+          "code": "IDIS 210",
+          "title": "Women’s Health Issues",
+          "credits": "3",
+          "coid": "24547"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 407",
+          "title": "Male-Female Relationships",
+          "credits": "3",
+          "coid": "24708"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 304",
+          "title": "Sex Roles Marr & Family",
+          "credits": "3",
+          "coid": "24673"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 353",
+          "title": "Special Topics in Women’s Studies",
+          "credits": "3",
+          "coid": "23959"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 210",
+          "title": "Psychology of Human Sexuality",
+          "credits": "3",
+          "coid": "24624"
+        },
+        {
+          "type": "course",
+          "code": "HIST 204",
+          "title": "Black Women’s History",
+          "credits": "3",
+          "coid": "24067"
+        }
+      ]
+    }
+  ]
+}

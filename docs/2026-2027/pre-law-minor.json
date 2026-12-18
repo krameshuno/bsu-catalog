@@ -1,0 +1,93 @@
+{
+  "title": "Pre-Law Minor",
+  "degree": null,
+  "catalog_year": "2026-2027",
+  "catoid": 35,
+  "poid": 4024,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=35&poid=4024&returnto=2417",
+  "scraped_at": "2026-12-18T21:17:31Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "The Department offers a pre-law minor . The law and related courses are designed to develop the writing, the critical thinking, and the analytical skills necessary for admission to and success in law school. Students who are interested in going to law school are strongly advised to develop their writing proficiency and to choose rigorously analytical courses for all of their electives. Students should consult regularly with faculty advisors for a suitable course sequence that would fit individual needs."
+  ],
+  "courses": [
+    "GOVT 235",
+    "GOVT 317",
+    "GOVT 318",
+    "GOVT 320",
+    "PHIL 103",
+    "PHIL 203"
+  ],
+  "sections": [
+    {
+      "heading": "Related Requirements for Pre-Law Minor",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "GOVT 235",
+          "title": "Legal Rights and Remedies",
+          "credits": "3",
+          "coid": "54329"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "GOVT 317",
+              "title": "US Constitutional Law and History I",
+              "credits": "3",
+              "coid": "54338"
+            },
+            {
+              "type": "course",
+              "code": "GOVT 318",
+              "title": "US Constitutional Law and History II",
+              "credits": "3",
+              "coid": "54339"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "GOVT 320",
+          "title": "International Law",
+          "credits": "3",
+          "coid": "54341"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 103",
+          "title": "Introduction to the Principles of Reasoning",
+          "credits": "3",
+          "coid": "54888"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 203",
+          "title": "Symbolic Logic",
+          "credits": "3",
+          "coid": "54890"
+        }
+      ]
+    },
+    {
+      "heading": "Total Semester Hours: 15",
+      "level": 3,
+      "path": [
+        "Related Requirements for Pre-Law Minor"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

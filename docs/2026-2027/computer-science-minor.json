@@ -1,0 +1,60 @@
+{
+  "title": "Computer Science, minor",
+  "degree": null,
+  "catalog_year": "2026-2027",
+  "catoid": 35,
+  "poid": 3992,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=35&poid=3992&returnto=2417",
+  "scraped_at": "2026-12-18T21:16:23Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "The Computer Science offers a minor program for undergraduate students. Through this program, students gain expertise in specific areas of computer science to become adequately prepared for life after graduation.",
+    "Minor",
+    "A minor in Computer Science can be obtained by completing 21 credits in computer science (with a grade of ‘C’ or better in each of the attempted courses). The student is required to satisfy the prerequisite for each course attempted. Students seeking to minor must meet with a faculty advisor to design a program based on the students’ needs and program requirements."
+  ],
+  "courses": [
+    "COSC 112",
+    "COSC 113",
+    "COSC 214"
+  ],
+  "sections": [
+    {
+      "heading": "Minor in Computer Science Core Required Courses (21 credits)",
+      "level": 2,
+      "path": [],
+      "credits": "21",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "54084"
+        },
+        {
+          "type": "course",
+          "code": "COSC 113",
+          "title": "Computer Science II",
+          "credits": "4",
+          "coid": "54085"
+        },
+        {
+          "type": "course",
+          "code": "COSC 214",
+          "title": "Data Structures and Algorithms",
+          "credits": "4",
+          "coid": "54089"
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ___ COSC courses at 300 or 400 level 9 Credits",
+          "credits": "9"
+        }
+      ]
+    }
+  ]
+}

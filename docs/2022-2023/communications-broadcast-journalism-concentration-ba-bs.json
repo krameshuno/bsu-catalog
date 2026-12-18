@@ -1,0 +1,742 @@
+{
+  "title": "Communications - Broadcast Journalism Concentration, BA/BS",
+  "degree": "BA/BS",
+  "catalog_year": "2022-2023",
+  "catoid": 17,
+  "poid": 1552,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1552&returnto=1266",
+  "scraped_at": "2026-12-18T20:50:32Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality."
+  ],
+  "courses": [
+    "COMM 101",
+    "COMM 103",
+    "COMM 104",
+    "COMM 240",
+    "COMM 248",
+    "COMM 331",
+    "COMM 341",
+    "COMM 421",
+    "COMM 423",
+    "COMM 425",
+    "COMM 426",
+    "COMM 428",
+    "COMM 429",
+    "COMM 438",
+    "COMM 497"
+  ],
+  "sections": [
+    {
+      "heading": "Communications",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "General Education And Institutional Requirements (46-47 Semester hours) See catalog for the full list of University General Education and Institutional Requirements . General Education Electives must be selected with the help of the student’s academic advisor. Concentrations"
+      ],
+      "items": []
+    },
+    {
+      "heading": "General Education And Institutional Requirements",
+      "level": 3,
+      "path": [
+        "Communications"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "(46-47 Semester hours) See catalog for the full list of University General Education and Institutional Requirements . General Education Electives must be selected with the help of the student’s academic advisor."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Concentrations",
+      "level": 3,
+      "path": [
+        "Communications"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Broadcast Journalism",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "The Broadcast Journalism program provides students with the education and skills needed to pursue a career in a state-of-the-art broadcast news and digital production industry. This entails broadcast news writing and announcing, as well as working with television cameras, producing, and directing television and/or radio news programs. Students will have the opportunity to be involved in producing television programs for BSU-TV and radio programs for WBSU."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Core Requirements (36 semester hours)",
+      "level": 3,
+      "path": [
+        "Broadcast Journalism"
+      ],
+      "credits": "36",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "23738"
+        },
+        {
+          "type": "course",
+          "code": "COMM 103",
+          "title": "Public Speaking",
+          "credits": "3",
+          "coid": "23739"
+        },
+        {
+          "type": "course",
+          "code": "COMM 104",
+          "title": "Voice and Diction",
+          "credits": "3",
+          "coid": "23740"
+        },
+        {
+          "type": "course",
+          "code": "COMM 240",
+          "title": "Introduction to Mass Communications",
+          "credits": "3",
+          "coid": "23745"
+        },
+        {
+          "type": "course",
+          "code": "COMM 248",
+          "title": "Introduction to Broadcast News",
+          "credits": "3",
+          "coid": "23747"
+        },
+        {
+          "type": "course",
+          "code": "COMM 331",
+          "title": "Digital Television Media Production",
+          "credits": "3",
+          "coid": "23755"
+        },
+        {
+          "type": "course",
+          "code": "COMM 341",
+          "title": "Media Ethics",
+          "credits": "3",
+          "coid": "23760"
+        },
+        {
+          "type": "course",
+          "code": "COMM 421",
+          "title": "Broadcast Programming I",
+          "credits": "3",
+          "coid": "23767"
+        },
+        {
+          "type": "course",
+          "code": "COMM 423",
+          "title": "Communication Law, Policy, and Administration",
+          "credits": "3",
+          "coid": "23768"
+        },
+        {
+          "type": "course",
+          "code": "COMM 425",
+          "title": "Digital Radio Production",
+          "credits": "3",
+          "coid": "23770"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "COMM 426",
+              "title": "Digital Radio Production II",
+              "credits": "3",
+              "coid": "23771"
+            },
+            {
+              "type": "course",
+              "code": "COMM 429",
+              "title": "Video Editing",
+              "credits": "3",
+              "coid": "23773"
+            },
+            {
+              "type": "course",
+              "code": "COMM 428",
+              "title": "Television/Film Documentary Production",
+              "credits": "3",
+              "coid": "23772"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "COMM 438",
+          "title": "Internship in Seminar",
+          "credits": "3",
+          "coid": "23778"
+        },
+        {
+          "type": "course",
+          "code": "COMM 497",
+          "title": "Metro Lab News",
+          "credits": "3",
+          "coid": "23779"
+        }
+      ]
+    },
+    {
+      "heading": "Selected Electives",
+      "level": 3,
+      "path": [
+        "Broadcast Journalism"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Students in the Broadcast Journalism subplan must complete 38 credit hours of courses from any discipline."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Sample Program",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "23738"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "23925"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "24011"
+        },
+        {
+          "type": "course",
+          "code": "MATH 127",
+          "title": "Introduction to Mathematical Ideas",
+          "credits": "3",
+          "coid": "24115"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Social Science Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "23926"
+        },
+        {
+          "type": "course",
+          "code": "COMM 103",
+          "title": "Public Speaking",
+          "credits": "3",
+          "coid": "23739"
+        },
+        {
+          "type": "placeholder",
+          "text": "Arts and Humanities Elective I 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "24057"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "24063"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "24064"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 240",
+          "title": "Introduction to Mass Communications",
+          "credits": "3",
+          "coid": "23745"
+        },
+        {
+          "type": "placeholder",
+          "text": "Science Elective I 4 Credits",
+          "credits": "4"
+        },
+        {
+          "type": "placeholder",
+          "text": "Arts and Humanities Elective II 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Technology Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "General Education Elective I 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 248",
+          "title": "Introduction to Broadcast News",
+          "credits": "3",
+          "coid": "23747"
+        },
+        {
+          "type": "placeholder",
+          "text": "General Education Elective II 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "General Education Elective III 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Science Elective II 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Non-Communication Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 331",
+          "title": "Digital Television Media Production",
+          "credits": "3",
+          "coid": "23755"
+        },
+        {
+          "type": "course",
+          "code": "COMM 341",
+          "title": "Media Ethics",
+          "credits": "3",
+          "coid": "23760"
+        },
+        {
+          "type": "placeholder",
+          "text": "Non-Communication Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Non-Communication Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Non-Communication Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 421",
+          "title": "Broadcast Programming I",
+          "credits": "3",
+          "coid": "23767"
+        },
+        {
+          "type": "course",
+          "code": "COMM 423",
+          "title": "Communication Law, Policy, and Administration",
+          "credits": "3",
+          "coid": "23768"
+        },
+        {
+          "type": "placeholder",
+          "text": "Non-Communication Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Non-Communication Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Non-Communication Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 425",
+          "title": "Digital Radio Production",
+          "credits": "3",
+          "coid": "23770"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "COMM 426",
+              "title": "Digital Radio Production II",
+              "credits": "3",
+              "coid": "23771"
+            },
+            {
+              "type": "course",
+              "code": "COMM 428",
+              "title": "Television/Film Documentary Production",
+              "credits": "3",
+              "coid": "23772"
+            },
+            {
+              "type": "course",
+              "code": "COMM 429",
+              "title": "Video Editing",
+              "credits": "3",
+              "coid": "23773"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "Non-Communication Elective 3 Credit",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Non-Communication Elective 3 Credit",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Non-Communication Elective 3 Credit",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 438",
+          "title": "Internship in Seminar",
+          "credits": "3",
+          "coid": "23778"
+        },
+        {
+          "type": "course",
+          "code": "COMM 497",
+          "title": "Metro Lab News",
+          "credits": "3",
+          "coid": "23779"
+        },
+        {
+          "type": "placeholder",
+          "text": "Non-Communication Elective 3 Credit",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Non-Communication Elective 3 Credit",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Non-Communication Elective 3 Credit",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

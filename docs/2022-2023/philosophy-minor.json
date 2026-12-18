@@ -1,0 +1,62 @@
+{
+  "title": "Philosophy Minor",
+  "degree": null,
+  "catalog_year": "2022-2023",
+  "catoid": 17,
+  "poid": 1588,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1588&returnto=1266",
+  "scraped_at": "2026-12-18T20:52:40Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "The philosophy curriculum is multicultural and promotes a critical understanding of the foundations of the humanities and the natural sciences. A thematic and historical approach is used to study the fundamental features of the universe (metaphysics), how one knows (epistemology), and how one ought to live (ethics). GOVT 315 and GOVT 316 may be used as philosophy electives.",
+    "Students who wish to complete the minor in philosophy must earn a grade of “C” or higher in all philosophy courses."
+  ],
+  "courses": [
+    "PHIL 101",
+    "PHIL 103"
+  ],
+  "sections": [
+    {
+      "heading": "Core Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PHIL 101",
+          "title": "Introduction to Philosophy",
+          "credits": "3",
+          "coid": "24585"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 103",
+          "title": "Introduction to the Principles of Reasoning",
+          "credits": "3",
+          "coid": "24586"
+        },
+        {
+          "type": "placeholder",
+          "text": "PHIL ___ Philosophy Electives 9 Credits",
+          "credits": "9"
+        }
+      ]
+    },
+    {
+      "heading": "Total Semester Hours: 15",
+      "level": 3,
+      "path": [
+        "Core Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

@@ -1,0 +1,1039 @@
+{
+  "title": "Data Science, BS",
+  "degree": "BS",
+  "catalog_year": "2026-2027",
+  "catoid": 35,
+  "poid": 4089,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=35&poid=4089&returnto=2417",
+  "scraped_at": "2026-12-18T21:13:49Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Data Scientists are typically involved with designing data modeling processes and creating algorithms and predictive models to extract the information needed by an organization to solve complex problems. Data analysts examine large datasets to identify trends, develop charts, and create visual presentations to help businesses make more strategic decisions. There are several titles for data analysts, including but not limited to database analyst, business analyst, and market research.",
+    "Five years after completing the Data Science program, students will:",
+    "1. Apply computing, mathematical, and statistical skills, practical tools, and techniques in data science to solve real-world problems to facilitate successful careers in data science and related fields.",
+    "2. Demonstrate the ability to communicate effectively and professionally, individually and in team environments, with colleagues and clients of varying backgrounds.",
+    "3. Demonstrate an ability to improve and expand career skills through graduate studies, continuing self-directed learning, and professional development.",
+    "Graduates of the program will have the ability to:"
+  ],
+  "courses": [
+    "BIOL 102",
+    "BIOL 209",
+    "BIOL 324",
+    "CHEM 107",
+    "COMM 101",
+    "COSC 111",
+    "COSC 112",
+    "COSC 113",
+    "COSC 208",
+    "COSC 211",
+    "COSC 214",
+    "COSC 311",
+    "COSC 369",
+    "COSC 381",
+    "COSC 414",
+    "COSC 418",
+    "COSC 428",
+    "COSC 429",
+    "COSC 431",
+    "COSC 439",
+    "COSC 470",
+    "COSC 471",
+    "COSC 473",
+    "COSC 474",
+    "COSC 476",
+    "COSC 477",
+    "COSC 478",
+    "COSC 482",
+    "ENGL 101",
+    "ENGL 102",
+    "ENGL 362",
+    "FRSE 101",
+    "HEED 102",
+    "HEED 200",
+    "HIST 114",
+    "HIST 115",
+    "IDIS 210",
+    "MATH 155",
+    "MATH 225",
+    "MATH 226",
+    "MATH 228",
+    "PHYS 271",
+    "PHYS 272"
+  ],
+  "sections": [
+    {
+      "heading": "Data Science Major Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Required Courses (54 credits)",
+      "level": 3,
+      "path": [
+        "Data Science Major Requirements"
+      ],
+      "credits": "54",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 111",
+          "title": "Fundamentals of Computer Science and Data Concepts",
+          "credits": "3",
+          "coid": "54083"
+        },
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "54084"
+        },
+        {
+          "type": "course",
+          "code": "COSC 113",
+          "title": "Computer Science II",
+          "credits": "4",
+          "coid": "54085"
+        },
+        {
+          "type": "course",
+          "code": "COSC 211",
+          "title": "Programming for Data Science",
+          "credits": "3",
+          "coid": "55374"
+        },
+        {
+          "type": "course",
+          "code": "COSC 214",
+          "title": "Data Structures and Algorithms",
+          "credits": "4",
+          "coid": "54089"
+        },
+        {
+          "type": "course",
+          "code": "COSC 311",
+          "title": "Data Science",
+          "credits": "3",
+          "coid": "55352"
+        },
+        {
+          "type": "course",
+          "code": "COSC 369",
+          "title": "Software Engineering",
+          "credits": "3",
+          "coid": "54111"
+        },
+        {
+          "type": "course",
+          "code": "COSC 381",
+          "title": "Cloud Essentials for Developers",
+          "credits": "3",
+          "coid": "55408"
+        },
+        {
+          "type": "course",
+          "code": "COSC 428",
+          "title": "Design and Analysis of Algorithms",
+          "credits": "3",
+          "coid": "54104"
+        },
+        {
+          "type": "course",
+          "code": "COSC 429",
+          "title": "Data Visualization",
+          "credits": "3",
+          "coid": "55369"
+        },
+        {
+          "type": "course",
+          "code": "COSC 431",
+          "title": "Database Management",
+          "credits": "3",
+          "coid": "54102"
+        },
+        {
+          "type": "course",
+          "code": "COSC 439",
+          "title": "Big Data Systems",
+          "credits": "3",
+          "coid": "55351"
+        },
+        {
+          "type": "course",
+          "code": "COSC 470",
+          "title": "Data Privacy, Ethics and Professionalism",
+          "credits": "3",
+          "coid": "55378"
+        },
+        {
+          "type": "course",
+          "code": "COSC 473",
+          "title": "Artificial Intelligence",
+          "credits": "3",
+          "coid": "54109"
+        },
+        {
+          "type": "course",
+          "code": "COSC 474",
+          "title": "Machine Learning and Discovery",
+          "credits": "3",
+          "coid": "54110"
+        },
+        {
+          "type": "course",
+          "code": "COSC 478",
+          "title": "Deep Learning for Visual Recognition",
+          "credits": "3",
+          "coid": "55381"
+        },
+        {
+          "type": "course",
+          "code": "COSC 482",
+          "title": "Data Science in Context",
+          "credits": "3",
+          "coid": "55382"
+        },
+        {
+          "type": "note",
+          "text": "Note: COSC 190 Intermediate Computer Programming may be used in place of COSC 112 and COSC 113 by (1) students with transfer credit for COSC 190, and (2) entering students with a strong programming background and consent of the instructor."
+        }
+      ]
+    },
+    {
+      "heading": "Supporting Courses (28 credits)",
+      "level": 3,
+      "path": [
+        "Data Science Major Requirements"
+      ],
+      "credits": "28",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 155",
+          "title": "Introduction to Probability & Statistics",
+          "credits": "3",
+          "coid": "54431"
+        },
+        {
+          "type": "course",
+          "code": "MATH 225",
+          "title": "Calculus I",
+          "credits": "4",
+          "coid": "54427"
+        },
+        {
+          "type": "course",
+          "code": "MATH 226",
+          "title": "Calculus II",
+          "credits": "4",
+          "coid": "54428"
+        },
+        {
+          "type": "course",
+          "code": "MATH 228",
+          "title": "Linear Algebra",
+          "credits": "3",
+          "coid": "54429"
+        },
+        {
+          "type": "course",
+          "code": "COSC 208",
+          "title": "Discrete Structures",
+          "credits": "3",
+          "coid": "54087"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 362",
+          "title": "Tech & Report Writing",
+          "credits": "3",
+          "coid": "54267"
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ___ Life Science BIOL Elective such as:",
+          "credits": null
+        },
+        {
+          "type": "course",
+          "code": "BIOL 102",
+          "title": "Introductory Biology",
+          "credits": "4",
+          "coid": "53956"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Physical Science CHEM or PHYS elective such as:",
+          "credits": null
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "CHEM 107",
+              "title": "General Chemistry I",
+              "credits": "4",
+              "coid": "54025"
+            },
+            {
+              "type": "course",
+              "code": "PHYS 271",
+              "title": "General Physics I",
+              "credits": "4",
+              "coid": "54908"
+            },
+            {
+              "type": "course",
+              "code": "PHYS 272",
+              "title": "General Physics II",
+              "credits": "4",
+              "coid": "54909"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Data Science Electives (12 credits)",
+      "level": 3,
+      "path": [
+        "Data Science Major Requirements"
+      ],
+      "credits": "12",
+      "sample_plan": false,
+      "notes": [
+        "Select 4 of the following courses:"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 209",
+          "title": "General Genetics",
+          "credits": "4",
+          "coid": "53965"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 324",
+          "title": "General Bioinformatics",
+          "credits": "3",
+          "coid": "55299"
+        },
+        {
+          "type": "course",
+          "code": "COSC 414",
+          "title": "Operating Systems",
+          "credits": "3",
+          "coid": "54100"
+        },
+        {
+          "type": "course",
+          "code": "COSC 418",
+          "title": "Principles of Computer Graphics",
+          "credits": "3",
+          "coid": "54101"
+        },
+        {
+          "type": "course",
+          "code": "COSC 471",
+          "title": "Social Network Analysis",
+          "credits": "3",
+          "coid": "55379"
+        },
+        {
+          "type": "course",
+          "code": "COSC 476",
+          "title": "Natural Language Processing",
+          "credits": "3",
+          "coid": "55380"
+        },
+        {
+          "type": "course",
+          "code": "COSC 477",
+          "title": "Virtual Reality and its Principles",
+          "credits": "3",
+          "coid": "55137"
+        }
+      ]
+    },
+    {
+      "heading": "General Education and Institutional Requirements (24 credits)",
+      "level": 2,
+      "path": [],
+      "credits": "24",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Institutional Requirements (6 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements (24 credits)"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Seminar (3 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements (24 credits)",
+        "Institutional Requirements (6 semester hours)"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "54313"
+        },
+        {
+          "type": "placeholder",
+          "text": "Freshman Seminar (FRSE 101) is required for all entering freshmen and for all transfer students with fewer than 12 credits.",
+          "credits": "12"
+        }
+      ]
+    },
+    {
+      "heading": "Health and Wellness (3 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements (24 credits)",
+        "Institutional Requirements (6 semester hours)"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [
+        "Choose one of the General Education courses designated for this category."
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "54359"
+        },
+        {
+          "type": "course",
+          "code": "HEED 200",
+          "title": "Fundamentals of Sex Education",
+          "credits": "3",
+          "coid": "54360"
+        },
+        {
+          "type": "course",
+          "code": "IDIS 210",
+          "title": "Women’s Health Issues",
+          "credits": "3",
+          "coid": "54849"
+        }
+      ]
+    },
+    {
+      "heading": "General Education Requirements (18 credits)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements (24 credits)"
+      ],
+      "credits": "18",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "English Composition (6 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements (24 credits)",
+        "General Education Requirements (18 credits)"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "54227"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "54228"
+        }
+      ]
+    },
+    {
+      "heading": "Arts and Humanities (6 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements (24 credits)",
+        "General Education Requirements (18 credits)"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [
+        "Choose from designated General Education courses in art, literature, modern languages, music, philosophy, and theater. (The Arts and Humanities Elective must be in a discipline other than COMM)."
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "54040"
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ___ Arts and Humanities Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Social Science (6 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements (24 credits)",
+        "General Education Requirements (18 credits)"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [
+        "Choose from designated General Education courses in anthropology, economics, geography, political science, psychology, social work, sociology, or interdisciplinary social science. (The Social Sciences Elective must be in a discipline other than HIST.)"
+      ],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "54365"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "54366"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Social Sciences Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements (24 credits)",
+        "General Education Requirements (18 credits)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Science (7-8 semester hours), Mathematics (3 semester hours), and Technology (3 semester hours) General Education Requirements are satisfied by taking the required courses."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Free General Education Electives (9 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements (24 credits)",
+        "General Education Requirements (18 credits)"
+      ],
+      "credits": "9",
+      "sample_plan": false,
+      "notes": [
+        "Free General Education Electives are usually satisfied by courses in Technology, courses in Mathematics, and courses in Science. Additional Free General Education Electives, if needed, are chosen, with Department advisement, from designated General Education courses in any category."
+      ],
+      "items": []
+    },
+    {
+      "heading": "General Electives",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements (24 credits)",
+        "General Education Requirements (18 credits)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "The remaining credits needed to make the total at least 120 should be chosen by the student in consultation with a Department advisor."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Sample Program",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [
+        "This is a sample only. Most students will not follow the sample exactly as shown. It is very important that students consult regularly with their departmental advisor, to determine their best program."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester (15 semester hours)",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": "15",
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 111",
+          "title": "Fundamentals of Computer Science and Data Concepts",
+          "credits": "3",
+          "coid": "54083"
+        },
+        {
+          "type": "course",
+          "code": "MATH 155",
+          "title": "Introduction to Probability & Statistics",
+          "credits": "3",
+          "coid": "54431"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "54227"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "54313"
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "54040"
+        }
+      ]
+    },
+    {
+      "heading": "Second Semester (14 semester hours)",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": "14",
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 211",
+          "title": "Programming for Data Science",
+          "credits": "3",
+          "coid": "55374"
+        },
+        {
+          "type": "course",
+          "code": "MATH 225",
+          "title": "Calculus I",
+          "credits": "4",
+          "coid": "54427"
+        },
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "54084"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "54228"
+        }
+      ]
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester (14 semester hours)",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": "14",
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 113",
+          "title": "Computer Science II",
+          "credits": "4",
+          "coid": "54085"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "54365"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "54366"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "COSC 311",
+          "title": "Data Science",
+          "credits": "3",
+          "coid": "55352"
+        },
+        {
+          "type": "course",
+          "code": "MATH 226",
+          "title": "Calculus II",
+          "credits": "4",
+          "coid": "54428"
+        }
+      ]
+    },
+    {
+      "heading": "Second Semester (16 semester hours)",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": "16",
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 208",
+          "title": "Discrete Structures",
+          "credits": "3",
+          "coid": "54087"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___Arts and Humanities Gen Ed Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Health and Wellness Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "COSC 214",
+          "title": "Data Structures and Algorithms",
+          "credits": "4",
+          "coid": "54089"
+        },
+        {
+          "type": "course",
+          "code": "MATH 228",
+          "title": "Linear Algebra",
+          "credits": "3",
+          "coid": "54429"
+        }
+      ]
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester (16 semester hours)",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": "16",
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 381",
+          "title": "Cloud Essentials for Developers",
+          "credits": "3",
+          "coid": "55408"
+        },
+        {
+          "type": "course",
+          "code": "COSC 428",
+          "title": "Design and Analysis of Algorithms",
+          "credits": "3",
+          "coid": "54104"
+        },
+        {
+          "type": "course",
+          "code": "COSC 431",
+          "title": "Database Management",
+          "credits": "3",
+          "coid": "54102"
+        },
+        {
+          "type": "course",
+          "code": "COSC 473",
+          "title": "Artificial Intelligence",
+          "credits": "3",
+          "coid": "54109"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Life Science BIOL elective such as:",
+          "credits": null
+        },
+        {
+          "type": "course",
+          "code": "BIOL 102",
+          "title": "Introductory Biology",
+          "credits": "4",
+          "coid": "53956"
+        }
+      ]
+    },
+    {
+      "heading": "Second Semester (15 semester hours)",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": "15",
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 369",
+          "title": "Software Engineering",
+          "credits": "3",
+          "coid": "54111"
+        },
+        {
+          "type": "course",
+          "code": "COSC 429",
+          "title": "Data Visualization",
+          "credits": "3",
+          "coid": "55369"
+        },
+        {
+          "type": "course",
+          "code": "COSC 439",
+          "title": "Big Data Systems",
+          "credits": "3",
+          "coid": "55351"
+        },
+        {
+          "type": "course",
+          "code": "COSC 474",
+          "title": "Machine Learning and Discovery",
+          "credits": "3",
+          "coid": "54110"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 362",
+          "title": "Tech & Report Writing",
+          "credits": "3",
+          "coid": "54267"
+        }
+      ]
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester (14 semester hours)",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": "14",
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 478",
+          "title": "Deep Learning for Visual Recognition",
+          "credits": "3",
+          "coid": "55381"
+        },
+        {
+          "type": "course",
+          "code": "COSC 470",
+          "title": "Data Privacy, Ethics and Professionalism",
+          "credits": "3",
+          "coid": "55378"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Data Science Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Data Science Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Free Elective 2 Credits",
+          "credits": "2"
+        }
+      ]
+    },
+    {
+      "heading": "Second Semester (16 semester hours)",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": "16",
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "___ ___Physical Science CHEM elective such as:",
+          "credits": null
+        },
+        {
+          "type": "course",
+          "code": "CHEM 107",
+          "title": "General Chemistry I",
+          "credits": "4",
+          "coid": "54025"
+        },
+        {
+          "type": "course",
+          "code": "COSC 482",
+          "title": "Data Science in Context",
+          "credits": "3",
+          "coid": "55382"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___Social Science/Behavioral Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___Data Science Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___Data Science Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "The Department reserves the right to specify suitable General Education courses, in keeping with COMAR, for its majors."
+      ],
+      "items": []
+    }
+  ]
+}

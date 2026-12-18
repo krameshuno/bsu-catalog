@@ -1,0 +1,162 @@
+{
+  "title": "History Minor",
+  "degree": null,
+  "catalog_year": "2023-2024",
+  "catoid": 20,
+  "poid": 1909,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=20&poid=1909&returnto=1430",
+  "scraped_at": "2026-12-18T20:58:09Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "The minor in history consists of 18 credit hours, and it is based on the following: HIST 114 or HIST 115(General Education Requirement), two history survey courses, and three upper level elective courses (300/400 level courses). The core requirements serve as prerequisites for the upper level elective courses (300 and 400 level in Africa, Europe or United States) that the student may select as part of his minor. Before a student takes certain upper level courses, he must have completed survey courses among the core requirements. For instance, in order to take upper level courses in the United States, the student must have completed at least one United States survey courses. Moreover, in order to take upper level courses in either Africa or Europe, the student must have completed at least one World Civilization survey courses.",
+    "Students who wish to minor in history must earn a “C” or higher in all history courses."
+  ],
+  "courses": [
+    "HIST 110",
+    "HIST 111",
+    "HIST 114",
+    "HIST 115",
+    "HIST 201",
+    "HIST 202"
+  ],
+  "sections": [
+    {
+      "heading": "History Minor",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "28263"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "28264"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Total: 3",
+      "level": 3,
+      "path": [
+        "History Minor"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Survey Courses (any two)",
+      "level": 3,
+      "path": [
+        "History Minor"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 110",
+              "title": "World Civilization to 1500",
+              "credits": "3",
+              "coid": "28261"
+            },
+            {
+              "type": "course",
+              "code": "HIST 111",
+              "title": "World Civilization Since 1500",
+              "credits": "3",
+              "coid": "28262"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 201",
+              "title": "United States History to 1865",
+              "credits": "3",
+              "coid": "28265"
+            },
+            {
+              "type": "course",
+              "code": "HIST 202",
+              "title": "United States History Since 1865",
+              "credits": "3",
+              "coid": "28266"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Total: 6",
+      "level": 4,
+      "path": [
+        "History Minor",
+        "Survey Courses (any two)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Upper Level Elective Courses (any three)",
+      "level": 3,
+      "path": [
+        "History Minor"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "The upper level course selections are from the following areas: Africa, Europe, and the United States."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Total: 9",
+      "level": 4,
+      "path": [
+        "History Minor",
+        "Upper Level Elective Courses (any three)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Total Semester Hours: 18",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

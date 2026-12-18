@@ -1,0 +1,1208 @@
+{
+  "title": "Visual Communication, Digital and Media Arts (VCDMA)- Digital Media Arts Concentration, BS (DMA)",
+  "degree": null,
+  "catalog_year": "2022-2023",
+  "catoid": 17,
+  "poid": 1572,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1572&returnto=1266",
+  "scraped_at": "2026-12-18T20:50:25Z",
+  "parser_version": 1,
+  "total_credits": 122,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "The Digital Media Arts (DMA) concentration prepares students for careers in visual arts and exhibition, by combining digital arts and technology with traditional art making and research. Students may seek to integrate experimental design, drawing/illustration, painting, sculpture, video, photography, and installation with visual communication and new media. This r concentration is ideal for the student who may come from a background in traditional media such as painting for example but also would like to combine this medium with digital art, new media, mixed media, video, etc. This would also be ideal for a student that does not desire to enter a career in graphic design per se (print & web) and for those who seek ways to conduct research balanced with art making, technology, and exploration. The objectives of the new concentration are to prepare graduates to enter a career as a professional visual artist, with an emphasis on digital media, museums, and gallery exhibitions.",
+    "Expected student learning outcomes. After successful completion of coursework, portfolio reviews, exhibitions internships, senior thesis projects, students will be able to:"
+  ],
+  "courses": [
+    "ART 200",
+    "ART 301",
+    "ART 302",
+    "ART 404",
+    "ART 405",
+    "COMM 336",
+    "COSC 110",
+    "COSC 111",
+    "COSC 112",
+    "COSC 113",
+    "CTEC 111",
+    "CTEC 114",
+    "CTEC 125",
+    "ENGL 101",
+    "ENGL 102",
+    "ENGL 253",
+    "ENGL 265",
+    "ENGL 333",
+    "FRSE 101",
+    "HEED 102",
+    "HEED 200",
+    "HIST 114",
+    "HIST 115",
+    "IDIS 210",
+    "MATH 127",
+    "MKTG 335",
+    "MKTG 341",
+    "MKTG 350",
+    "MKTG 420",
+    "MUSC 110",
+    "MUSC 345",
+    "MUSC 409",
+    "THEA 100",
+    "THEA 105",
+    "THEA 322",
+    "THEA 409",
+    "THEA 441",
+    "VCDM 219",
+    "VCDM 230",
+    "VCDM 231",
+    "VCDM 340",
+    "VCDM 365",
+    "VCDM 367",
+    "VCDM 394",
+    "VCDM 407",
+    "VCDM 408",
+    "VCDM 419",
+    "VCDM 470",
+    "VCDM 491",
+    "VCDM 498"
+  ],
+  "sections": [
+    {
+      "heading": "General Education And Institutional Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "See the full list of University General Education and Institutional Requirements for all options.",
+        "Requirements English Composition (6 semester hours) ENGL 101 - Expository Writing 3 Credits ENGL 102 - Argument and Research 3 Credits Arts and Humanities (6 semester hours) ____ ___ Arts and Humanities Electives 3 Credits (Students with a Studio Arts Concentration will take ART 101) ____ ___ Arts and Humanities Electives 3 Credits Sciences (7-8 semester hours; at least one of which shall be a laboratory course) ____ ___ Science Elective 3/4 Credits ____ ___ Science Elective w/laboratory course 4 Credits Mathematics (3 semester hours) - choose one MATH 127 - Introduction to Mathematical Ideas 3 Credits or other approved course above MATH 99 (i.e., MATH 118, MATH 125, etc.) Social & Behavioral Sciences (6 semester hours) _____ _____ Social/Behavioral Elective 3 Credits HIST 114 - African American History to 1865 3 Credits or HIST 115 - African American History Since 1865 3 Credits Technology (3 semester hours) - choose one COSC 110 - Computer Literacy and Applications 3 Credits COSC 111 - Fundamentals of Computer Science and Data Concepts 3 Credits COSC 112 - Computer Science I 4 Credits COSC 113 - Computer Science II 4 Credits CTEC 111 - Cybersecurity for All 3 Credits CTEC 114 - Computing Tools and Environments 3 Credits CTEC 125 - Intro to Python Programming 3 Credits Free General Education Electives (9 semester hours) Bachelor of Science (BS) degree: 9 semester credits. Bachelor of Arts (BA) degree: 12 semester credits of a foreign language. Selected courses chosen from any category within the General Education Course List. See advisor and refer to catalog for approved courses. Institutional Requirements (6 semester hours) FRSE 101 - Freshman Seminar 3 Credits * IDIS 210 - Women’s Health Issues 3 Credits or HEED 102 - Life and Health 3 Credits or HEED 200 - Fundamentals of Sex Education 3 Credits Total General Education and Institutional Requirements: 46 semester hours Note: All Fine Arts, Theatre Arts and VCDMA majors must pass all major courses (ART, ENGL, VCDM, THEA, MGMT, MKTG, MUSC & THEA) w/grade of “C” or better; maintain a 2.0 GPA in major *Transfer students bringing in 12 credits or more can substitute the Freshman Seminar requirement"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Requirements",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "English Composition (6 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "23925"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "23926"
+        }
+      ]
+    },
+    {
+      "heading": "Arts and Humanities (6 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ___ Arts and Humanities Electives 3 Credits (Students with a Studio Arts Concentration will take ART 101)",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Arts and Humanities Electives 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Sciences (7-8 semester hours; at least one of which shall be a laboratory course)",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "Requirements"
+      ],
+      "credits": "7-8",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ ___ Science Elective 3/4 Credits",
+          "credits": "3/4"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Science Elective w/laboratory course 4 Credits",
+          "credits": "4"
+        }
+      ]
+    },
+    {
+      "heading": "Mathematics (3 semester hours) - choose one",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 127",
+          "title": "Introduction to Mathematical Ideas",
+          "credits": "3",
+          "coid": "24115"
+        }
+      ]
+    },
+    {
+      "heading": "Social & Behavioral Sciences (6 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "_____ _____ Social/Behavioral Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "24063"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "24064"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Technology (3 semester hours) - choose one",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 110",
+          "title": "Computer Literacy and Applications",
+          "credits": "3",
+          "coid": "23780"
+        },
+        {
+          "type": "course",
+          "code": "COSC 111",
+          "title": "Fundamentals of Computer Science and Data Concepts",
+          "credits": "3",
+          "coid": "23781"
+        },
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "23782"
+        },
+        {
+          "type": "course",
+          "code": "COSC 113",
+          "title": "Computer Science II",
+          "credits": "4",
+          "coid": "23783"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 111",
+          "title": "Cybersecurity for All",
+          "credits": "3",
+          "coid": "24974"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 114",
+          "title": "Computing Tools and Environments",
+          "credits": "3",
+          "coid": "23824"
+        },
+        {
+          "type": "course",
+          "code": "CTEC 125",
+          "title": "Intro to Python Programming",
+          "credits": "3",
+          "coid": "23825"
+        }
+      ]
+    },
+    {
+      "heading": "Free General Education Electives (9 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "Requirements"
+      ],
+      "credits": "9",
+      "sample_plan": false,
+      "notes": [
+        "Bachelor of Science (BS) degree: 9 semester credits. Bachelor of Arts (BA) degree: 12 semester credits of a foreign language. Selected courses chosen from any category within the General Education Course List. See advisor and refer to catalog for approved courses."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Institutional Requirements (6 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education And Institutional Requirements",
+        "Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "24011"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "IDIS 210",
+              "title": "Women’s Health Issues",
+              "credits": "3",
+              "coid": "24547"
+            },
+            {
+              "type": "course",
+              "code": "HEED 102",
+              "title": "Life and Health",
+              "credits": "3",
+              "coid": "24057"
+            },
+            {
+              "type": "course",
+              "code": "HEED 200",
+              "title": "Fundamentals of Sex Education",
+              "credits": "3",
+              "coid": "24058"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Total General Education and Institutional Requirements: 46 semester hours",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "46",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Note:",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "All Fine Arts, Theatre Arts and VCDMA majors must pass all major courses (ART, ENGL, VCDM, THEA, MGMT, MKTG, MUSC & THEA) w/grade of “C” or better; maintain a 2.0 GPA in major",
+        "*Transfer students bringing in 12 credits or more can substitute the Freshman Seminar requirement"
+      ],
+      "items": []
+    },
+    {
+      "heading": "DPFA Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "VCDMA Foundation Requirements VCDM 230 - Introduction to Computer Graphics 3 Credits VCDM 231 - Visual Literacy: Elements of Design, Color, and Typography 3 Credits VCDMA Requirements VCDM 340 - Visual Communication 3 Credits VCDM 491 - Internship in Art and Visual Communication 1 Credits VCDM 498 - Senior Thesis & Exhibition 1 - 3 Credits Credits VCDMA Portfolio Reviews, Internship and Senior Thesis Requirements VCDM 219 - Portfolio Review & Assessment I 0 Credits VCDM 419 - Portfolio & Assessment II 0 Credits VCDM 491 - Internship in Art and Visual Communication 1 Credits VCDM 498 - Senior Thesis & Exhibition 1 - 3 Credits Credits 10-20 works of art/design, media, fashion collection, short film/animation, etc. (see concentration and advisor or program coordinator for information). ART/VCDM History Requirements (12 credits, 4 courses total) ART 200 - African Art: Past and Present 3 Credits Art 253 - History of Photography 3 Credits ART 301 - Art History I (Prehistoric through Gothic) 3 Credits ART 302 - Art History II (Renaissance Through Romantic) 3 Credits ART 404 - History of Modern Art 3 Credits ART 405 - African American Art History 3 Credits VCDM 365 - History of Fashion 3 Credits VCDM 367 - Design History 3 Credits VCDM 394 - History of Animation 3 Credits VCDM 407 - African American Cinema 3 Credits VCDM 408 - Visual Culture 3 Credits *Consult with advisor and based on specifica area of concentration Suggested Additional Coursework (Not Required) MKTG 341 - Entertainment Marketing 3 Credits MKTG 335 - Retailing 3 Credits MKTG 350 - Fashion Marketing 3 Credits MKTG 420 - Social Media Marketing 3 Credits ENGL 253 - Studies in Popular Culture 3 Credits ENGL 265 - Social Identity and Dress in the United States 3 Credits ENGL 333 - Graphic Novels 3 Credits COMM 336 - Advertising Promotion 3 Credits * Consult with Advisor or Program Coordinator. Note: All VCDMA majors must pass all major courses (ART, ENGL, VCDM, THEA, MGMT, MKTG, MUSC & THEA) w/grade of “C” or better; maintain a 2.0 GPA in major"
+      ],
+      "items": [
+        {
+          "type": "note",
+          "text": "Choose Two MUSC courses from the following:"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 110",
+          "title": "Introduction to Electronic Music",
+          "credits": "3",
+          "coid": "24503"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 345",
+          "title": "Black American Music",
+          "credits": "3",
+          "coid": "24530"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 409",
+          "title": "Black Contemporary Music",
+          "credits": "3",
+          "coid": "24940"
+        },
+        {
+          "type": "note",
+          "text": "Choose Two THEA courses from the following:"
+        },
+        {
+          "type": "course",
+          "code": "THEA 100",
+          "title": "Acting (For Non Majors)",
+          "credits": "3",
+          "coid": "24749"
+        },
+        {
+          "type": "course",
+          "code": "THEA 105",
+          "title": "Introduction to Theatre",
+          "credits": "3",
+          "coid": "24753"
+        },
+        {
+          "type": "course",
+          "code": "THEA 441",
+          "title": "Scene Design",
+          "credits": "3",
+          "coid": "24805"
+        },
+        {
+          "type": "course",
+          "code": "THEA 322",
+          "title": "Costume Design I",
+          "credits": "3",
+          "coid": "24785"
+        },
+        {
+          "type": "course",
+          "code": "THEA 409",
+          "title": "Hip-Hop Theatre",
+          "credits": "3",
+          "coid": "24931"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "VCDM 470",
+              "title": "Self Promotion and Marketing for the Arts",
+              "credits": "3",
+              "coid": "23605"
+            },
+            {
+              "type": "course",
+              "code": "MKTG 350",
+              "title": "Fashion Marketing",
+              "credits": "3",
+              "coid": "24830"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "VCDMA Foundation Requirements",
+      "level": 3,
+      "path": [
+        "DPFA Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "VCDM 230",
+          "title": "Introduction to Computer Graphics",
+          "credits": "3",
+          "coid": "23579"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 231",
+          "title": "Visual Literacy: Elements of Design, Color, and Typography",
+          "credits": "3",
+          "coid": "23580"
+        }
+      ]
+    },
+    {
+      "heading": "VCDMA Requirements",
+      "level": 3,
+      "path": [
+        "DPFA Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "VCDM 340",
+          "title": "Visual Communication",
+          "credits": "3",
+          "coid": "23592"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 491",
+          "title": "Internship in Art and Visual Communication",
+          "credits": "1",
+          "coid": "24980"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 498",
+          "title": "Senior Thesis & Exhibition",
+          "credits": "1-3",
+          "coid": "24981"
+        }
+      ]
+    },
+    {
+      "heading": "VCDMA Portfolio Reviews, Internship and Senior Thesis Requirements",
+      "level": 3,
+      "path": [
+        "DPFA Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "VCDM 219",
+          "title": "Portfolio Review & Assessment I",
+          "credits": "0",
+          "coid": "24814"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 419",
+          "title": "Portfolio & Assessment II",
+          "credits": "0",
+          "coid": "24822"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 491",
+          "title": "Internship in Art and Visual Communication",
+          "credits": "1",
+          "coid": "24980"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 498",
+          "title": "Senior Thesis & Exhibition",
+          "credits": "1-3",
+          "coid": "24981"
+        },
+        {
+          "type": "note",
+          "text": "10-20 works of art/design, media, fashion collection, short film/animation, etc. (see concentration and advisor or program coordinator for information)."
+        }
+      ]
+    },
+    {
+      "heading": "ART/VCDM History Requirements (12 credits, 4 courses total)",
+      "level": 3,
+      "path": [
+        "DPFA Requirements"
+      ],
+      "credits": "12",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ART 200",
+          "title": "African Art: Past and Present",
+          "credits": "3",
+          "coid": "24813"
+        },
+        {
+          "type": "course",
+          "code": "Art 253 - History of Photography",
+          "title": "",
+          "credits": "3",
+          "coid": "24911"
+        },
+        {
+          "type": "course",
+          "code": "ART 301",
+          "title": "Art History I (Prehistoric through Gothic)",
+          "credits": "3",
+          "coid": "23586"
+        },
+        {
+          "type": "course",
+          "code": "ART 302",
+          "title": "Art History II (Renaissance Through Romantic)",
+          "credits": "3",
+          "coid": "23587"
+        },
+        {
+          "type": "course",
+          "code": "ART 404",
+          "title": "History of Modern Art",
+          "credits": "3",
+          "coid": "23602"
+        },
+        {
+          "type": "course",
+          "code": "ART 405",
+          "title": "African American Art History",
+          "credits": "3",
+          "coid": "23603"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 365",
+          "title": "History of Fashion",
+          "credits": "3",
+          "coid": "24815"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 367",
+          "title": "Design History",
+          "credits": "3",
+          "coid": "24816"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 394",
+          "title": "History of Animation",
+          "credits": "3",
+          "coid": "24821"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 407",
+          "title": "African American Cinema",
+          "credits": "3",
+          "coid": "24943"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 408",
+          "title": "Visual Culture",
+          "credits": "3",
+          "coid": "23604"
+        },
+        {
+          "type": "note",
+          "text": "*Consult with advisor and based on specifica area of concentration"
+        }
+      ]
+    },
+    {
+      "heading": "Suggested Additional Coursework (Not Required)",
+      "level": 3,
+      "path": [
+        "DPFA Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MKTG 341",
+          "title": "Entertainment Marketing",
+          "credits": "3",
+          "coid": "24872"
+        },
+        {
+          "type": "course",
+          "code": "MKTG 335",
+          "title": "Retailing",
+          "credits": "3",
+          "coid": "24204"
+        },
+        {
+          "type": "course",
+          "code": "MKTG 350",
+          "title": "Fashion Marketing",
+          "credits": "3",
+          "coid": "24830"
+        },
+        {
+          "type": "course",
+          "code": "MKTG 420",
+          "title": "Social Media Marketing",
+          "credits": "3",
+          "coid": "24874"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 253",
+          "title": "Studies in Popular Culture",
+          "credits": "3",
+          "coid": "23933"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 265",
+          "title": "Social Identity and Dress in the United States",
+          "credits": "3",
+          "coid": "25000"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 333",
+          "title": "Graphic Novels",
+          "credits": "3",
+          "coid": "24946"
+        },
+        {
+          "type": "course",
+          "code": "COMM 336",
+          "title": "Advertising Promotion",
+          "credits": "3",
+          "coid": "23759"
+        },
+        {
+          "type": "note",
+          "text": "* Consult with Advisor or Program Coordinator."
+        }
+      ]
+    },
+    {
+      "heading": "Note: All VCDMA majors must pass all major courses (ART, ENGL, VCDM, THEA, MGMT, MKTG, MUSC & THEA) w/grade of “C” or better; maintain a 2.0 GPA in major",
+      "level": 3,
+      "path": [
+        "DPFA Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Digital Media Arts Concentration (DMA)",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sample Program",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester (15 Credits)",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": "15",
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ART 101",
+          "title": "2D Design",
+          "credits": "3",
+          "coid": "23569"
+        },
+        {
+          "type": "course",
+          "code": "ART 110",
+          "title": "Introduction to Drawing",
+          "credits": "3",
+          "coid": "23572"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "23925"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "24011"
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "23738"
+        }
+      ]
+    },
+    {
+      "heading": "Second Semester (15 Credits)",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": "15",
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ART 111",
+          "title": "Life Drawing",
+          "credits": "3",
+          "coid": "23573"
+        },
+        {
+          "type": "course",
+          "code": "ART 200",
+          "title": "African Art: Past and Present",
+          "credits": "3",
+          "coid": "24813"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "23926"
+        },
+        {
+          "type": "course",
+          "code": "COSC 111",
+          "title": "Fundamentals of Computer Science and Data Concepts",
+          "credits": "3",
+          "coid": "23781"
+        },
+        {
+          "type": "course",
+          "code": "THEA 105",
+          "title": "Introduction to Theatre",
+          "credits": "3",
+          "coid": "24753"
+        }
+      ]
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester (15 Credits)",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": "15",
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "VCDM 230",
+          "title": "Introduction to Computer Graphics",
+          "credits": "3",
+          "coid": "23579"
+        },
+        {
+          "type": "course",
+          "code": "ART 311",
+          "title": "Sculpture (Carving)",
+          "credits": "3",
+          "coid": "23589"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 213",
+          "title": "Cinema of Africa and the African Diaspora",
+          "credits": "3",
+          "coid": "23930"
+        },
+        {
+          "type": "course",
+          "code": "MATH 127",
+          "title": "Introduction to Mathematical Ideas",
+          "credits": "3",
+          "coid": "24115"
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "23738"
+        }
+      ]
+    },
+    {
+      "heading": "Second Semester (16 Credits)",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": "16",
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "VCDM 231",
+          "title": "Visual Literacy: Elements of Design, Color, and Typography",
+          "credits": "3",
+          "coid": "23580"
+        },
+        {
+          "type": "course",
+          "code": "ART 250",
+          "title": "Photography I",
+          "credits": "3",
+          "coid": "23581"
+        },
+        {
+          "type": "course",
+          "code": "ART 301",
+          "title": "Art History I (Prehistoric through Gothic)",
+          "credits": "3",
+          "coid": "23586"
+        },
+        {
+          "type": "placeholder",
+          "text": "Social/Behavioral Science elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Science Elective (PHSC 101) 4 Credits",
+          "credits": "4"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 219",
+          "title": "Portfolio Review & Assessment I",
+          "credits": "0",
+          "coid": "24814"
+        },
+        {
+          "type": "note",
+          "text": "** VCDM 219 PORTFOLIO REVIEW & ASSESSMENT (1st Review): Students must submit a portfolio and successfully pass the 1st and 2nd portfolio review/assessment. In addition, they must submit a senior thesis proposal, min. 2 pages, typed with sketches, references, storyboards, etc (as applicable to concentration/focus). See Advisor or Program Coordinator for details and portfolio review form. Must be reviewed by min. of (3) full-time, VCDMA faculty. ADVANCE TO CANDIDACY"
+        }
+      ]
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester (15 Credits)",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": "15",
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ART 320",
+          "title": "Introduction to Painting",
+          "credits": "3",
+          "coid": "23590"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 340",
+          "title": "Visual Communication",
+          "credits": "3",
+          "coid": "23592"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 360",
+          "title": "Digital Cinematography I: Digital Video Production",
+          "credits": "3",
+          "coid": "23596"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 101",
+          "title": "Introduction to Business",
+          "credits": "3",
+          "coid": "24161"
+        },
+        {
+          "type": "placeholder",
+          "text": "Science Elective (BIOL 101) 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Second Semester (15 Credits)",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": "15",
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ART 342",
+          "title": "New Media: Installation and Public Art",
+          "credits": "3",
+          "coid": "23594"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 321",
+          "title": "Experimental Painting & Digital Textiles",
+          "credits": "3",
+          "coid": "23591"
+        },
+        {
+          "type": "course",
+          "code": "HIST 114",
+          "title": "African American History to 1865",
+          "credits": "3",
+          "coid": "24063"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 110",
+          "title": "Introduction to Electronic Music",
+          "credits": "3",
+          "coid": "24503"
+        },
+        {
+          "type": "course",
+          "code": "THEA 221",
+          "title": "Stagecraft I",
+          "credits": "3",
+          "coid": "24766"
+        }
+      ]
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester (15 Credits)",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": "15",
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MKTG 231",
+          "title": "Principles of Marketing",
+          "credits": "3",
+          "coid": "24201"
+        },
+        {
+          "type": "course",
+          "code": "ART 404",
+          "title": "History of Modern Art",
+          "credits": "3",
+          "coid": "23602"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 450",
+          "title": "Multimedia Workshop: Web Design and Digital Media",
+          "credits": "3",
+          "coid": "23644"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 490",
+          "title": "Museum, Gallery, and Studio Seminar",
+          "credits": "3",
+          "coid": "23647"
+        },
+        {
+          "type": "placeholder",
+          "text": "ART/VCDM Elective #1 300/400 Choose one/other as approved by and in consultation with Advisor *Suggested ART 312, 342, 352; VCDM 315, 361, 392, 395, 397, 451, 475, 496 or 499 (choose one) - 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Second Semester (16 Credits)",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": "16",
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "VCDM 408",
+          "title": "Visual Culture",
+          "credits": "3",
+          "coid": "23604"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 470",
+          "title": "Self Promotion and Marketing for the Arts",
+          "credits": "3",
+          "coid": "23605"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 491",
+          "title": "Internship in Art and Visual Communication",
+          "credits": "1",
+          "coid": "24980"
+        },
+        {
+          "type": "placeholder",
+          "text": "ART/VCDM Elective #2 300/400 Choose one/other as approved by and in consultation with Advisor *Suggested ART, 342, 353, 352; VCDM 315, 361, 392, 395, 397, 410, 451, 475, 496 or 499 (choose one) - 3 Credit",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSC - 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 498",
+          "title": "Senior Thesis & Exhibition",
+          "credits": "1-3",
+          "coid": "24981"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 419",
+          "title": "Portfolio & Assessment II",
+          "credits": "0",
+          "coid": "24822"
+        },
+        {
+          "type": "placeholder",
+          "text": "***Note: Students must maintain and submit a final portfolio and successfully pass the 1st and 2nd portfolio review/assessment. In addition, they must submit a senior thesis proposal, min. 2 pages, typed with sketches, references, storyboards, etc. See Advisor or Program Coordinator for details and portfolio review form. Must be reviewed and approved by VCDMA coordinator and FT faculty (3 min.) Total: 120-122 Credits",
+          "credits": "120-122"
+        }
+      ]
+    }
+  ]
+}

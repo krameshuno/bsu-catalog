@@ -1,0 +1,128 @@
+{
+  "title": "Upper Division Certificate in Cybersecurity",
+  "degree": null,
+  "catalog_year": "2025-2026",
+  "catoid": 29,
+  "poid": 3369,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=29&poid=3369&returnto=2081",
+  "scraped_at": "2026-12-18T21:12:16Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "The prerequisites or equivalent needed for the Cybersecurity Certificate program for students coming in from outside the Computer Science major are:",
+    "1. COSC 112 Computer Science I (4 credits)",
+    "2. COSC 113 Computer Science II (4 credits)",
+    "3. COSC 214 Data Structures and Algorithms (4 credits)",
+    "4. COSC 284 Computer Architecture and Organization",
+    "Students with programming experience may request a waiver of the COSC 112,113, and 214."
+  ],
+  "courses": [
+    "COSC 330",
+    "COSC 402",
+    "COSC 410",
+    "COSC 435",
+    "COSC 442",
+    "COSC 445",
+    "COSC 446",
+    "COSC 489",
+    "COSC 492"
+  ],
+  "sections": [
+    {
+      "heading": "Upper Division Cybersecurity requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Required (12 credits):",
+      "level": 3,
+      "path": [
+        "Upper Division Cybersecurity requirements"
+      ],
+      "credits": "12",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 330",
+          "title": "Systems Programming I",
+          "credits": "3",
+          "coid": "45183"
+        },
+        {
+          "type": "course",
+          "code": "COSC 410",
+          "title": "Data Communications and Networks",
+          "credits": "3",
+          "coid": "45205"
+        },
+        {
+          "type": "course",
+          "code": "COSC 435",
+          "title": "Foundations of Computer and Network Security",
+          "credits": "3",
+          "coid": "45184"
+        },
+        {
+          "type": "course",
+          "code": "COSC 489",
+          "title": "Ethical Hacking",
+          "credits": "3",
+          "coid": "46432"
+        }
+      ]
+    },
+    {
+      "heading": "Choose one from the following (3 credits):",
+      "level": 3,
+      "path": [
+        "Upper Division Cybersecurity requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 446",
+          "title": "Incident Response and Digital Forensics",
+          "credits": "3",
+          "coid": "46405"
+        },
+        {
+          "type": "course",
+          "code": "COSC 442",
+          "title": "Cybersecurity and Society",
+          "credits": "3",
+          "coid": "46435"
+        },
+        {
+          "type": "course",
+          "code": "COSC 402",
+          "title": "Software and Operating System Security",
+          "credits": "3",
+          "coid": "45191"
+        },
+        {
+          "type": "course",
+          "code": "COSC 445",
+          "title": "Fundamentals of Cryptography and Applications",
+          "credits": "3",
+          "coid": "45198"
+        },
+        {
+          "type": "course",
+          "code": "COSC 492",
+          "title": "CO-OP",
+          "credits": "3",
+          "coid": "45208"
+        }
+      ]
+    }
+  ]
+}

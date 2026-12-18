@@ -1,0 +1,186 @@
+{
+  "title": "Secondary Education, BS",
+  "degree": "BS",
+  "catalog_year": "2019-2020",
+  "catoid": 9,
+  "poid": 712,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=9&poid=712&returnto=852",
+  "scraped_at": "2026-12-18T20:33:28Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "Secondary Teacher Education may be selected as a track for candidates enrolled in departments with state-approved programs and with courses in the methods of teaching the major subject.",
+    "The Secondary Education Track is designed to buttress the theoretical knowledge base with sound educational classroom practices. The Secondary Education candidate has field experiences embedded in EDUC 101, Introduction to Education, EDUC 201, Human Growth and Development, and SPED 403 Orientation to Special Education. The methods courses are coordinated conceptually through the inclusion of a common core of teaching strategies and issues."
+  ],
+  "courses": [
+    "EDUC 101",
+    "EDUC 201",
+    "EDUC 220",
+    "EDUC 311",
+    "EDUC 316",
+    "EDUC 402",
+    "ENGL 470",
+    "HIST 390",
+    "MATH 414",
+    "MATH 491",
+    "SCED 305",
+    "SCED 401",
+    "SCED 450",
+    "SCED 451",
+    "SPED 403"
+  ],
+  "sections": [
+    {
+      "heading": "Core Professional Requirements (37 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "37",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "EDUC 101",
+          "title": "Introduction to Education",
+          "credits": "3",
+          "coid": "9529"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 201",
+          "title": "Human Grwth and Dvmt",
+          "credits": "3",
+          "coid": "9532"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 311",
+          "title": "Managing the Diverse Clsrm",
+          "credits": "3",
+          "coid": "9540"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 402",
+          "title": "Assessment & Measurement",
+          "credits": "3",
+          "coid": "9547"
+        },
+        {
+          "type": "course",
+          "code": "EDUC 316",
+          "title": "Foundations of Education",
+          "credits": "3",
+          "coid": "9544"
+        },
+        {
+          "type": "course",
+          "code": "SCED 305",
+          "title": "Practicum III",
+          "credits": "1",
+          "coid": "10300"
+        },
+        {
+          "type": "course",
+          "code": "SPED 403",
+          "title": "Orientation to Sped",
+          "credits": "3",
+          "coid": "10370"
+        },
+        {
+          "type": "course",
+          "code": "SCED 450",
+          "title": "Methods of Teaching Reading",
+          "credits": "3",
+          "coid": "10302"
+        },
+        {
+          "type": "course",
+          "code": "SCED 451",
+          "title": "Practical Application of Teaching Reading",
+          "credits": "3",
+          "coid": "10518"
+        },
+        {
+          "type": "course",
+          "code": "SCED 401",
+          "title": "Dir Tchng & Seminar Sced",
+          "credits": "12",
+          "coid": "10301"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 470",
+          "title": "Methods of Teaching English",
+          "credits": "3",
+          "coid": "9626"
+        },
+        {
+          "type": "course",
+          "code": "HIST 390",
+          "title": "Methods of Teaching History",
+          "credits": "3",
+          "coid": "9726"
+        },
+        {
+          "type": "course",
+          "code": "MATH 414",
+          "title": "Meth for Teach Sec Sch Math",
+          "credits": "3",
+          "coid": "9779"
+        }
+      ]
+    },
+    {
+      "heading": "Total Professional Sequence Requirements = 37",
+      "level": 3,
+      "path": [
+        "Core Professional Requirements (37 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "(Admission to teacher education)"
+      ],
+      "items": []
+    },
+    {
+      "heading": "PRAXIS Core Suport Electives**",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "EDUC 220",
+          "title": "Test Criterion for Certi",
+          "credits": "3",
+          "coid": "9536"
+        },
+        {
+          "type": "course",
+          "code": "MATH 491",
+          "title": "Selected Topics in Math",
+          "credits": "3",
+          "coid": "9792"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 3,
+      "path": [
+        "PRAXIS Core Suport Electives**"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "**In addition to the core professional education courses above, the Department strongly urges students enrolled in secondary education to take the above named courses."
+      ],
+      "items": []
+    }
+  ]
+}

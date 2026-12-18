@@ -1,0 +1,560 @@
+{
+  "title": "Philosophy, Politics, and Economics, BA/BS",
+  "degree": "BA/BS",
+  "catalog_year": "2023-2024",
+  "catoid": 20,
+  "poid": 1982,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=20&poid=1982&returnto=1430",
+  "scraped_at": "2026-12-18T20:56:57Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "The Department of History and Government offers the Bachelor of Arts (BA) and the Bachelor of Science (BS) degrees in History and Government and Philosophy, Politics and Economics. Students who wish to earn the BA degree are required to complete twelve semester hours of a foreign language in addition to other requirements. The BA/BS degrees in History and Government require a minimum of forty-two semester hours for majors in the history concentration and forty-five semester hours for majors in the government concentration. The BS degree in history and government requires thirty-six semester hours for majors in the history (social studies) concentration.",
+    "Students who wish to pursue a major or minor in history and government must earn a grade of “C” or higher in departmental courses."
+  ],
+  "courses": [
+    "BUIS 260",
+    "COMM 101",
+    "COSC 110",
+    "COSC 111",
+    "COSC 112",
+    "ECON 211",
+    "ECON 212",
+    "ECON 311",
+    "ECON 341",
+    "ECON 353",
+    "ECON 383",
+    "ECON 422",
+    "ECON 423",
+    "ENGL 101",
+    "ENGL 102",
+    "ENGL 255",
+    "ENGL 361",
+    "FRSE 101",
+    "GOVT 130",
+    "GOVT 150",
+    "GOVT 231",
+    "GOVT 232",
+    "GOVT 283",
+    "GOVT 342",
+    "HEED 102",
+    "HEED 200",
+    "HIST 114",
+    "HIST 115",
+    "IDIS 210",
+    "MATH 125",
+    "MATH 141",
+    "MATH 150",
+    "PHIL 101",
+    "PHIL 215",
+    "PHIL 300",
+    "PHIL 305",
+    "PPE 160",
+    "PPE 490",
+    "PPE 491"
+  ],
+  "sections": [
+    {
+      "heading": "General Education and Institutional Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Institutional Requirements (6 Semester hours)",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Seminar (3 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements",
+        "Institutional Requirements (6 Semester hours)"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "28211"
+        }
+      ]
+    },
+    {
+      "heading": "Health and Wellness (3 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements",
+        "Institutional Requirements (6 Semester hours)"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [
+        "Choose one of the following:"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "28257"
+        },
+        {
+          "type": "course",
+          "code": "HEED 200",
+          "title": "Fundamentals of Sex Education",
+          "credits": "3",
+          "coid": "28258"
+        },
+        {
+          "type": "course",
+          "code": "IDIS 210",
+          "title": "Women’s Health Issues",
+          "credits": "3",
+          "coid": "28747"
+        }
+      ]
+    },
+    {
+      "heading": "General Education Requirements",
+      "level": 3,
+      "path": [
+        "General Education and Institutional Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "English Composition (6 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements",
+        "General Education Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "28125"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "28126"
+        }
+      ]
+    },
+    {
+      "heading": "Arts and Humanities (6 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements",
+        "General Education Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "27938"
+        },
+        {
+          "type": "placeholder",
+          "text": "XXXX - Foreign Language 3 credits *",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Note",
+      "level": 5,
+      "path": [
+        "General Education and Institutional Requirements",
+        "General Education Requirements",
+        "Arts and Humanities (6 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "* For the Bachelor of Arts degree, students must complete an additional 9 hours of progressive classes in a single foreign language."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Social and Behavioral Sciences (6 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements",
+        "General Education Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "XXXX - Social and Behavioral Science Elective except ECON 211, ECON 212 & GOVT 130 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "28263"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "28264"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Natural Science (7-8 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements",
+        "General Education Requirements"
+      ],
+      "credits": "7-8",
+      "sample_plan": false,
+      "notes": [
+        "2 courses, at least one with a lab"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Mathematics (3 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements",
+        "General Education Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [
+        "Choose one from the list below:"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 125",
+          "title": "College Algebra",
+          "credits": "3",
+          "coid": "28317"
+        },
+        {
+          "type": "course",
+          "code": "MATH 141",
+          "title": "Precalculus I",
+          "credits": "3",
+          "coid": "28320"
+        },
+        {
+          "type": "course",
+          "code": "MATH 150",
+          "title": "Comprehensive Precalculus",
+          "credits": "4",
+          "coid": "28322"
+        }
+      ]
+    },
+    {
+      "heading": "Technology (3 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements",
+        "General Education Requirements"
+      ],
+      "credits": "3",
+      "sample_plan": false,
+      "notes": [
+        "Choose one from the list below:"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "BUIS 260",
+          "title": "Computer AppS for Business",
+          "credits": "3",
+          "coid": "27897"
+        },
+        {
+          "type": "course",
+          "code": "COSC 110",
+          "title": "Computer Literacy and Applications",
+          "credits": "3",
+          "coid": "27980"
+        },
+        {
+          "type": "course",
+          "code": "COSC 111",
+          "title": "Fundamentals of Computer Science and Data Concepts",
+          "credits": "3",
+          "coid": "27981"
+        },
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "27982"
+        }
+      ]
+    },
+    {
+      "heading": "Free Electives (9 semester hours)",
+      "level": 4,
+      "path": [
+        "General Education and Institutional Requirements",
+        "General Education Requirements"
+      ],
+      "credits": "9",
+      "sample_plan": false,
+      "notes": [
+        "Select any three except ECON 211, 212, GOVT 130 & PHIL 101"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Core - Philosophy, Politics & Economics Major (30 credits)",
+      "level": 2,
+      "path": [],
+      "credits": "30",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "ECON 352, Business/Economics Statistics 3 credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "ECON 422",
+          "title": "Public Finance and Budgeting",
+          "credits": "3",
+          "coid": "28086"
+        },
+        {
+          "type": "course",
+          "code": "ECON 423",
+          "title": "Monetary and Fiscal Policy",
+          "credits": "3",
+          "coid": "28087"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "ENGL 255",
+              "title": "Advanced Composition",
+              "credits": "3",
+              "coid": "28134"
+            },
+            {
+              "type": "course",
+              "code": "ENGL 361",
+              "title": "Technical and Professional Writing",
+              "credits": "3",
+              "coid": "28164"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "GOVT 283",
+          "title": "Urban Politics and Policy Analysis",
+          "credits": "3",
+          "coid": "28231"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 342",
+          "title": "International Relations",
+          "credits": "3",
+          "coid": "28245"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 300",
+          "title": "Philosophies of Human Nature",
+          "credits": "3",
+          "coid": "28794"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 305",
+          "title": "Ethics and Public Policy",
+          "credits": "3",
+          "coid": "28796"
+        },
+        {
+          "type": "course",
+          "code": "PPE 490",
+          "title": "Capstone I: Seminar in Philosophy, Politics and Economics Comprehensive Exam",
+          "credits": "3",
+          "coid": "29304"
+        },
+        {
+          "type": "course",
+          "code": "PPE 491",
+          "title": "Capstone II: Seminar in Philosophy, Politics, and Economics: Internship or Thesis",
+          "credits": "3",
+          "coid": "29305"
+        }
+      ]
+    },
+    {
+      "heading": "Foundational courses (21 credits)",
+      "level": 2,
+      "path": [],
+      "credits": "21",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ECON 211",
+          "title": "Prin of Macroeconomics",
+          "credits": "3",
+          "coid": "28069"
+        },
+        {
+          "type": "course",
+          "code": "ECON 212",
+          "title": "Prin of Microeconomics",
+          "credits": "3",
+          "coid": "28070"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 130",
+          "title": "Introduction to Political Science",
+          "credits": "3",
+          "coid": "28220"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 150",
+          "title": "Introduction to Public Policy",
+          "credits": "3",
+          "coid": "28223"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 101",
+          "title": "Introduction to Philosophy",
+          "credits": "3",
+          "coid": "28785"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 215",
+          "title": "Liberation Ethics and Global Justice",
+          "credits": "3",
+          "coid": "29147"
+        },
+        {
+          "type": "course",
+          "code": "PPE 160",
+          "title": "Foundations of Philosophy, Politics and Economics",
+          "credits": "3",
+          "coid": "29303"
+        }
+      ]
+    },
+    {
+      "heading": "Electives (22-24 credits)",
+      "level": 2,
+      "path": [],
+      "credits": "22-24",
+      "sample_plan": false,
+      "notes": [
+        "Select 7-8 courses including the following:"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "ECON 311",
+          "title": "Intermediate Macroeconomics",
+          "credits": "3",
+          "coid": "28071"
+        },
+        {
+          "type": "course",
+          "code": "ECON 341",
+          "title": "International Trade and Finance",
+          "credits": "3",
+          "coid": "28076"
+        },
+        {
+          "type": "course",
+          "code": "ECON 353",
+          "title": "Health Economics",
+          "credits": "3",
+          "coid": "28079"
+        },
+        {
+          "type": "course",
+          "code": "ECON 383",
+          "title": "Economics of Poverty and Income Distribution",
+          "credits": "3",
+          "coid": "28082"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 231",
+          "title": "US National Government",
+          "credits": "3",
+          "coid": "28225"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 232",
+          "title": "US State and Local Government",
+          "credits": "3",
+          "coid": "28226"
+        }
+      ]
+    }
+  ]
+}

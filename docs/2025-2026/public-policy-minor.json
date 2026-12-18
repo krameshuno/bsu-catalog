@@ -1,0 +1,93 @@
+{
+  "title": "Public Policy Minor",
+  "degree": null,
+  "catalog_year": "2025-2026",
+  "catoid": 29,
+  "poid": 3344,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=29&poid=3344&returnto=2081",
+  "scraped_at": "2026-12-18T21:11:10Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "The Public Policy minor is designed to meet the needs of students desiring a strong background in the various dimensions of governmental policy-making, particularly those who plan a career in public or quasi-public sector policy analysis, management, and evaluation. Perhaps more significantly, graduates with a public policy emphasis are well prepared to enter graduate schools which offer further study in the field and law schools. Students will receive, in a series of core courses, training in research methodology, statistics with computer applications, policy process and political economy."
+  ],
+  "courses": [
+    "GOVT 130",
+    "GOVT 145",
+    "GOVT 150",
+    "MGMT 241",
+    "MGMT 344",
+    "PHIL 305"
+  ],
+  "sections": [
+    {
+      "heading": "Core Requirement (15 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "15",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "GOVT 130",
+          "title": "Introduction to Political Science",
+          "credits": "3",
+          "coid": "45414"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 145",
+          "title": "Scope and Methods of Social Science",
+          "credits": "3",
+          "coid": "45416"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 150",
+          "title": "Introduction to Public Policy",
+          "credits": "3",
+          "coid": "45417"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 305",
+          "title": "Ethics and Public Policy",
+          "credits": "3",
+          "coid": "45990"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MGMT 241",
+              "title": "Principles of Management",
+              "credits": "3",
+              "coid": "45558"
+            },
+            {
+              "type": "course",
+              "code": "MGMT 344",
+              "title": "Organizational Behavior",
+              "credits": "3",
+              "coid": "45560"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 3,
+      "path": [
+        "Core Requirement (15 semester hours)"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

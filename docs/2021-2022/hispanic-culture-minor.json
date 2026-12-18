@@ -1,0 +1,45 @@
+{
+  "title": "Hispanic Culture Minor",
+  "degree": null,
+  "catalog_year": "2021-2022",
+  "catoid": 15,
+  "poid": 1309,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=15&poid=1309&returnto=1163",
+  "scraped_at": "2026-12-18T20:46:14Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "The Hispanic culture minor is an 18-credit-hour program that offers the student an opportunity to gain a deeper understanding of Hispanic culture through study of historical, economic, artistic, literary, and political developments in the Spanish-speaking world. Students will also gain a deeper understanding of Spanish cultures and their interaction with the United States. The minor offers students opportunities to prepare for graduate study at schools where a foreign language is a prerequisite for admission."
+  ],
+  "courses": [
+    "SPAN 415",
+    "SPAN 430"
+  ],
+  "sections": [
+    {
+      "heading": "Core Requirements (18 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "18",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SPAN 415",
+          "title": "Open Seminar in Spanish Literature and Language",
+          "credits": "3",
+          "coid": "20584"
+        },
+        {
+          "type": "course",
+          "code": "SPAN 430",
+          "title": "Open Seminar in Hispanic Culture and Language",
+          "credits": "3",
+          "coid": "20586"
+        }
+      ]
+    }
+  ]
+}

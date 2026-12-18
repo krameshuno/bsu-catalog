@@ -1,0 +1,117 @@
+{
+  "title": "Creative Writing Minor",
+  "degree": null,
+  "catalog_year": "2024-2025",
+  "catoid": 28,
+  "poid": 3159,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=28&poid=3159&returnto=2041",
+  "scraped_at": "2026-12-18T21:03:36Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "A minor in creative writing consists of 18 hours and is designed for students who desire to enhance their creative talents in any of the literary genres: Poetry, fiction, drama, etc."
+  ],
+  "courses": [
+    "ENGL 256",
+    "ENGL 257",
+    "ENGL 258",
+    "ENGL 259",
+    "ENGL 260",
+    "ENGL 357",
+    "ENGL 358",
+    "ENGL 359",
+    "ENGL 360",
+    "ENGL 455",
+    "ENGL 456"
+  ],
+  "sections": [
+    {
+      "heading": "Core Requirements (18 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "18",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 256",
+          "title": "Introduction to Creative Writing",
+          "credits": "3",
+          "coid": "43683"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 257",
+          "title": "Creative Writing II: Fiction",
+          "credits": "3",
+          "coid": "43684"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 258",
+          "title": "CreatIive Writing II: Poetry",
+          "credits": "3",
+          "coid": "43685"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 259",
+          "title": "Creative Writing II: Drama",
+          "credits": "3",
+          "coid": "43686"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 260",
+          "title": "Creative Writing II: Non-Fiction Prose",
+          "credits": "3",
+          "coid": "43687"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 357",
+          "title": "Creative Writing III: Fiction",
+          "credits": "3",
+          "coid": "43708"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 358",
+          "title": "Creative Writing III: Poetry",
+          "credits": "3",
+          "coid": "43709"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 359",
+          "title": "Creative Writing III: Drama",
+          "credits": "3",
+          "coid": "43710"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 360",
+          "title": "Creative Writing III: Non-Fiction",
+          "credits": "3",
+          "coid": "43711"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 455",
+          "title": "Advanced CreatIVe Writing I",
+          "credits": "3",
+          "coid": "43734"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 456",
+          "title": "Advanced CreatIVe Writing II",
+          "credits": "3",
+          "coid": "43735"
+        }
+      ]
+    }
+  ]
+}

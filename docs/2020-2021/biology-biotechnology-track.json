@@ -1,0 +1,61 @@
+{
+  "title": "Biology - Biotechnology Track",
+  "degree": null,
+  "catalog_year": "2020-2021",
+  "catoid": 10,
+  "poid": 839,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=10&poid=839&returnto=893",
+  "scraped_at": "2026-12-18T20:37:04Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "The Biotechnology Minor/Track requires that students take a core course (BIOL 209 - General Genetics) and additional 15 credits in specialized biotechnology courses. This Biotechnology Minor/Track will afford Biology students pursuing a BS in Biology to also earn a minor in Biotechnology and by doing so, broaden their opportunity to pursue postgraduate education in biotechnology and to acquire hands-on research skills that prepare them for the workforce in the multimillion-dollar Biotechnology industry in the State of Maryland."
+  ],
+  "courses": [
+    "BIOL 210",
+    "BIOL 423",
+    "BIOL 424",
+    "BIOL 462"
+  ],
+  "sections": [
+    {
+      "heading": "Biotechnology Track",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 210",
+          "title": "Introduction to Biotechnolgoy",
+          "credits": "4",
+          "coid": "12058"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 423",
+          "title": "Applied Biotechnolgoy",
+          "credits": "4",
+          "coid": "11968"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 424",
+          "title": "Genetic Engineering",
+          "credits": "4",
+          "coid": "12027"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 462",
+          "title": "Topics in Biology",
+          "credits": "3",
+          "coid": "10773"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "title": "Technology - Criminal Justice/Law Enforcement Concentration, BA/BS",
+  "degree": "BA/BS",
+  "catalog_year": "2023-2024",
+  "catoid": 20,
+  "poid": 1942,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=20&poid=1942&returnto=1430",
+  "scraped_at": "2026-12-18T20:57:07Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "The student entering the Technology Program in Criminal Justice/Law Enforcement will possess an Associate of Arts degree with a minimum of 2.5 cumulative grade point average, having completed approximately 40 hours of a technology curriculum. The student will complete the remaining General Education requirements, upper division, and elective courses in the field of Criminal Justice/Law Enforcement and related general electives at the University. Sixty hours of additional course work are ordinarily required to complete the technology degree.",
+    "After completing ENGL 101 and ENGL 102, Expository Writing and Argument and Research , students must take and successfully pass the Bowie State University English Proficiency Examination . Transfer students who completed their English Composition requirements at another institution must take the English Proficiency Examination during their first semester of enrollment at the University.",
+    "Approval of the total course of study by the Coordinator is required. Programs should avoid duplication of previous course work. The student is advised to consult with the Criminal Justice/Law Enforcement Coordinator to plan elective courses in Criminal Justice/Law Enforcement."
+  ],
+  "courses": [
+    "COMM 423",
+    "CRJU 314",
+    "CRJU 315",
+    "CRJU 316",
+    "CRJU 404",
+    "GOVT 235",
+    "GOVT 283",
+    "GOVT 317",
+    "GOVT 319",
+    "MGMT 241",
+    "MGMT 344",
+    "MGMT 472",
+    "PSYC 200",
+    "PSYC 301",
+    "PSYC 308",
+    "PSYC 401",
+    "SOCI 203",
+    "SOCI 302",
+    "SOCI 305",
+    "SOCI 309",
+    "SOCI 310",
+    "SOCI 400",
+    "SOCI 408",
+    "SOCI 409",
+    "SOCI 412",
+    "SOCI 413",
+    "SOWK 309",
+    "SOWK 310",
+    "SOWK 311"
+  ],
+  "sections": [
+    {
+      "heading": "Criminal Justice/Law Enforcement",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Core Requirements (Select a minimum of 15 semester hours)",
+      "level": 3,
+      "path": [
+        "Criminal Justice/Law Enforcement"
+      ],
+      "credits": "15",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SOCI 203",
+          "title": "Deviant Behavior",
+          "credits": "3",
+          "coid": "28868"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 302",
+          "title": "Juvenile Delinquency",
+          "credits": "3",
+          "coid": "28872"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 305",
+          "title": "Criminology",
+          "credits": "3",
+          "coid": "28874"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 310",
+          "title": "Race/Ethnic Relations",
+          "credits": "3",
+          "coid": "28877"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 314",
+          "title": "Stress Mgmt in CRJU",
+          "credits": "3",
+          "coid": "28017"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 315",
+          "title": "Victim and Crim Justice",
+          "credits": "3",
+          "coid": "28018"
+        },
+        {
+          "type": "course",
+          "code": "CRJU 316",
+          "title": "Adv Crim Proc & Evidence",
+          "credits": "3",
+          "coid": "28019"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 400",
+          "title": "Prac in Soc/Crim Jus",
+          "credits": "3",
+          "coid": "28879"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 408",
+          "title": "Collective Behavior",
+          "credits": "3",
+          "coid": "28881"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 401",
+          "title": "Drugs and Human Behavior",
+          "credits": "3",
+          "coid": "28838"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 309",
+          "title": "Social Work and Addictions",
+          "credits": "3",
+          "coid": "28898"
+        },
+        {
+          "type": "course",
+          "code": "SOWK 311",
+          "title": "Social Work in Corrections",
+          "credits": "3",
+          "coid": "28900"
+        }
+      ]
+    },
+    {
+      "heading": "Related Electives",
+      "level": 3,
+      "path": [
+        "Criminal Justice/Law Enforcement"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "The following courses are recommended to fulfill part or all of the remaining semester hours:"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Business Administration",
+      "level": 4,
+      "path": [
+        "Criminal Justice/Law Enforcement",
+        "Related Electives"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MGMT 241",
+          "title": "Principles of Management",
+          "credits": "3",
+          "coid": "28364"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 344",
+          "title": "Organizational Behavior",
+          "credits": "3",
+          "coid": "28366"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 472",
+          "title": "Conflict Management",
+          "credits": "3",
+          "coid": "28382"
+        }
+      ]
+    },
+    {
+      "heading": "Criminal Justice",
+      "level": 4,
+      "path": [
+        "Criminal Justice/Law Enforcement",
+        "Related Electives"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CRJU 404",
+          "title": "Criminal Law: Elements and Principles",
+          "credits": "3",
+          "coid": "28022"
+        }
+      ]
+    },
+    {
+      "heading": "Health and Physical Education",
+      "level": 4,
+      "path": [
+        "Criminal Justice/Law Enforcement",
+        "Related Electives"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Journalism",
+      "level": 4,
+      "path": [
+        "Criminal Justice/Law Enforcement",
+        "Related Electives"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 423",
+          "title": "Communication Law, Policy, and Administration",
+          "credits": "3",
+          "coid": "27968"
+        }
+      ]
+    },
+    {
+      "heading": "Political Science",
+      "level": 4,
+      "path": [
+        "Criminal Justice/Law Enforcement",
+        "Related Electives"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "GOVT 235",
+          "title": "Legal Rights and Remedies",
+          "credits": "3",
+          "coid": "28227"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 283",
+          "title": "Urban Politics and Policy Analysis",
+          "credits": "3",
+          "coid": "28231"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 317",
+          "title": "US Constitutional Law and History I",
+          "credits": "3",
+          "coid": "28236"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 319",
+          "title": "Law and Politics",
+          "credits": "3",
+          "coid": "28238"
+        }
+      ]
+    },
+    {
+      "heading": "Psychology",
+      "level": 4,
+      "path": [
+        "Criminal Justice/Law Enforcement",
+        "Related Electives"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "PSYC 200",
+          "title": "Introduction to Psychopathology",
+          "credits": "3",
+          "coid": "28820"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 301",
+          "title": "Applied Behavior Analysis",
+          "credits": "3",
+          "coid": "28826"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 308",
+          "title": "Social Psychology",
+          "credits": "3",
+          "coid": "28829"
+        }
+      ]
+    },
+    {
+      "heading": "Public Administration",
+      "level": 4,
+      "path": [
+        "Criminal Justice/Law Enforcement",
+        "Related Electives"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "BUAD 315 - Introduction to Public Administration 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Social Work",
+      "level": 4,
+      "path": [
+        "Criminal Justice/Law Enforcement",
+        "Related Electives"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SOWK 310",
+          "title": "Law and Social Work",
+          "credits": "3",
+          "coid": "28899"
+        }
+      ]
+    },
+    {
+      "heading": "Sociology",
+      "level": 4,
+      "path": [
+        "Criminal Justice/Law Enforcement",
+        "Related Electives"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SOCI 309",
+          "title": "Elem Statistics in Soci",
+          "credits": "3",
+          "coid": "28876"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 409",
+          "title": "Urban Problems",
+          "credits": "3",
+          "coid": "28882"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 412",
+          "title": "Meth of Soc Research",
+          "credits": "3",
+          "coid": "28884"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 413",
+          "title": "Data Analysis in Socoiology",
+          "credits": "3",
+          "coid": "28885"
+        }
+      ]
+    }
+  ]
+}

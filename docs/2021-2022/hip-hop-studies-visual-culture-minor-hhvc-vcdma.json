@@ -1,0 +1,198 @@
+{
+  "title": "Hip-Hop Studies & Visual Culture Minor (HHVC) -VCDMA",
+  "degree": null,
+  "catalog_year": "2021-2022",
+  "catoid": 15,
+  "poid": 1380,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=15&poid=1380&returnto=1163",
+  "scraped_at": "2026-12-18T20:46:11Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Furthermore, this minor incorporates studies in contemporary art/design history, aesthetics, criticism, and theory; performance art: music, theater, and dance. Students will also review the impact of hip-hop on popular culture, technology, and the humanities. This unique minor consists of a minimum of 24-27 credits depending on the course plan, as students will consult with the academic advisor.",
+    "The minor allows students an opportunity to investigate how hip-hop as a cultural, artistic, social, economic, and even political phenomenon relates to global society. Students will learn how the foundation of African and African American cultural, musical, and creative expression and traditions have also influenced and impacted hip-hop and other related genres.",
+    "Goals: The goals are to use visual culture as a vehicle to further investigate how hip-hop and related forms are expressed and communicated in the artistic, musical, and specifically visual traditions. Although this new area of focus will reside primarily in VCDMA, in the Department of Fine and Performing Arts, the need for collaboration with other disciplines and departments within the Bowie State University will be critical.",
+    "This program is open to all students regardless of backgrounds or majors and to also for those who seek to develop specific research and creative projects, presentations, exhibitions, performances and/or trans media projects focused or related to hip-hop studies and/or visual culture. Students will declare the minor in consultation with their program advisor. Students who chose to minor in Hip-Hop Studies and Visual Culture (VCDMA) must maintain a grade of a “C” or better in all minor and required courses. This new concentration in Hip‐Hop Studies may be useful, but not limited to the following: Visual Communication & Digital Media Arts (VCDMA), Art, Theater Arts, Music and Music Technology (Department of Fine and Performing Arts; Business, Marketing, Entrepreneurship, Advertising, History and Government, Social Sciences, English and Modern Languages, Public Relations, Journalism (Communications) and others.",
+    "Student Learning Outcomes: Upon completion of coursework students will:",
+    "STUDENTS SHOULD FIRST PASS:"
+  ],
+  "courses": [
+    "ANTH 304",
+    "ANTH 405",
+    "ART 405",
+    "COMM 242",
+    "COMM 403",
+    "ENGL 253",
+    "ENGL 330",
+    "ENGL 331",
+    "HIST 115",
+    "HUMA 202",
+    "MUSC 409",
+    "THEA 409",
+    "VCDM 365",
+    "VCDM 367",
+    "VCDM 408",
+    "VCDM 410"
+  ],
+  "sections": [
+    {
+      "heading": "Reguired Hip-Hop & Visual Culture Minor Courses 21-24 Credits",
+      "level": 2,
+      "path": [],
+      "credits": "21-24",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "HIST 115",
+          "title": "African American History Since 1865",
+          "credits": "3",
+          "coid": "19921"
+        },
+        {
+          "type": "note",
+          "text": "Choose One:"
+        },
+        {
+          "type": "course",
+          "code": "THEA 409",
+          "title": "Hip-Hop Theatre",
+          "credits": "3",
+          "coid": "20789"
+        },
+        {
+          "type": "course",
+          "code": "HUMA 202",
+          "title": "Life Themes in Humanities",
+          "credits": "3",
+          "coid": "20775"
+        },
+        {
+          "type": "course",
+          "code": "COMM 242",
+          "title": "Survey of Emerging Media",
+          "credits": "3",
+          "coid": "19603"
+        },
+        {
+          "type": "course",
+          "code": "COMM 403",
+          "title": "Intercultural Communications",
+          "credits": "3",
+          "coid": "19620"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 409",
+          "title": "Black Contemporary Music",
+          "credits": "3",
+          "coid": "20798"
+        },
+        {
+          "type": "note",
+          "text": "Choose One:"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 253",
+          "title": "Studies in Popular Culture",
+          "credits": "3",
+          "coid": "19790"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 330",
+          "title": "African American Poetry and Poetics",
+          "credits": "3",
+          "coid": "19810"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 331",
+          "title": "The African American Vernacular Tradition",
+          "credits": "3",
+          "coid": "19811"
+        },
+        {
+          "type": "placeholder",
+          "text": "Choose One: ART/VCDMA Art History Elective* ART/COMM 394 History Animation",
+          "credits": null
+        },
+        {
+          "type": "course",
+          "code": "ART 405",
+          "title": "African American Art History",
+          "credits": "3",
+          "coid": "19458"
+        },
+        {
+          "type": "placeholder",
+          "text": "ART/VCDMA Art History Elective*",
+          "credits": null
+        },
+        {
+          "type": "note",
+          "text": "ART/COMM 394 History Animation"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 365",
+          "title": "History of Fashion",
+          "credits": "3",
+          "coid": "20673"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 367",
+          "title": "Design History",
+          "credits": "3",
+          "coid": "20674"
+        },
+        {
+          "type": "note",
+          "text": "Choose One:"
+        },
+        {
+          "type": "course",
+          "code": "ANTH 405",
+          "title": "Urban Anthropology",
+          "credits": "3",
+          "coid": "19422"
+        },
+        {
+          "type": "course",
+          "code": "ANTH 304",
+          "title": "Language and Culture",
+          "credits": "3",
+          "coid": "19420"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 408",
+          "title": "Visual Culture",
+          "credits": "3",
+          "coid": "19459"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 410",
+          "title": "Hip-Hop Studio: Interdisciplinary Projects in Hip-Hop Studies and Visual Culture",
+          "credits": "3",
+          "coid": "20799"
+        }
+      ]
+    },
+    {
+      "heading": "Note:",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "* Requires a prerequisite of ENG 102 ** Requires an additional prerequisite of ENGL 236 Intro to Literature *** Suggest that students take ANTH 102 Intro to Anthropology before and use as General Education, Social Science Elective **** Requires a prerequisite of VCDM 408 and at least (3 studio courses, 9 credits total) in ART, MUSIC, COMM or THEA studio courses (or others as approved)"
+      ],
+      "items": []
+    }
+  ]
+}

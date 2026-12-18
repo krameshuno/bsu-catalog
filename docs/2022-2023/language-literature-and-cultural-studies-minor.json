@@ -1,0 +1,106 @@
+{
+  "title": "Language, Literature, and Cultural Studies Minor",
+  "degree": null,
+  "catalog_year": "2022-2023",
+  "catoid": 17,
+  "poid": 1564,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1564&returnto=1266",
+  "scraped_at": "2026-12-18T20:52:19Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "A minor in literature consists of 18 semester hours and will enhance the critical, analytical, and writing skills of students in other majors."
+  ],
+  "courses": [
+    "ENGL 301",
+    "ENGL 302",
+    "ENGL 316",
+    "ENGL 317",
+    "ENGL 324",
+    "ENGL 325",
+    "ENGL 408",
+    "ENGL 409",
+    "ENGL 425"
+  ],
+  "sections": [
+    {
+      "heading": "Core Requirements (18 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "18",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 301",
+          "title": "British Literature I",
+          "credits": "3",
+          "coid": "23941"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 302",
+          "title": "British Literature II",
+          "credits": "3",
+          "coid": "23942"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 316",
+          "title": "American Literature I",
+          "credits": "3",
+          "coid": "23944"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 317",
+          "title": "American Literature II",
+          "credits": "3",
+          "coid": "23945"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "ENGL 324",
+              "title": "African American Literature I to 1926",
+              "credits": "3",
+              "coid": "23948"
+            },
+            {
+              "type": "course",
+              "code": "ENGL 325",
+              "title": "African American Literature II, 1926 to the Present",
+              "credits": "3",
+              "coid": "23949"
+            },
+            {
+              "type": "course",
+              "code": "ENGL 408",
+              "title": "Shakespeare and Film/New Media",
+              "credits": "3",
+              "coid": "23974"
+            },
+            {
+              "type": "course",
+              "code": "ENGL 409",
+              "title": "Chaucer",
+              "credits": "3",
+              "coid": "23975"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "ENGL 425",
+          "title": "Seminar in African American Literature",
+          "credits": "3",
+          "coid": "23980"
+        }
+      ]
+    }
+  ]
+}

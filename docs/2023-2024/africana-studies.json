@@ -1,0 +1,143 @@
+{
+  "title": "Africana Studies",
+  "degree": null,
+  "catalog_year": "2023-2024",
+  "catoid": 20,
+  "poid": 1911,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=20&poid=1911&returnto=1430",
+  "scraped_at": "2026-12-18T20:57:09Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "This an interdisciplinary sequence of courses that enables students to focus on the role African people have played in shaping world civilizations. Pan-African studies offers vital training in methods and research in the social sciences. This training will prepare students for graduate and professional studies as well as careers in the public and private sectors."
+  ],
+  "courses": [
+    "ENGL 213",
+    "ENGL 324",
+    "ENGL 326",
+    "GEOG 220",
+    "GOVT 240",
+    "GOVT 251",
+    "GOVT 400",
+    "HIST 260",
+    "HIST 360",
+    "HIST 361",
+    "HIST 461",
+    "PHIL 209",
+    "PHIL 339"
+  ],
+  "sections": [
+    {
+      "heading": "Core Requirements (9 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "9",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "GOVT 240",
+          "title": "Black Politics in the United States",
+          "credits": "3",
+          "coid": "28228"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 251",
+          "title": "Africa in World Politics",
+          "credits": "3",
+          "coid": "28230"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 400",
+          "title": "Black Political Thought",
+          "credits": "3",
+          "coid": "28251"
+        }
+      ]
+    },
+    {
+      "heading": "Electives (6 semester hours): Choose two from the list below",
+      "level": 2,
+      "path": [],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 324",
+          "title": "African American Literature I to 1926",
+          "credits": "3",
+          "coid": "28148"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 326",
+          "title": "Literature of the Caribbean",
+          "credits": "3",
+          "coid": "28150"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 213",
+          "title": "Cinema of Africa and the African Diaspora",
+          "credits": "3",
+          "coid": "28130"
+        },
+        {
+          "type": "course",
+          "code": "HIST 360",
+          "title": "Survey of African Civilizations to 1500",
+          "credits": "3",
+          "coid": "28285"
+        },
+        {
+          "type": "course",
+          "code": "HIST 361",
+          "title": "Survey of African Civilizations Since 1500",
+          "credits": "3",
+          "coid": "28286"
+        },
+        {
+          "type": "course",
+          "code": "HIST 461",
+          "title": "Imperialism in Africa",
+          "credits": "3",
+          "coid": "28296"
+        },
+        {
+          "type": "course",
+          "code": "HIST 260",
+          "title": "African Diaspora History Thru Film",
+          "credits": "3",
+          "coid": "28269"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 209",
+          "title": "Philosophy and Theory of Black Religion",
+          "credits": "3",
+          "coid": "28793"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 339",
+          "title": "Africana Philosophical Traditions",
+          "credits": "3",
+          "coid": "29151"
+        },
+        {
+          "type": "course",
+          "code": "GEOG 220",
+          "title": "Geography of Africa",
+          "credits": "2",
+          "coid": "28217"
+        }
+      ]
+    }
+  ]
+}

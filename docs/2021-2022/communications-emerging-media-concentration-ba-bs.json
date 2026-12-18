@@ -1,0 +1,769 @@
+{
+  "title": "Communications - Emerging Media Concentration, BA/BS",
+  "degree": "BA/BS",
+  "catalog_year": "2021-2022",
+  "catoid": 15,
+  "poid": 1294,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=15&poid=1294&returnto=1163",
+  "scraped_at": "2026-12-18T20:44:54Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality."
+  ],
+  "courses": [
+    "COMM 101",
+    "COMM 103",
+    "COMM 104",
+    "COMM 240",
+    "COMM 242",
+    "COMM 325",
+    "COMM 333",
+    "COMM 341",
+    "COMM 351",
+    "COMM 404",
+    "COMM 423",
+    "COMM 430",
+    "COMM 433",
+    "COMM 438",
+    "MGMT 101"
+  ],
+  "sections": [
+    {
+      "heading": "Communications",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "General Education And Institutional Requirements (46-47 Semester hours) See catalog for the full list of University General Education and Institutional Requirements . General Education Electives must be selected with the help of the student’s academic advisor. Concentrations"
+      ],
+      "items": []
+    },
+    {
+      "heading": "General Education And Institutional Requirements",
+      "level": 3,
+      "path": [
+        "Communications"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "(46-47 Semester hours) See catalog for the full list of University General Education and Institutional Requirements . General Education Electives must be selected with the help of the student’s academic advisor."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Concentrations",
+      "level": 3,
+      "path": [
+        "Communications"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Emerging Media",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "The Emerging Media program provides students with the skills required to pursue careers in content programming, sales, advertising, and administration within both traditional and emerging technology industries. Due to the increasing convergence within the media, managers need to have a fundamental understanding of how all aspects of media organizations function (from planning to production to distribution to evaluation). In addition, a program of sound business fundamentals will be provided to accompany core media classes."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Core Requirements (39 semester hours)",
+      "level": 3,
+      "path": [
+        "Emerging Media"
+      ],
+      "credits": "39",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "19595"
+        },
+        {
+          "type": "course",
+          "code": "COMM 103",
+          "title": "Public Speaking",
+          "credits": "3",
+          "coid": "19596"
+        },
+        {
+          "type": "course",
+          "code": "COMM 104",
+          "title": "Voice and Diction",
+          "credits": "3",
+          "coid": "19597"
+        },
+        {
+          "type": "course",
+          "code": "COMM 240",
+          "title": "Introduction to Mass Communications",
+          "credits": "3",
+          "coid": "19602"
+        },
+        {
+          "type": "course",
+          "code": "COMM 242",
+          "title": "Survey of Emerging Media",
+          "credits": "3",
+          "coid": "19603"
+        },
+        {
+          "type": "course",
+          "code": "COMM 325",
+          "title": "Broadcast Advertising and Sales Management",
+          "credits": "3",
+          "coid": "19611"
+        },
+        {
+          "type": "course",
+          "code": "COMM 333",
+          "title": "Telecommunications Management",
+          "credits": "3",
+          "coid": "19614"
+        },
+        {
+          "type": "course",
+          "code": "COMM 341",
+          "title": "Media Ethics",
+          "credits": "3",
+          "coid": "19617"
+        },
+        {
+          "type": "course",
+          "code": "COMM 404",
+          "title": "Organizational Communications",
+          "credits": "3",
+          "coid": "19621"
+        },
+        {
+          "type": "course",
+          "code": "COMM 423",
+          "title": "Communication Law, Policy, and Administration",
+          "credits": "3",
+          "coid": "19625"
+        },
+        {
+          "type": "course",
+          "code": "COMM 430",
+          "title": "Communications Research",
+          "credits": "3",
+          "coid": "19631"
+        },
+        {
+          "type": "course",
+          "code": "COMM 433",
+          "title": "Information Systems and Telecommunications",
+          "credits": "3",
+          "coid": "19632"
+        },
+        {
+          "type": "course",
+          "code": "COMM 438",
+          "title": "Internship in Seminar",
+          "credits": "3",
+          "coid": "19635"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 101",
+          "title": "Introduction to Business",
+          "credits": "3",
+          "coid": "20019"
+        },
+        {
+          "type": "course",
+          "code": "COMM 351",
+          "title": "Political and Public Policy Journalism",
+          "credits": "3",
+          "coid": "20846"
+        }
+      ]
+    },
+    {
+      "heading": "Selected Electives",
+      "level": 3,
+      "path": [
+        "Emerging Media"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "35 credit hours from Non-Communication courses."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Sample Program",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "COMM 101",
+              "title": "Oral Communication",
+              "credits": "3",
+              "coid": "19595"
+            },
+            {
+              "type": "course",
+              "code": "COMM 103",
+              "title": "Public Speaking",
+              "credits": "3",
+              "coid": "19596"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "19782"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "19868"
+        },
+        {
+          "type": "course",
+          "code": "MATH 127",
+          "title": "Introduction to Mathematical Ideas",
+          "credits": "3",
+          "coid": "19973"
+        },
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "19914"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "19783"
+        },
+        {
+          "type": "course",
+          "code": "COMM 103",
+          "title": "Public Speaking",
+          "credits": "3",
+          "coid": "19596"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "19920"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "19921"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Arts and Humanities Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Social Science Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 240",
+          "title": "Introduction to Mass Communications",
+          "credits": "3",
+          "coid": "19602"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 101",
+          "title": "Introduction to Business",
+          "credits": "3",
+          "coid": "20019"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "BIOL 101",
+              "title": "Biological Science",
+              "credits": "4",
+              "coid": "19510"
+            },
+            {
+              "type": "course",
+              "code": "PHSC 100",
+              "title": "Physical Science",
+              "credits": "4",
+              "coid": "20456"
+            },
+            {
+              "type": "course",
+              "code": "PHSC 101",
+              "title": "Earth Science I",
+              "credits": "4",
+              "coid": "20458"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "CTEC 111",
+              "title": "Cybersecurity for All",
+              "credits": "3",
+              "coid": "20832"
+            },
+            {
+              "type": "course",
+              "code": "COSC 110",
+              "title": "Computer Literacy and Applications",
+              "credits": "3",
+              "coid": "19637"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "Arts and Humanities Elective II 3 Credit Hours",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 242",
+          "title": "Survey of Emerging Media",
+          "credits": "3",
+          "coid": "19603"
+        },
+        {
+          "type": "placeholder",
+          "text": "General Education Elective I 3 Credit Hours",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "General Education Elective II 3 Credit Hours",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Selected Communication Elective 3 Credit hours",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 203",
+          "title": "Oceanus",
+          "credits": "3",
+          "coid": "19517"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 333",
+          "title": "Telecommunications Management",
+          "credits": "3",
+          "coid": "19614"
+        },
+        {
+          "type": "course",
+          "code": "COMM 341",
+          "title": "Media Ethics",
+          "credits": "3",
+          "coid": "19617"
+        },
+        {
+          "type": "placeholder",
+          "text": "General Education Elective III 3 Credit Hours",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Selected Communication Elective 3 Credit Hours",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Non-Communication Elective 3 Credit Hours",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 325",
+          "title": "Broadcast Advertising and Sales Management",
+          "credits": "3",
+          "coid": "19611"
+        },
+        {
+          "type": "course",
+          "code": "COMM 404",
+          "title": "Organizational Communications",
+          "credits": "3",
+          "coid": "19621"
+        },
+        {
+          "type": "placeholder",
+          "text": "Selected Communication Elective 3 Credit Hours",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Selected Communication Elective 3 Credit Hours",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Non-Communication Elective 3 Credit Hours",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 423",
+          "title": "Communication Law, Policy, and Administration",
+          "credits": "3",
+          "coid": "19625"
+        },
+        {
+          "type": "course",
+          "code": "COMM 430",
+          "title": "Communications Research",
+          "credits": "3",
+          "coid": "19631"
+        },
+        {
+          "type": "placeholder",
+          "text": "Selected Communication Elective 3 Credit Hours",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Selected Communication Elective 3 Credit Hours",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Selected Communication Elective 3 Credit Hours",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COMM 433",
+          "title": "Information Systems and Telecommunications",
+          "credits": "3",
+          "coid": "19632"
+        },
+        {
+          "type": "course",
+          "code": "COMM 438",
+          "title": "Internship in Seminar",
+          "credits": "3",
+          "coid": "19635"
+        },
+        {
+          "type": "placeholder",
+          "text": "Selected Communication Elective 3 Credit Hours",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Selected Communication Elective 3 Credit Hours",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "Non-Communication Elective 2 Credit Hours",
+          "credits": "2"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 14",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

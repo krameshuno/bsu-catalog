@@ -1,0 +1,146 @@
+{
+  "title": "Music Minor",
+  "degree": null,
+  "catalog_year": "2023-2024",
+  "catoid": 20,
+  "poid": 1903,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=20&poid=1903&returnto=1430",
+  "scraped_at": "2026-12-18T20:58:29Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "Description: A minor in music technology provides studies in the music theory, business, and applications of technology hardware and software utilized for industry-standard music production. Students are required to prepare a Senior Project upon completion of the minor.",
+    "This minor will require 25-26 credits for completion.",
+    "Goals: The goals are to provide the industry-standard tools and processes that are employed in the creation of music for various projects. Students are provided hands-on experiences with the software and hardware tools in the state-of-the-art Music Technology lab and studio.",
+    "Student Learning Outcomes:"
+  ],
+  "courses": [
+    "MUSA 411",
+    "MUSC 101",
+    "MUSC 110",
+    "MUSC 111",
+    "MUSC 155",
+    "MUSC 211",
+    "MUSC 212",
+    "MUSC 408",
+    "MUSC 410",
+    "MUSC 411",
+    "MUSC 499"
+  ],
+  "sections": [
+    {
+      "heading": "Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MUSC 101",
+              "title": "Fundamentals of Music",
+              "credits": "3",
+              "coid": "28701"
+            },
+            {
+              "type": "course",
+              "code": "MUSC 155",
+              "title": "Basic Music Theory (Theory I)",
+              "credits": "3",
+              "coid": "28708"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "MUSC 110",
+          "title": "Introduction to Electronic Music",
+          "credits": "3",
+          "coid": "28703"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MUSC 111",
+              "title": "Keyboard Technology 1",
+              "credits": "2",
+              "coid": "28704"
+            },
+            {
+              "type": "course",
+              "code": "MUSC 211",
+              "title": "Keyboard & Computer Sequencing",
+              "credits": "3",
+              "coid": "28714"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "MUSC 212",
+          "title": "Computer Notations",
+          "credits": "3",
+          "coid": "28715"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 408",
+          "title": "Music Business",
+          "credits": "3",
+          "coid": "28739"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 410",
+          "title": "Multimedia Recording and Production I",
+          "credits": "2",
+          "coid": "28740"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 411",
+          "title": "Multimedia Recording and Production II",
+          "credits": "3",
+          "coid": "28741"
+        },
+        {
+          "type": "course",
+          "code": "MUSC 499",
+          "title": "Independent Study",
+          "credits": "3",
+          "coid": "29209"
+        },
+        {
+          "type": "course",
+          "code": "MUSA 411",
+          "title": "Recital/Senior Project",
+          "credits": "0",
+          "coid": "28457"
+        },
+        {
+          "type": "placeholder",
+          "text": "MUSA ____ Class Piano 2 Credits",
+          "credits": "2"
+        }
+      ]
+    },
+    {
+      "heading": "Total Semester Hours: 25-26",
+      "level": 3,
+      "path": [
+        "Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

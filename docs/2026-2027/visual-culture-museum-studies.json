@@ -1,0 +1,92 @@
+{
+  "title": "Visual Culture & Museum Studies",
+  "degree": null,
+  "catalog_year": "2026-2027",
+  "catoid": 35,
+  "poid": 4005,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=35&poid=4005&returnto=2417",
+  "scraped_at": "2026-12-18T21:17:58Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "The Prince George’s County, Baltimore/DC metropolitan area is surrounded by countless opportunities related to fine arts, preservation and research in the visual arts. The minor was created to support students who have an interest in careers and research areas related to art history, theory, criticism, as well as pop culture and museum-related studies. The minor will also empower and prepare students for working in the local and national museum, galleries and arts organizations.",
+    "Students are also required to take and assist with ART/VCDM 498 Senior Thesis & 490 Gallery Seminar and/or ART/VCDM 491 Internship & Apprenticeship in Art/Visual Communications to assist with art research, preservation, exhibition preparation and removal in both the BSU Gallery of Art (FPAC) and/or the art galleries as approved as well as the online gallery via the DFPA or ART/VCDMA website, for a minimum of one semester. Students must successfully pass a minimum of 25-27 credits hours in art history, studio and/or related courses.",
+    "Students should speak to an advisor and should also pass the following courses."
+  ],
+  "courses": [
+    "ART 200",
+    "ART 301",
+    "ART 302",
+    "ART 404",
+    "ART 405",
+    "VCDM 408",
+    "VCDM 490"
+  ],
+  "sections": [
+    {
+      "heading": "MUSEUM STUDIES & VISUAL CULTURE MINOR (25-27 credits)",
+      "level": 2,
+      "path": [],
+      "credits": "25-27",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ART 200",
+          "title": "African Art: Past and Present",
+          "credits": "3",
+          "coid": "55115"
+        },
+        {
+          "type": "course",
+          "code": "ART 301",
+          "title": "Art History I (Prehistoric through Gothic)",
+          "credits": "3",
+          "coid": "53888"
+        },
+        {
+          "type": "course",
+          "code": "ART 302",
+          "title": "Art History II (Renaissance Through Romantic)",
+          "credits": "3",
+          "coid": "53889"
+        },
+        {
+          "type": "course",
+          "code": "ART 404",
+          "title": "History of Modern Art",
+          "credits": "3",
+          "coid": "53904"
+        },
+        {
+          "type": "course",
+          "code": "ART 405",
+          "title": "African American Art History",
+          "credits": "3",
+          "coid": "53905"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 408",
+          "title": "Visual Culture",
+          "credits": "3",
+          "coid": "53906"
+        },
+        {
+          "type": "course",
+          "code": "VCDM 490",
+          "title": "Museum, Gallery, and Studio Seminar",
+          "credits": "3",
+          "coid": "53949"
+        },
+        {
+          "type": "placeholder",
+          "text": "ART ART/VCDM STUDIO course as approved by advisor. Choose one: ART (101, 102, 110, 210, 230, 250, 265, 270, 310, 320, 310, 390) 3 credits",
+          "credits": "3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1104 @@
+{
+  "title": "Biology, BS",
+  "degree": "BS",
+  "catalog_year": "2019-2020",
+  "catoid": 9,
+  "poid": 699,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=9&poid=699&returnto=852",
+  "scraped_at": "2026-12-18T20:31:47Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "Upon completion of at least 34 required semester hours in biology courses plus 15 semester hours in biology electives, 19 semester hours in required chemistry courses, 8 semester hours in required physics courses, 4 semester hours in a required mathematics course, and approximately 37 semester hours of general education courses, a student will be awarded the BS degree in biology. The total number of semester hours needed to acquire the BS is approximately 120-121. Adequate pre-medicine, pre-dentistry, and pre-pharmacy courses are provided in the biology program to prepare students to enter medical, dental or pharmacy school. Recent graduates of the Department are currently enrolled in schools of medicine, dentistry, veterinary medicine, podiatry, and other allied health and engineering and graduate schools.",
+    "Majors are required to earn a grade of “C” or better in all required biology, chemistry, mathematics, and computer science courses.",
+    "Because MATH 225 (Calculus I) or MATH 215 (Elements of Calculus) is the terminal mathematics course for majors in biology, this course must be taken at Bowie State University. Biology electives must be above the BIOL 101 level sequence. Students majoring in biology must meet two sets of requirements as outlined below:"
+  ],
+  "courses": [
+    "BIOL 102",
+    "BIOL 103",
+    "BIOL 105",
+    "BIOL 205",
+    "BIOL 209",
+    "BIOL 210",
+    "BIOL 301",
+    "BIOL 303",
+    "BIOL 304",
+    "BIOL 309",
+    "BIOL 310",
+    "BIOL 311",
+    "BIOL 312",
+    "BIOL 313",
+    "BIOL 402",
+    "BIOL 403",
+    "BIOL 404",
+    "BIOL 405",
+    "BIOL 407",
+    "BIOL 410",
+    "BIOL 411",
+    "BIOL 415",
+    "BIOL 421",
+    "BIOL 423",
+    "BIOL 424",
+    "BIOL 451",
+    "BIOL 462",
+    "CHEM 107",
+    "CHEM 108",
+    "CHEM 201",
+    "CHEM 202",
+    "CHEM 309",
+    "CHEM 406",
+    "CHEM 412",
+    "CHEM 464",
+    "COSC 112",
+    "ENGL 101",
+    "ENGL 102",
+    "FRSE 101",
+    "HEED 102",
+    "HEED 200",
+    "HIST 114",
+    "HIST 115",
+    "IDIS 210",
+    "MATH 215",
+    "PHYS 251",
+    "PHYS 252",
+    "PHYS 271",
+    "PHYS 272"
+  ],
+  "sections": [
+    {
+      "heading": "Core Biology And Related Science Courses",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "The CORE requirements (BIOL 102, 103, 105, 209) will serve as the prerequisites for all other biology courses offered in the major. CHEM 107 is the prerequisite courses for CHEM 108. Each prerequisite MUST be successfully completed with a grade of ‘C’ or better BEFORE enrolling in the Required Core Courses. Registration for BIOL 403 will ONLY be allowed during the senior year."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Required Prerequisite Courses (25 semester hours)",
+      "level": 3,
+      "path": [
+        "Core Biology And Related Science Courses"
+      ],
+      "credits": "25",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 102",
+          "title": "Introductory Biology",
+          "credits": "4",
+          "coid": "9290"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 103",
+          "title": "General Zoology",
+          "credits": "4",
+          "coid": "9291"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 105",
+          "title": "General Botany",
+          "credits": "4",
+          "coid": "9292"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 209",
+          "title": "General Genetics",
+          "credits": "4",
+          "coid": "9299"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 107",
+          "title": "General Chemistry I",
+          "credits": "4",
+          "coid": "9360"
+        },
+        {
+          "type": "course",
+          "code": "MATH 215",
+          "title": "Elements of Calculus",
+          "credits": "4",
+          "coid": "9762"
+        }
+      ]
+    },
+    {
+      "heading": "Required Core Courses",
+      "level": 3,
+      "path": [
+        "Core Biology And Related Science Courses"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "All required core courses must be completed with a grade of C or better."
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 313",
+          "title": "Cell Biology",
+          "credits": "4",
+          "coid": "9297"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 303",
+          "title": "Molecular Biology",
+          "credits": "4",
+          "coid": "9302"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 309",
+          "title": "Microbiology I",
+          "credits": "4",
+          "coid": "9304"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 402",
+          "title": "General Physiology",
+          "credits": "4",
+          "coid": "9309"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 403",
+          "title": "Biology Seminar",
+          "credits": "2",
+          "coid": "9310"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 108",
+          "title": "General Chemistry II",
+          "credits": "4",
+          "coid": "9361"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 201",
+          "title": "Organic Chemistry I",
+          "credits": "4",
+          "coid": "9362"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 202",
+          "title": "Organic Chemistry II",
+          "credits": "4",
+          "coid": "9363"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 309",
+          "title": "Biochemistry I",
+          "credits": "3",
+          "coid": "9366"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "PHYS 251",
+              "title": "Principles of Physics I",
+              "credits": "4",
+              "coid": "10242"
+            },
+            {
+              "type": "course",
+              "code": "PHYS 271",
+              "title": "General Physics I",
+              "credits": "4",
+              "coid": "10244"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "PHYS 252",
+              "title": "Principles of Physics II",
+              "credits": "4",
+              "coid": "10243"
+            },
+            {
+              "type": "course",
+              "code": "PHYS 272",
+              "title": "General Physics II",
+              "credits": "4",
+              "coid": "10245"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Core Electives",
+      "level": 3,
+      "path": [
+        "Core Biology And Related Science Courses"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Core electives are to be selected from the course listing below. Students must include in their selection at least 15/16 semester hours at the 300-400 level with a minimum of 8 semester hours at the 400 level excluding. Core electives must be successfully completed with a grade of “C” or better."
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 205",
+          "title": "Biology Envrmntl. Pollu.",
+          "credits": "3",
+          "coid": "9298"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 210",
+          "title": "Introduction to Biotechnolgoy",
+          "credits": "4",
+          "coid": "10604"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 301",
+          "title": "Heredity & Human Affairs",
+          "credits": "3",
+          "coid": "9301"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 304",
+          "title": "Biology of Drug Plants",
+          "credits": "3",
+          "coid": "9303"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 310",
+          "title": "Microbiology II",
+          "credits": "4",
+          "coid": "9305"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 311",
+          "title": "Hum Anat & Physlgy I",
+          "credits": "4",
+          "coid": "9306"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 312",
+          "title": "Hum. Anat. & Physiology",
+          "credits": "4",
+          "coid": "9307"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 404",
+          "title": "Introduction to Cancer Biology",
+          "credits": "4",
+          "coid": "9311"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 405",
+          "title": "Investigations",
+          "credits": "1",
+          "coid": "9312"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 407",
+          "title": "Ecol. of Env. Adaptation",
+          "credits": "3",
+          "coid": "9313"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 410",
+          "title": "Immunology",
+          "credits": "3",
+          "coid": "9314"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 411",
+          "title": "Endocrinology",
+          "credits": "4",
+          "coid": "9315"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 415",
+          "title": "Plant Physiology",
+          "credits": "4",
+          "coid": "9316"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 421",
+          "title": "Bioinformatics",
+          "credits": "3",
+          "coid": "9317"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 423",
+          "title": "Applied Biotechnolgoy",
+          "credits": "4",
+          "coid": "10514"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 424",
+          "title": "Genetic Engineering",
+          "credits": "4",
+          "coid": "10573"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 451",
+          "title": "Field Biology",
+          "credits": "4",
+          "coid": "9318"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 462",
+          "title": "Topics in Biology",
+          "credits": "3",
+          "coid": "9319"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 406",
+          "title": "Research in Chemistry",
+          "credits": "1",
+          "coid": "9372"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 412",
+          "title": "Biochemistry II",
+          "credits": "3",
+          "coid": "9374"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 464",
+          "title": "Biochemistry Laboratory",
+          "credits": "1",
+          "coid": "10519"
+        }
+      ]
+    },
+    {
+      "heading": "Required Computer Science Course",
+      "level": 3,
+      "path": [
+        "Core Biology And Related Science Courses"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "9419"
+        }
+      ]
+    },
+    {
+      "heading": "General Education And Institutional Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "See the full list of University General Education and Institutional Requirements",
+        "Institutional Requirements (6 semester hours) FRSE 101 - Freshman Seminar 3 Credits HEED 102 - Life and Health 3 Credits and HEED 200 - Fundamentals of Sex Education 3 Credits or IDIS 210 - Women’s Health Issues 3 Credits English Composition (6 semester hours) ENGL 101 - Expository Writing 3 Credits ENGL 102 - Argument and Research 3 Credits Arts and Humanities (6 semester hours from 2 different disciplines) ____ Arts and Humanities Electives 6 Credits Sciences (7-8 semester hours) ____ ___ Science Electives 7-8 Credits Mathematics (4 semester hours) MATH 215 - Elements of Calculus 4 Credits Social Sciences (6 semester hours from 2 different disciplines) HIST 114 - African American History to 1865 3 Credits or HIST 115 - African American History Since 1865 3 Credits ____ ___ Social Sciences Elective 3 Credits Technology Issues (4 semester hours) COSC 112 - Computer Science I 4 Credits Free General Education Electives (9 semester hours) 9 Chosen based on departmental advisement. Students are encouraged to take SUMMER courses and attend MINI-SEMESTER in order to have a manageable semester load. Note: The Department reserves the right to specify suitable general education courses, in keeping with COMAR, for its majors."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Institutional Requirements (6 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "9648"
+        },
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "9694"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HEED 200",
+              "title": "Fundamentals of Sex Education",
+              "credits": "3",
+              "coid": "9695"
+            },
+            {
+              "type": "course",
+              "code": "IDIS 210",
+              "title": "Women’s Health Issues",
+              "credits": "3",
+              "coid": "10185"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "English Composition (6 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "9562"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "9563"
+        }
+      ]
+    },
+    {
+      "heading": "Arts and Humanities (6 semester hours from 2 different disciplines)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "____ Arts and Humanities Electives 6 Credits",
+          "credits": "6"
+        }
+      ]
+    },
+    {
+      "heading": "Sciences (7-8 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "7-8",
+      "sample_plan": false,
+      "notes": [
+        "____ ___ Science Electives 7-8 Credits"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Mathematics (4 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "4",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MATH 215",
+          "title": "Elements of Calculus",
+          "credits": "4",
+          "coid": "9762"
+        }
+      ]
+    },
+    {
+      "heading": "Social Sciences (6 semester hours from 2 different disciplines)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "6",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "9700"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "9701"
+            }
+          ]
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Social Sciences Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Technology Issues (4 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "4",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "9419"
+        }
+      ]
+    },
+    {
+      "heading": "Free General Education Electives (9 semester hours)",
+      "level": 3,
+      "path": [
+        "General Education And Institutional Requirements"
+      ],
+      "credits": "9",
+      "sample_plan": false,
+      "notes": [
+        "9 Chosen based on departmental advisement. Students are encouraged to take SUMMER courses and attend MINI-SEMESTER in order to have a manageable semester load. Note: The Department reserves the right to specify suitable general education courses, in keeping with COMAR, for its majors."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Sample Program",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 102",
+          "title": "Introductory Biology",
+          "credits": "4",
+          "coid": "9290"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 107",
+          "title": "General Chemistry I",
+          "credits": "4",
+          "coid": "9360"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "9562"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "9648"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Social Sciences Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 17",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 103",
+          "title": "General Zoology",
+          "credits": "4",
+          "coid": "9291"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 105",
+          "title": "General Botany",
+          "credits": "4",
+          "coid": "9292"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 108",
+          "title": "General Chemistry II",
+          "credits": "4",
+          "coid": "9361"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "9563"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 209",
+          "title": "General Genetics",
+          "credits": "4",
+          "coid": "9299"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 313",
+          "title": "Cell Biology",
+          "credits": "4",
+          "coid": "9297"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 201",
+          "title": "Organic Chemistry I",
+          "credits": "4",
+          "coid": "9362"
+        },
+        {
+          "type": "course",
+          "code": "HEED 102",
+          "title": "Life and Health",
+          "credits": "3",
+          "coid": "9694"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "CHEM 202",
+          "title": "Organic Chemistry II",
+          "credits": "4",
+          "coid": "9363"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "9700"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "9701"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "MATH 215",
+          "title": "Elements of Calculus",
+          "credits": "4",
+          "coid": "9762"
+        },
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "9419"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 303",
+          "title": "Molecular Biology",
+          "credits": "4",
+          "coid": "9302"
+        },
+        {
+          "type": "placeholder",
+          "text": "BIOL 3___ Advanced Biology Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "PHYS 251",
+          "title": "Principles of Physics I",
+          "credits": "4",
+          "coid": "10242"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Arts and Humanities Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 14",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "BIOL 3__ Advanced Biology Elective 4 Credits",
+          "credits": "4"
+        },
+        {
+          "type": "course",
+          "code": "PHYS 252",
+          "title": "Principles of Physics II",
+          "credits": "4",
+          "coid": "10243"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 309",
+          "title": "Microbiology I",
+          "credits": "4",
+          "coid": "9304"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Arts and Humanities Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 3,
+      "path": [
+        "Sample Program"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "BIOL 402",
+          "title": "General Physiology",
+          "credits": "4",
+          "coid": "9309"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 403",
+          "title": "Biology Seminar",
+          "credits": "2",
+          "coid": "9310"
+        },
+        {
+          "type": "placeholder",
+          "text": "BIOL 4–___ Advanced Biology Elective 4 Credits",
+          "credits": "4"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 309",
+          "title": "Biochemistry I",
+          "credits": "3",
+          "coid": "9366"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 13",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 4,
+      "path": [
+        "Sample Program",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "BIOL 4___ Advanced Biology Elective 4 Credits",
+          "credits": "4"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Free Electives 13 Credits (Based on Departmental Advisement)",
+          "credits": "13"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 17",
+      "level": 5,
+      "path": [
+        "Sample Program",
+        "Senior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

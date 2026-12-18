@@ -1,0 +1,87 @@
+{
+  "title": "Business Administration Minor",
+  "degree": null,
+  "catalog_year": "2022-2023",
+  "catoid": 17,
+  "poid": 1603,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=17&poid=1603&returnto=1266",
+  "scraped_at": "2026-12-18T20:51:21Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality."
+  ],
+  "courses": [
+    "ACCT 211",
+    "BUAD 350",
+    "FINA 320",
+    "MGMT 101",
+    "MGMT 241",
+    "MKTG 231"
+  ],
+  "sections": [
+    {
+      "heading": "Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "MGMT 101",
+          "title": "Introduction to Business",
+          "credits": "3",
+          "coid": "24161"
+        },
+        {
+          "type": "course",
+          "code": "ACCT 211",
+          "title": "Principles of Accounting I",
+          "credits": "3",
+          "coid": "23551"
+        },
+        {
+          "type": "course",
+          "code": "FINA 320",
+          "title": "Principles of Finance",
+          "credits": "3",
+          "coid": "23992"
+        },
+        {
+          "type": "course",
+          "code": "MKTG 231",
+          "title": "Principles of Marketing",
+          "credits": "3",
+          "coid": "24201"
+        },
+        {
+          "type": "course",
+          "code": "BUAD 350",
+          "title": "Business Law I",
+          "credits": "3",
+          "coid": "23690"
+        },
+        {
+          "type": "course",
+          "code": "MGMT 241",
+          "title": "Principles of Management",
+          "credits": "3",
+          "coid": "24164"
+        }
+      ]
+    },
+    {
+      "heading": "Total Semester Hours: 18",
+      "level": 3,
+      "path": [
+        "Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

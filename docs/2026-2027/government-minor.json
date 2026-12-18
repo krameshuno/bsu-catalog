@@ -1,0 +1,74 @@
+{
+  "title": "Government Minor",
+  "degree": null,
+  "catalog_year": "2026-2027",
+  "catoid": 35,
+  "poid": 4019,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=35&poid=4019&returnto=2417",
+  "scraped_at": "2026-12-18T21:16:50Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "The government minor is designed for students who wish to broaden their knowledge of the scope and impact of government in society. The minor is designed to complement existing programs of the university by instructing students in the basics government and citizens in the polity. This includes exposing students to the key themes and concepts in politics at the local, national, and international levels. Pursuant to this objective, students must obtain 15 credit hours in the discipline by completing the following courses: GOVT 130 (Introduction to Political Science), GOVT 231 (US National Government), GOVT 315 (Early Political Philosophy), GOVT 145 (Introduction to Comparative Politics) or GOVT 342 (International Relations), and one additional government elective."
+  ],
+  "courses": [
+    "GOVT 130",
+    "GOVT 140",
+    "GOVT 231",
+    "GOVT 315",
+    "GOVT 342"
+  ],
+  "sections": [
+    {
+      "heading": "Courses",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "GOVT 130",
+          "title": "Introduction to Political Science",
+          "credits": "3",
+          "coid": "54322"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 231",
+          "title": "US National Government",
+          "credits": "3",
+          "coid": "54327"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 315",
+          "title": "Early Political Philosophy",
+          "credits": "3",
+          "coid": "54336"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 140",
+          "title": "Introduction to Comparative Politics",
+          "credits": "3",
+          "coid": "54323"
+        },
+        {
+          "type": "course",
+          "code": "GOVT 342",
+          "title": "International Relations",
+          "credits": "3",
+          "coid": "54347"
+        },
+        {
+          "type": "placeholder",
+          "text": "GOVT ___ Any Government Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    }
+  ]
+}

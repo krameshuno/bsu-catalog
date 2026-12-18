@@ -1,0 +1,615 @@
+{
+  "title": "Nursing - Traditional Nursing Program Option",
+  "degree": null,
+  "catalog_year": "2023-2024",
+  "catoid": 20,
+  "poid": 1946,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=20&poid=1946&returnto=1430",
+  "scraped_at": "2026-12-18T20:55:39Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality."
+  ],
+  "courses": [
+    "BIOL 102",
+    "BIOL 310",
+    "BIOL 311",
+    "BIOL 312",
+    "CHEM 107",
+    "COMM 101",
+    "COMM 103",
+    "COSC 110",
+    "ENGL 101",
+    "ENGL 102",
+    "FRSE 101",
+    "HIST 114",
+    "HIST 115",
+    "IDIS 215",
+    "MATH 141",
+    "MATH 155",
+    "NURS 202",
+    "NURS 205",
+    "NURS 206",
+    "NURS 207",
+    "NURS 320",
+    "NURS 346",
+    "NURS 347",
+    "NURS 348",
+    "NURS 349",
+    "NURS 380",
+    "NURS 381",
+    "NURS 385",
+    "NURS 386",
+    "NURS 390",
+    "NURS 406",
+    "NURS 409",
+    "NURS 410",
+    "NURS 411",
+    "NURS 415",
+    "NURS 416",
+    "NURS 425",
+    "NURS 426",
+    "NURS 499",
+    "PHIL 103",
+    "PSYC 101",
+    "PSYC 204",
+    "SOCI 101",
+    "SOWK 300"
+  ],
+  "sections": [
+    {
+      "heading": "Sample BS Traditional Nursing Progression Plan",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Traditional Year 1",
+      "level": 3,
+      "path": [
+        "Sample BS Traditional Nursing Progression Plan"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Year Semester 1",
+      "level": 4,
+      "path": [
+        "Sample BS Traditional Nursing Progression Plan",
+        "Traditional Year 1"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "28125"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 102",
+          "title": "Introductory Biology",
+          "credits": "4",
+          "coid": "27854"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "28211"
+        },
+        {
+          "type": "course",
+          "code": "PSYC 101",
+          "title": "General Psychology",
+          "credits": "3",
+          "coid": "28818"
+        },
+        {
+          "type": "course",
+          "code": "MATH 141",
+          "title": "Precalculus I",
+          "credits": "3",
+          "coid": "28320"
+        }
+      ]
+    },
+    {
+      "heading": "First Year Semester 2",
+      "level": 4,
+      "path": [
+        "Sample BS Traditional Nursing Progression Plan",
+        "Traditional Year 1"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "28126"
+        },
+        {
+          "type": "course",
+          "code": "SOCI 101",
+          "title": "Introduction to Sociology",
+          "credits": "3",
+          "coid": "28865"
+        },
+        {
+          "type": "course",
+          "code": "PHIL 103",
+          "title": "Introduction to the Principles of Reasoning",
+          "credits": "3",
+          "coid": "28786"
+        },
+        {
+          "type": "course",
+          "code": "CHEM 107",
+          "title": "General Chemistry I",
+          "credits": "4",
+          "coid": "27923"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 311",
+          "title": "Hum Anat & Physlgy I",
+          "credits": "4",
+          "coid": "27870"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 33",
+      "level": 4,
+      "path": [
+        "Sample BS Traditional Nursing Progression Plan",
+        "Traditional Year 1"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Traditional Year 2",
+      "level": 3,
+      "path": [
+        "Sample BS Traditional Nursing Progression Plan"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Semester 3",
+      "level": 4,
+      "path": [
+        "Sample BS Traditional Nursing Progression Plan",
+        "Traditional Year 2"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "COMM 101",
+              "title": "Oral Communication",
+              "credits": "3",
+              "coid": "27938"
+            },
+            {
+              "type": "course",
+              "code": "COMM 103",
+              "title": "Public Speaking",
+              "credits": "3",
+              "coid": "27939"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "BIOL 310",
+          "title": "Microbiology II",
+          "credits": "4",
+          "coid": "27869"
+        },
+        {
+          "type": "course",
+          "code": "BIOL 312",
+          "title": "Hum. Anat. & Physiology II",
+          "credits": "4",
+          "coid": "27871"
+        },
+        {
+          "type": "course",
+          "code": "IDIS 215",
+          "title": "Nutrition in Health and Disease",
+          "credits": "3",
+          "coid": "28754"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "28263"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "28264"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Semester 4 – Admitted to Nursing Program",
+      "level": 4,
+      "path": [
+        "Sample BS Traditional Nursing Progression Plan",
+        "Traditional Year 2"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 110",
+          "title": "Computer Literacy and Applications",
+          "credits": "3",
+          "coid": "27980"
+        },
+        {
+          "type": "course",
+          "code": "NURS 202",
+          "title": "Professional Nursing Perspectives",
+          "credits": "2",
+          "coid": "28751"
+        },
+        {
+          "type": "course",
+          "code": "NURS 205",
+          "title": "Health Assessment",
+          "credits": "3",
+          "coid": "28755"
+        },
+        {
+          "type": "course",
+          "code": "NURS 206",
+          "title": "Foundations of Nursing Practice",
+          "credits": "3",
+          "coid": "29183"
+        },
+        {
+          "type": "course",
+          "code": "NURS 207",
+          "title": "Foundations of Nursing Practice Clinical",
+          "credits": "2",
+          "coid": "29184"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "MATH 155",
+              "title": "Introduction to Probability & Statistics",
+              "credits": "3",
+              "coid": "28329"
+            },
+            {
+              "type": "course",
+              "code": "PSYC 204",
+              "title": "Statistics I",
+              "credits": "3",
+              "coid": "28822"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Total: 33",
+      "level": 4,
+      "path": [
+        "Sample BS Traditional Nursing Progression Plan",
+        "Traditional Year 2"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Traditional Year 3",
+      "level": 3,
+      "path": [
+        "Sample BS Traditional Nursing Progression Plan"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Semester 5",
+      "level": 4,
+      "path": [
+        "Sample BS Traditional Nursing Progression Plan",
+        "Traditional Year 3"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "SOWK 300",
+          "title": "Human Behavior I",
+          "credits": "3",
+          "coid": "28890"
+        },
+        {
+          "type": "course",
+          "code": "NURS 320",
+          "title": "Cultural Diversity and Special Populations in Health Care",
+          "credits": "3",
+          "coid": "29259"
+        },
+        {
+          "type": "course",
+          "code": "NURS 346",
+          "title": "Patho-pharmacology I",
+          "credits": "3",
+          "coid": "29258"
+        },
+        {
+          "type": "course",
+          "code": "NURS 348",
+          "title": "Adult Practice",
+          "credits": "3",
+          "coid": "28758"
+        },
+        {
+          "type": "course",
+          "code": "NURS 349",
+          "title": "Adult Practice Clinical",
+          "credits": "2",
+          "coid": "28759"
+        }
+      ]
+    },
+    {
+      "heading": "Semester 6",
+      "level": 4,
+      "path": [
+        "Sample BS Traditional Nursing Progression Plan",
+        "Traditional Year 3"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "NURS 385",
+          "title": "Psychiatric Mental Health Nursing",
+          "credits": "3",
+          "coid": "28764"
+        },
+        {
+          "type": "course",
+          "code": "NURS 386",
+          "title": "Psychiatric Mental Health Clinical",
+          "credits": "2",
+          "coid": "28765"
+        },
+        {
+          "type": "course",
+          "code": "NURS 380",
+          "title": "Maternal, Newborn, and Women’s Health",
+          "credits": "3",
+          "coid": "28762"
+        },
+        {
+          "type": "course",
+          "code": "NURS 381",
+          "title": "Maternal, Newborn, and Women’s Health Clinical",
+          "credits": "2",
+          "coid": "28763"
+        },
+        {
+          "type": "course",
+          "code": "NURS 347",
+          "title": "Patho-pharmacology II",
+          "credits": "3",
+          "coid": "29260"
+        },
+        {
+          "type": "course",
+          "code": "NURS 390",
+          "title": "Intro to Nursing Research",
+          "credits": "3",
+          "coid": "29261"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 30",
+      "level": 4,
+      "path": [
+        "Sample BS Traditional Nursing Progression Plan",
+        "Traditional Year 3"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Traditional Year 4",
+      "level": 3,
+      "path": [
+        "Sample BS Traditional Nursing Progression Plan"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Semester 7",
+      "level": 4,
+      "path": [
+        "Sample BS Traditional Nursing Progression Plan",
+        "Traditional Year 4"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "NURS 415",
+          "title": "Nursing Care of the Child and Family",
+          "credits": "3",
+          "coid": "28774"
+        },
+        {
+          "type": "course",
+          "code": "NURS 416",
+          "title": "Nursing Care of the Child and Family Clinical",
+          "credits": "2",
+          "coid": "28775"
+        },
+        {
+          "type": "course",
+          "code": "NURS 406",
+          "title": "Nursing Practice: Community",
+          "credits": "3",
+          "coid": "28769"
+        },
+        {
+          "type": "course",
+          "code": "NURS 409",
+          "title": "Clinical Concepts in Community Health",
+          "credits": "2",
+          "coid": "28770"
+        },
+        {
+          "type": "placeholder",
+          "text": "IDIS Nursing elective 3 credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Semester 8",
+      "level": 4,
+      "path": [
+        "Sample BS Traditional Nursing Progression Plan",
+        "Traditional Year 4"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "NURS 410",
+          "title": "Care of Complex Clients",
+          "credits": "3",
+          "coid": "28771"
+        },
+        {
+          "type": "course",
+          "code": "NURS 411",
+          "title": "Care of Complex Clients Clinical",
+          "credits": "2",
+          "coid": "28772"
+        },
+        {
+          "type": "course",
+          "code": "NURS 425",
+          "title": "Transition Into Professional Nursing Practice",
+          "credits": "3",
+          "coid": "28776"
+        },
+        {
+          "type": "course",
+          "code": "NURS 426",
+          "title": "Transition Into Profession Nursing Practice Clinical",
+          "credits": "2",
+          "coid": "28773"
+        },
+        {
+          "type": "course",
+          "code": "NURS 499",
+          "title": "Nursing Comprehensive Exit Examination",
+          "credits": "2",
+          "coid": "28777"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 25",
+      "level": 4,
+      "path": [
+        "Sample BS Traditional Nursing Progression Plan",
+        "Traditional Year 4"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "65 Nursing Credits + 56 General Education Credits",
+      "level": 3,
+      "path": [
+        "Sample BS Traditional Nursing Progression Plan"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Total Credits = 121",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

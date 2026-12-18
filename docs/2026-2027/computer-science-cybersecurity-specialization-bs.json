@@ -1,0 +1,816 @@
+{
+  "title": "Computer Science - Cybersecurity Specialization, BS",
+  "degree": "BS",
+  "catalog_year": "2026-2027",
+  "catoid": 35,
+  "poid": 4101,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=35&poid=4101&returnto=2417",
+  "scraped_at": "2026-12-18T21:13:35Z",
+  "parser_version": 1,
+  "total_credits": 120,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "The Cybersecurity Specialization is available within the Bachelor of Science in Computer Science Program, which prepares students to build software for complex systems while developing the technical depth and practical skills the cybersecurity field demands. Elective courses are structured to allow students to pursue this focus with intention, moving beyond general computing into the specialized knowledge employers in the field expect.",
+    "Bowie State University is a designated National Center of Academic Excellence in Cyber Defense Education, a recognition awarded by the National Security Agency and the Department of Homeland Security. Through the Computer Science Department, students who complete the Cybersecurity Specialization study plan earn a Certificate of Completion confirming that all mandatory knowledge unit requirements in Cyber Defense Education have been satisfied.",
+    "Graduates of the Bachelor of Science in Computer Science Program will: 1. Apply theoretical principles, practical tools, and techniques in computing to solve real-world problems, including those at the intersection of software development and cyber defense. 2. Communicate effectively and professionally, both independently and within teams, across diverse colleague and client environments. 3. Continuously develop career skills through graduate studies, self-directed learning, and ongoing professional development. To earn the B.S. in Computer Science, students must complete at least 54 credits of required and elective Computer Science courses, 14 credits of required Mathematics courses, 8 credits of required Science courses, and additional University requirements, for a total of 120 credits. Cooperative education programs are also available, giving students the opportunity to apply their skills in professional settings before graduation."
+  ],
+  "courses": [
+    "COSC 112",
+    "COSC 113",
+    "COSC 208",
+    "COSC 214",
+    "COSC 245",
+    "COSC 284",
+    "COSC 330",
+    "COSC 350",
+    "COSC 369",
+    "COSC 370",
+    "COSC 402",
+    "COSC 410",
+    "COSC 414",
+    "COSC 428",
+    "COSC 430",
+    "COSC 431",
+    "COSC 435",
+    "COSC 442",
+    "COSC 445",
+    "COSC 446",
+    "COSC 480",
+    "COSC 489",
+    "COSC 495"
+  ],
+  "sections": [
+    {
+      "heading": "Degree Requirements",
+      "level": 2,
+      "path": [],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Required Computer Science Courses (54 semester hours)",
+      "level": 3,
+      "path": [
+        "Degree Requirements"
+      ],
+      "credits": "54",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "54084"
+        },
+        {
+          "type": "course",
+          "code": "COSC 113",
+          "title": "Computer Science II",
+          "credits": "4",
+          "coid": "54085"
+        },
+        {
+          "type": "course",
+          "code": "COSC 208",
+          "title": "Discrete Structures",
+          "credits": "3",
+          "coid": "54087"
+        },
+        {
+          "type": "course",
+          "code": "COSC 214",
+          "title": "Data Structures and Algorithms",
+          "credits": "4",
+          "coid": "54089"
+        },
+        {
+          "type": "course",
+          "code": "COSC 245",
+          "title": "Cybersecurity Fundamentals",
+          "credits": "3",
+          "coid": "55342"
+        },
+        {
+          "type": "course",
+          "code": "COSC 284",
+          "title": "Computer Architecture and Organization",
+          "credits": "3",
+          "coid": "55312"
+        },
+        {
+          "type": "course",
+          "code": "COSC 330",
+          "title": "Systems Programming I",
+          "credits": "3",
+          "coid": "54091"
+        },
+        {
+          "type": "course",
+          "code": "COSC 350",
+          "title": "Programming Languages",
+          "credits": "3",
+          "coid": "54093"
+        },
+        {
+          "type": "course",
+          "code": "COSC 369",
+          "title": "Software Engineering",
+          "credits": "3",
+          "coid": "54111"
+        },
+        {
+          "type": "course",
+          "code": "COSC 370",
+          "title": "Computer Ethics, Social and Legal Issues",
+          "credits": "3",
+          "coid": "54096"
+        },
+        {
+          "type": "course",
+          "code": "COSC 410",
+          "title": "Data Communications and Networks",
+          "credits": "3",
+          "coid": "54113"
+        },
+        {
+          "type": "course",
+          "code": "COSC 414",
+          "title": "Operating Systems",
+          "credits": "3",
+          "coid": "54100"
+        },
+        {
+          "type": "course",
+          "code": "COSC 428",
+          "title": "Design and Analysis of Algorithms",
+          "credits": "3",
+          "coid": "54104"
+        },
+        {
+          "type": "course",
+          "code": "COSC 430",
+          "title": "Systems Programming II",
+          "credits": "3",
+          "coid": "54105"
+        },
+        {
+          "type": "course",
+          "code": "COSC 431",
+          "title": "Database Management",
+          "credits": "3",
+          "coid": "54102"
+        },
+        {
+          "type": "course",
+          "code": "COSC 480",
+          "title": "Senior Capstone",
+          "credits": "3",
+          "coid": "54112"
+        },
+        {
+          "type": "course",
+          "code": "COSC 495",
+          "title": "Senior Seminar",
+          "credits": "3",
+          "coid": "54117"
+        }
+      ]
+    },
+    {
+      "heading": "Cybersecurity Specialization Requirements",
+      "level": 3,
+      "path": [
+        "Degree Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [
+        "Students completing the Cybersecurity Specialization will use the following courses in Computer Science:"
+      ],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 402",
+          "title": "Software and Operating System Security",
+          "credits": "3",
+          "coid": "54099"
+        },
+        {
+          "type": "course",
+          "code": "COSC 435",
+          "title": "Foundations of Computer and Network Security",
+          "credits": "3",
+          "coid": "54092"
+        },
+        {
+          "type": "course",
+          "code": "COSC 446",
+          "title": "Incident Response and Digital Forensics",
+          "credits": "3",
+          "coid": "55313"
+        },
+        {
+          "type": "course",
+          "code": "COSC 489",
+          "title": "Ethical Hacking",
+          "credits": "3",
+          "coid": "55340"
+        }
+      ]
+    },
+    {
+      "heading": "Optional Courses:",
+      "level": 4,
+      "path": [
+        "Degree Requirements",
+        "Cybersecurity Specialization Requirements"
+      ],
+      "credits": null,
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 442",
+          "title": "Cybersecurity and Society",
+          "credits": "3",
+          "coid": "55343"
+        },
+        {
+          "type": "course",
+          "code": "COSC 445",
+          "title": "Fundamentals of Cryptography and Applications",
+          "credits": "3",
+          "coid": "54106"
+        }
+      ]
+    },
+    {
+      "heading": "Sample Four Year Plan",
+      "level": 3,
+      "path": [
+        "Degree Requirements"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [
+        "This sample outlines a possible path for students in the cybersecurity specialization. Individual plans may vary. Regular consultation with a cybersecurity advisor is recommended to ensure each student’s program aligns with their academic and career goals."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Freshman Year",
+      "level": 4,
+      "path": [
+        "Degree Requirements",
+        "Sample Four Year Plan"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 5,
+      "path": [
+        "Degree Requirements",
+        "Sample Four Year Plan",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 112",
+          "title": "Computer Science I",
+          "credits": "4",
+          "coid": "54084"
+        },
+        {
+          "type": "course",
+          "code": "MATH 225",
+          "title": "Calculus I",
+          "credits": "4",
+          "coid": "54427"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 101",
+          "title": "Expository Writing",
+          "credits": "3",
+          "coid": "54227"
+        },
+        {
+          "type": "course",
+          "code": "FRSE 101",
+          "title": "Freshman Seminar",
+          "credits": "3",
+          "coid": "54313"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 14",
+      "level": 6,
+      "path": [
+        "Degree Requirements",
+        "Sample Four Year Plan",
+        "Freshman Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 5,
+      "path": [
+        "Degree Requirements",
+        "Sample Four Year Plan",
+        "Freshman Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 113",
+          "title": "Computer Science II",
+          "credits": "4",
+          "coid": "54085"
+        },
+        {
+          "type": "course",
+          "code": "MATH 226",
+          "title": "Calculus II",
+          "credits": "4",
+          "coid": "54428"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 102",
+          "title": "Argument and Research",
+          "credits": "3",
+          "coid": "54228"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "type": "course",
+              "code": "HIST 114",
+              "title": "African American History to 1865",
+              "credits": "3",
+              "coid": "54365"
+            },
+            {
+              "type": "course",
+              "code": "HIST 115",
+              "title": "African American History Since 1865",
+              "credits": "3",
+              "coid": "54366"
+            }
+          ]
+        },
+        {
+          "type": "course",
+          "code": "COMM 101",
+          "title": "Oral Communication",
+          "credits": "3",
+          "coid": "54040"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 17",
+      "level": 6,
+      "path": [
+        "Degree Requirements",
+        "Sample Four Year Plan",
+        "Freshman Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Sophomore Year",
+      "level": 4,
+      "path": [
+        "Degree Requirements",
+        "Sample Four Year Plan"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 5,
+      "path": [
+        "Degree Requirements",
+        "Sample Four Year Plan",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 208",
+          "title": "Discrete Structures",
+          "credits": "3",
+          "coid": "54087"
+        },
+        {
+          "type": "course",
+          "code": "COSC 214",
+          "title": "Data Structures and Algorithms",
+          "credits": "4",
+          "coid": "54089"
+        },
+        {
+          "type": "course",
+          "code": "COSC 245",
+          "title": "Cybersecurity Fundamentals",
+          "credits": "3",
+          "coid": "55342"
+        },
+        {
+          "type": "course",
+          "code": "MATH 155",
+          "title": "Introduction to Probability & Statistics",
+          "credits": "3",
+          "coid": "54431"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Social/Behavioral Science Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 6,
+      "path": [
+        "Degree Requirements",
+        "Sample Four Year Plan",
+        "Sophomore Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 5,
+      "path": [
+        "Degree Requirements",
+        "Sample Four Year Plan",
+        "Sophomore Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "placeholder",
+          "text": "___ ___ Life Science BIOL elective such as:",
+          "credits": null
+        },
+        {
+          "type": "course",
+          "code": "BIOL 102",
+          "title": "Introductory Biology",
+          "credits": "4",
+          "coid": "53956"
+        },
+        {
+          "type": "course",
+          "code": "MATH 228",
+          "title": "Linear Algebra",
+          "credits": "3",
+          "coid": "54429"
+        },
+        {
+          "type": "course",
+          "code": "COSC 284",
+          "title": "Computer Architecture and Organization",
+          "credits": "3",
+          "coid": "55312"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Arts and Humanities Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ___ Health and Wellness Elective 3 Credits",
+          "credits": "3"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 16",
+      "level": 6,
+      "path": [
+        "Degree Requirements",
+        "Sample Four Year Plan",
+        "Sophomore Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Junior Year",
+      "level": 4,
+      "path": [
+        "Degree Requirements",
+        "Sample Four Year Plan"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 5,
+      "path": [
+        "Degree Requirements",
+        "Sample Four Year Plan",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 330",
+          "title": "Systems Programming I",
+          "credits": "3",
+          "coid": "54091"
+        },
+        {
+          "type": "course",
+          "code": "COSC 350",
+          "title": "Programming Languages",
+          "credits": "3",
+          "coid": "54093"
+        },
+        {
+          "type": "course",
+          "code": "COSC 410",
+          "title": "Data Communications and Networks",
+          "credits": "3",
+          "coid": "54113"
+        },
+        {
+          "type": "placeholder",
+          "text": "___ ___ Physical Science CHEM elective such as:",
+          "credits": null
+        },
+        {
+          "type": "course",
+          "code": "CHEM 107",
+          "title": "General Chemistry I",
+          "credits": "4",
+          "coid": "54025"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 13",
+      "level": 6,
+      "path": [
+        "Degree Requirements",
+        "Sample Four Year Plan",
+        "Junior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 5,
+      "path": [
+        "Degree Requirements",
+        "Sample Four Year Plan",
+        "Junior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 414",
+          "title": "Operating Systems",
+          "credits": "3",
+          "coid": "54100"
+        },
+        {
+          "type": "course",
+          "code": "COSC 428",
+          "title": "Design and Analysis of Algorithms",
+          "credits": "3",
+          "coid": "54104"
+        },
+        {
+          "type": "course",
+          "code": "COSC 431",
+          "title": "Database Management",
+          "credits": "3",
+          "coid": "54102"
+        },
+        {
+          "type": "course",
+          "code": "COSC 435",
+          "title": "Foundations of Computer and Network Security",
+          "credits": "3",
+          "coid": "54092"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 362",
+          "title": "Tech & Report Writing",
+          "credits": "3",
+          "coid": "54267"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 6,
+      "path": [
+        "Degree Requirements",
+        "Sample Four Year Plan",
+        "Junior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Senior Year",
+      "level": 4,
+      "path": [
+        "Degree Requirements",
+        "Sample Four Year Plan"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "First Semester",
+      "level": 5,
+      "path": [
+        "Degree Requirements",
+        "Sample Four Year Plan",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 495",
+          "title": "Senior Seminar",
+          "credits": "3",
+          "coid": "54117"
+        },
+        {
+          "type": "course",
+          "code": "COSC 446",
+          "title": "Incident Response and Digital Forensics",
+          "credits": "3",
+          "coid": "55313"
+        },
+        {
+          "type": "course",
+          "code": "COSC 430",
+          "title": "Systems Programming II",
+          "credits": "3",
+          "coid": "54105"
+        },
+        {
+          "type": "course",
+          "code": "COSC 402",
+          "title": "Software and Operating System Security",
+          "credits": "3",
+          "coid": "54099"
+        },
+        {
+          "type": "course",
+          "code": "COSC 369",
+          "title": "Software Engineering",
+          "credits": "3",
+          "coid": "54111"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 15",
+      "level": 6,
+      "path": [
+        "Degree Requirements",
+        "Sample Four Year Plan",
+        "Senior Year",
+        "First Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    },
+    {
+      "heading": "Second Semester",
+      "level": 5,
+      "path": [
+        "Degree Requirements",
+        "Sample Four Year Plan",
+        "Senior Year"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "COSC 370",
+          "title": "Computer Ethics, Social and Legal Issues",
+          "credits": "3",
+          "coid": "54096"
+        },
+        {
+          "type": "course",
+          "code": "COSC 480",
+          "title": "Senior Capstone",
+          "credits": "3",
+          "coid": "54112"
+        },
+        {
+          "type": "course",
+          "code": "COSC 489",
+          "title": "Ethical Hacking",
+          "credits": "3",
+          "coid": "55340"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Free Elective 4 Credits",
+          "credits": "4"
+        },
+        {
+          "type": "placeholder",
+          "text": "____ ____ Free Elective 1 Credit",
+          "credits": "1"
+        }
+      ]
+    },
+    {
+      "heading": "Total: 14",
+      "level": 6,
+      "path": [
+        "Degree Requirements",
+        "Sample Four Year Plan",
+        "Senior Year",
+        "Second Semester"
+      ],
+      "credits": null,
+      "sample_plan": true,
+      "notes": [],
+      "items": []
+    }
+  ]
+}

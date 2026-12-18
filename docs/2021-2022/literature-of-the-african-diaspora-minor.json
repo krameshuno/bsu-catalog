@@ -1,0 +1,74 @@
+{
+  "title": "Literature of the African Diaspora Minor",
+  "degree": null,
+  "catalog_year": "2021-2022",
+  "catoid": 15,
+  "poid": 1306,
+  "source_url": "https://catalog.bowiestate.edu/preview_program.php?catoid=15&poid=1306&returnto=1163",
+  "scraped_at": "2026-12-18T20:46:31Z",
+  "parser_version": 1,
+  "total_credits": null,
+  "description": [
+    "Javascript is currently not supported, or is disabled by this browser. Please enable Javascript for full functionality.",
+    "A minor in literature of the African diaspora consists of 18 semester hours and is designed for students who desire exposure to other cultures via the best in literary expression and seek enhancement of their analytical and writing skills."
+  ],
+  "courses": [
+    "ENGL 211",
+    "ENGL 326",
+    "ENGL 327",
+    "FREN 304",
+    "SPAN 430"
+  ],
+  "sections": [
+    {
+      "heading": "Core Requirements (18 semester hours)",
+      "level": 2,
+      "path": [],
+      "credits": "18",
+      "sample_plan": false,
+      "notes": [],
+      "items": [
+        {
+          "type": "course",
+          "code": "ENGL 211",
+          "title": "Literatures of the World",
+          "credits": "3",
+          "coid": "19785"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 326",
+          "title": "Literature of the Caribbean",
+          "credits": "3",
+          "coid": "19807"
+        },
+        {
+          "type": "course",
+          "code": "ENGL 327",
+          "title": "African Literary Expression",
+          "credits": "3",
+          "coid": "19808"
+        },
+        {
+          "type": "placeholder",
+          "text": "ENGL ___ English Elective 3 Credits",
+          "credits": "3"
+        },
+        {
+          "type": "course",
+          "code": "FREN 304",
+          "title": "Introduction to French Literature II",
+          "credits": "3",
+          "coid": "19862"
+        },
+        {
+          "type": "course",
+          "code": "SPAN 430",
+          "title": "Open Seminar in Hispanic Culture and Language",
+          "credits": "3",
+          "coid": "20586"
+        }
+      ]
+    }
+  ]
+}
