@@ -30,6 +30,13 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
+      # keep downloaded catalog pages between runs, so a re-run does not
+      # fetch every page again
+      - uses: actions/cache@v4
+        with:
+          path: cache
+          key: catalog-pages-${{ github.run_id }}
+          restore-keys: catalog-pages-
       - run: python -m pytest -q tests
       - name: Look for new catalogs / programs
         run: |
@@ -46,5 +53,19 @@ jobs:
           fi
           n=$(grep -c . added.txt || true)
           { echo "### Added $n program(s)"; sed 's/^/- /' added.txt | head -200; } >> "$GITHUB_STEP_SUMMARY"
-          git commit -m "Catalog data: add $n program(s) $(date -u +%Y-%m-%d)" -m "$(head -50 added.txt)"
-          git push
+          git commit -q -m "Catalog data: add $n program(s) $(date -u +%Y-%m-%d)" -m "$(head -50 added.txt)"
+          # GitHub's network occasionally drops a connection; retry the push
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            echo "push failed (try $i), retrying in $((i * 20)) s"
+            sleep $((i * 20))
+            git pull --rebase -q origin main || true
+          done
+          exit 1
+      - name: Keep the data if the push failed
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: catalog-docs
+          path: docs
+          retention-days: 7
