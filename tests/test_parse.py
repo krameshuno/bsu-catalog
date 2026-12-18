@@ -1,0 +1,51 @@
+"""python -m pytest tests  (offline: uses saved catalog pages)"""
+from pathlib import Path
+from parse_program import parse_program_html
+
+FIX = Path(__file__).parent / "fixtures"
+
+
+def load(name):
+    return parse_program_html((FIX / name).read_text(encoding="utf-8"), "2024-2025", 28, 3197)
+
+
+def section(d, heading):
+    return next(s for s in d["sections"] if s["heading"].startswith(heading) and not s["sample_plan"])
+
+
+def test_title_and_degree():
+    d = load("bins_2024_2025.html")
+    assert d["title"] == "Business Administration - Business Information Systems Concentration, BS"
+    assert d["degree"] == "BS"
+
+
+def test_or_choices_and_recommended_note():
+    d = load("bins_2024_2025.html")
+    fe = section(d, "Free General Education Electives")
+    choices = [[o["code"] for o in it["options"]] for it in fe["items"] if it["type"] == "choice"]
+    assert ["ECON 211", "ECON 212"] in choices
+    assert ["DANL 280", "FINA 222"] in choices
+    danl = fe["items"][1]["options"][0]
+    assert danl["note"] == "Recommended"
+
+
+def test_credits_and_core():
+    d = load("bins_2024_2025.html")
+    core = section(d, "Core School Requirements")
+    assert core["credits"] == "48"
+    codes = [it["code"] for it in core["items"] if it["type"] == "course"]
+    assert "MGMT 356" in codes and "MKTG 231" in codes
+    bins = section(d, "Core Requirements")
+    assert "BUIS 463" not in [it.get("code") for it in bins["items"]]   # dropped in 2024-25
+
+
+def test_sample_plan_excluded_from_courses():
+    d = load("bins_2024_2025.html")
+    assert any(s["sample_plan"] for s in d["sections"])
+    assert "BUIS 305" in d["courses"]
+
+
+def test_other_program():
+    d = load("datasci_2022_2023.html")
+    assert d["title"] == "Data Science, BS"
+    assert "COSC 474" in d["courses"]
