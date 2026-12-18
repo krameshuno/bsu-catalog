@@ -29,7 +29,7 @@ as prose ("choose the ECON course not used above") stay in `notes`.
 ```bash
 pip install -r requirements.txt
 python -m playwright install chromium     # only if Google Chrome is not installed
-python scrape.py                          # all undergraduate catalogs (~1 hour)
+python scrape.py                          # all undergraduate catalogs (~1 hour the first time)
 python scrape.py --years 2026-2027        # one year
 python scrape.py --limit 3 --headed       # quick test, browser visible
 python scrape.py --reparse                # rebuild JSON from cache/ after a parser change
@@ -41,8 +41,18 @@ real browser, about 2 seconds apart. Saved programs are skipped, so an
 interrupted run resumes where it stopped, and new catalog years only add new
 files. Raw pages are cached in `cache/` (not committed).
 
-Then commit and push `docs/`. A monthly GitHub Action
-(`.github/workflows/update-catalog.yml`) does the same automatically.
+Then commit and push `docs/`.
+
+## Daily update
+
+`.github/workflows/update-catalog.yml` runs every day. It runs
+`python scrape.py --new-only`, which reads the catalog's year list and downloads
+only catalog years that are not saved yet, plus programs newly added to the
+newest catalog year. If anything was added it commits `docs/` (listing the new
+programs in the commit and the run summary); most days nothing changes. Use
+*Actions → Check for new catalog → Run workflow* to run it by hand (tick *full*
+to re-check every year). If the catalog's bot filter blocks GitHub's runner,
+run `python scrape.py --new-only` locally and push.
 
 ## GitHub Pages
 

@@ -163,6 +163,9 @@ def main():
     ap.add_argument("--reparse", action="store_true", help="only rebuild JSON from cache/")
     ap.add_argument("--headed", action="store_true", help="show the browser")
     ap.add_argument("--delay", type=float, default=2.0, help="seconds between page loads")
+    ap.add_argument("--new-only", action="store_true",
+                    help="daily check: only catalog years not saved yet, plus new programs "
+                         "in the newest catalog year")
     args = ap.parse_args()
 
     if args.reparse:
@@ -182,11 +185,18 @@ def main():
         return
 
     cat = Catalog(headed=args.headed, delay=args.delay)
-    failures = []
+    failures, added = [], []
     try:
         catalogs = list_catalogs(cat)
         if args.years:
             catalogs = [c for c in catalogs if c[0] in args.years]
+        if args.new_only:
+            saved = {p.name for p in DOCS.glob("*") if (p / "index.json").exists()
+                     and any(f.name != "index.json" for f in p.glob("*.json"))}
+            new_years = [c for c in catalogs if c[0] not in saved]
+            newest = catalogs[-1:] if catalogs else []
+            catalogs = sorted(set(new_years + newest))
+            print("new catalog years:", ", ".join(y for y, _ in new_years) or "none", flush=True)
         print("catalogs:", ", ".join(f"{y} ({c})" for y, c in catalogs), flush=True)
         for year, catoid in catalogs:
             programs = list_programs(cat, catoid)
@@ -208,6 +218,7 @@ def main():
                     html = cat.get(url, f"program_{catoid}_{poid}.html")
                     data = parse_program_html(html, year, catoid, poid, url)
                     write_json(out, data)
+                    added.append(f"{year}: {title}")
                     print(f"  [{i}/{len(programs)}] {title}  ({len(data['courses'])} courses)", flush=True)
                 except Exception as e:
                     failures.append(f"{year} {title}: {e}")
@@ -217,6 +228,8 @@ def main():
     finally:
         cat.close()
         build_indexes()
+        (ROOT / "added.txt").write_text("\n".join(added), encoding="utf-8")
+        print(f"\nadded {len(added)} program file(s)", flush=True)
     if failures:
         print("\nfailed (run again to retry):\n  " + "\n  ".join(failures))
         sys.exit(1)

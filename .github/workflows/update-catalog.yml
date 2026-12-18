@@ -1,30 +1,50 @@
-# Monthly: picks up new catalog years / programs and commits the JSON.
-# Already-saved programs are skipped, so each run only adds what is new.
-# If the catalog's bot filter blocks the GitHub runner, run scrape.py locally instead.
-name: Update catalog data
+# Daily: checks catalog.bowiestate.edu for a new catalog year (and new programs
+# in the newest year). Only new programs are downloaded; nothing changes on most
+# days. Run it by hand from the Actions tab with "Run workflow".
+# If the catalog's bot filter blocks GitHub's runner, run
+#   python scrape.py --new-only
+# locally and push docs/ instead.
+name: Check for new catalog
 on:
   schedule:
-    - cron: "17 6 3 * *"      # 06:17 UTC on the 3rd of each month
-  workflow_dispatch: {}
+    - cron: "23 10 * * *"     # daily 10:23 UTC (5:23 am Eastern)
+  workflow_dispatch:
+    inputs:
+      full:
+        description: "Re-check every catalog year (slow)"
+        type: boolean
+        default: false
 permissions:
   contents: write
+concurrency:
+  group: catalog-update
+  cancel-in-progress: false
 jobs:
-  scrape:
+  update:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+          cache: pip
       - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
       - run: python -m pytest -q tests
-      - run: python scrape.py --delay 3
+      - name: Look for new catalogs / programs
+        run: |
+          if [ "${{ inputs.full }}" = "true" ]; then python scrape.py --delay 3; else python scrape.py --new-only --delay 3; fi
         continue-on-error: true
-      - name: Commit new data
+      - name: Commit what was added
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs
-          git diff --cached --quiet || git commit -m "Update catalog data $(date -u +%Y-%m-%d)"
+          if git diff --cached --quiet; then
+            echo "No new catalog data today." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          n=$(grep -c . added.txt || true)
+          { echo "### Added $n program(s)"; sed 's/^/- /' added.txt | head -200; } >> "$GITHUB_STEP_SUMMARY"
+          git commit -m "Catalog data: add $n program(s) $(date -u +%Y-%m-%d)" -m "$(head -50 added.txt)"
           git push
