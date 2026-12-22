@@ -49,3 +49,22 @@ def test_other_program():
     d = load("datasci_2022_2023.html")
     assert d["title"] == "Data Science, BS"
     assert "COSC 474" in d["courses"]
+
+
+def course(n):
+    from parse_course import parse_course_html
+    return parse_course_html((FIX / f"course_{n}.html").read_text(encoding="utf-8"))
+
+
+def test_course_prerequisites():
+    c = course(3)
+    assert c["code"] == "BUAD 350" and c["credits"] == "3"
+    assert c["prereq_groups"] == [{"courses": ["PHIL 103", "PHIL 305"], "alt": False},
+                                  {"courses": ["MGMT 241"], "alt": False}]
+    assert c["offered"] == "Fall, Spring"
+    assert not c["description"].startswith("When Offered")
+
+
+def test_course_alternative_and_none():
+    assert course(4)["prereq_groups"] == [{"courses": ["BUIS 260"], "alt": True}]
+    assert course(1)["prereq_groups"] == [] and course(1)["offered"]

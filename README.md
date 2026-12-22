@@ -20,6 +20,21 @@ Each program file has `sections` in page order. A section has its `heading`,
 - `{"type": "placeholder", "text": "___ Arts and Humanities Elective", "credits": "3"}`
 - `{"type": "note", "text": "..."}`
 
+`<year>/courses.json` holds every course the programs use:
+
+```json
+{"catalog_year": "2024-2025", "complete": true, "courses": {
+  "BUAD 350": {"title": "Business Law I", "credits": "3", "offered": "Fall, Spring",
+               "prerequisites": "PHIL 103 or PHIL 305 and MGMT 241",
+               "prereq_groups": [{"courses": ["PHIL 103", "PHIL 305"], "alt": false},
+                                 {"courses": ["MGMT 241"], "alt": false}],
+               "corequisites": "", "description": "...", "coid": 43449}}}
+```
+
+Every prerequisite group must be met; within a group any one course is enough;
+`"alt": true` means the catalog also allows a non-course route (placement,
+consent of instructor, an equivalent course).
+
 Sections from the sample four-year plan have `"sample_plan": true`.
 `courses` lists every course code in the requirement sections. Rules written
 as prose ("choose the ECON course not used above") stay in `notes`.
@@ -32,6 +47,7 @@ python -m playwright install chromium     # only if Google Chrome is not install
 python scrape.py                          # all undergraduate catalogs (~1 hour the first time)
 python scrape.py --years 2026-2027        # one year
 python scrape.py --limit 3 --headed       # quick test, browser visible
+python scrape.py --courses --max-minutes 60   # also collect course prerequisites (resumes)
 python scrape.py --reparse                # rebuild JSON from cache/ after a parser change
 python -m pytest tests                    # parser tests (offline)
 ```

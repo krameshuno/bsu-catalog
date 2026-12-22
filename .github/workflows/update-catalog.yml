@@ -1,6 +1,8 @@
 # Daily: checks catalog.bowiestate.edu for a new catalog year (and new programs
-# in the newest year). Only new programs are downloaded; nothing changes on most
-# days. Run it by hand from the Actions tab with "Run workflow".
+# in the newest year), and collects the course pages (prerequisites) of every
+# course the programs use into <year>/courses.json. Only new pages are
+# downloaded; the first course collection spreads over a few runs (5-hour
+# budget each) and nothing changes on most days after that. Run it by hand from the Actions tab with "Run workflow".
 # If the catalog's bot filter blocks GitHub's runner, run
 #   python scrape.py --new-only
 # locally and push docs/ instead.
@@ -22,7 +24,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 345
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -40,7 +42,7 @@ jobs:
       - run: python -m pytest -q tests
       - name: Look for new catalogs / programs
         run: |
-          if [ "${{ inputs.full }}" = "true" ]; then python scrape.py --delay 3; else python scrape.py --new-only --delay 3; fi
+          if [ "${{ inputs.full }}" = "true" ]; then python scrape.py --courses --max-minutes 300 --delay 3; else python scrape.py --new-only --courses --max-minutes 300 --delay 3; fi
         continue-on-error: true
       - name: Commit what was added
         run: |
