@@ -11,6 +11,8 @@ published with GitHub Pages. Unofficial: the catalog itself is the authority.
 | `catalogs.json` | every catalog year with its catalog id and program count |
 | `<year>/index.json` | programs in that year: title, degree, file, source URL |
 | `<year>/<program>.json` | one program's requirements |
+| `<year>/courses.json` | every course the programs use, with prerequisites |
+| `gen_ed_courses.json` | BSU's General Education Course List by category (from the Academic Advisement Center page), with a `changes` log |
 
 Each program file has `sections` in page order. A section has its `heading`,
 `level`, `path` (headings above it), `credits`, `notes` and `items`:
@@ -51,7 +53,7 @@ python scrape.py                          # all undergraduate catalogs (~1 hour 
 python scrape.py --years 2026-2027        # one year
 python scrape.py --limit 3 --headed       # quick test, browser visible
 python scrape.py --courses --max-minutes 60   # also collect course prerequisites (resumes)
-python scrape.py --new-only --courses --refresh-programs 20 --refresh-courses 150   # what the daily job runs
+python scrape.py --new-only --gened --courses --refresh-programs 20 --refresh-courses 150   # what the daily job runs
 python scrape.py --reparse                # rebuild JSON from cache/ after a parser change
 python -m pytest tests                    # parser tests (offline)
 ```

@@ -26,6 +26,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from parse_course import parse_course_html
+from parse_gened import GENED_URL, parse_gened_html
 from parse_program import PARSER_VERSION, parse_program_html
 
 BASE = "https://catalog.bowiestate.edu/"
@@ -258,6 +259,43 @@ def _save_courses(cf, data, year, catoid, wanted) -> bool:
     return data["complete"]
 
 
+def update_gened(cat, added: list) -> bool:
+    """BSU's General Education Course List -> docs/gen_ed_courses.json.
+    Written only when the list changed; a page that reads as nearly empty
+    never replaces a good list."""
+    try:
+        cat.page.goto(GENED_URL, wait_until="domcontentloaded", timeout=45000)
+        cat.page.wait_for_selector("h2", timeout=30000)
+        cats = parse_gened_html(cat.page.content())
+    except Exception as e:
+        print(f"gen-ed list: could not read the page ({e})", flush=True)
+        return False
+    total = sum(len(c["courses"]) for c in cats.values())
+    if len(cats) < 6 or total < 30:
+        print(f"gen-ed list: page read as {len(cats)} categories / {total} courses; kept the saved list",
+              flush=True)
+        return False
+    out = DOCS / "gen_ed_courses.json"
+    old = json.loads(out.read_text(encoding="utf-8")) if out.exists() else {}
+    if old.get("categories") == cats:
+        print(f"gen-ed list: unchanged ({total} courses)", flush=True)
+        return False
+    before = {c for v in old.get("categories", {}).values() for c in v["courses"]}
+    after = {c for v in cats.values() for c in v["courses"]}
+    came, gone = sorted(after - before), sorted(before - after)
+    history = old.get("changes", [])
+    if old:
+        history.append({"date": now()[:10], "added": came, "removed": gone})
+    write_json(out, {"source": GENED_URL, "updated": now(), "categories": cats,
+                     "changes": history[-100:]})
+    detail = "; ".join(x for x in (f"added {', '.join(came)}" if came else "",
+                                   f"removed {', '.join(gone)}" if gone else "") if x)
+    added.append(f"gen-ed list: {'updated' if old else 'saved'} ({total} courses)"
+                 + (f" - {detail}" if detail and old else ""))
+    print(added[-1], flush=True)
+    return True
+
+
 def write_json(path: Path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -310,6 +348,8 @@ def main():
     ap.add_argument("--courses", action="store_true",
                     help="also collect the course page (prerequisites) of every course "
                          "the programs use, into <year>/courses.json")
+    ap.add_argument("--gened", action="store_true",
+                    help="also update docs/gen_ed_courses.json from BSU's General Education Course List")
     ap.add_argument("--refresh-programs", type=int, default=0, metavar="N",
                     help="re-check N saved programs of the newest catalog year for changes "
                          "(rotating; whole year every few days)")
@@ -343,6 +383,8 @@ def main():
     failures, added = [], []
     deadline = time.time() + (args.max_minutes * 60 if args.max_minutes else 10 ** 9)
     try:
+        if args.gened:
+            update_gened(cat, added)
         catalogs = list_catalogs(cat)
         all_catalogs = list(catalogs)
         if args.years:

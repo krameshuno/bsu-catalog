@@ -68,3 +68,13 @@ def test_course_prerequisites():
 def test_course_alternative_and_none():
     assert course(4)["prereq_groups"] == [{"courses": ["BUIS 260"], "alt": True}]
     assert course(1)["prereq_groups"] == [] and course(1)["offered"]
+
+
+def test_gened_list():
+    from parse_gened import parse_gened_html
+    g = parse_gened_html((FIX / "gened.html").read_text(encoding="utf-8"))
+    assert "Get to know us" not in g
+    assert g["Arts & Humanities"]["courses"] == ["COMM 101", "FREN 101", "FREN 102", "THEA 110"]
+    assert g["Mathematics"]["credit_hours"] == "3-4"
+    assert g["Mathematics"]["courses"] == ["MATH 118", "MATH 150"]
+    assert g["Free General Education Electives"]["courses"] == []
