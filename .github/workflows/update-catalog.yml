@@ -46,6 +46,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # only commit when programs were added (index files carry a date
+          # stamp that changes every run)
+          if [ ! -s added.txt ]; then
+            echo "No new catalog data today." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
           git add docs
           if git diff --cached --quiet; then
             echo "No new catalog data today." >> "$GITHUB_STEP_SUMMARY"
