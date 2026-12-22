@@ -60,8 +60,8 @@ class Catalog:
         self.browser.close()
         self.pw.stop()
 
-    def get(self, url: str, cache_name: str = None) -> str:
-        if cache_name:
+    def get(self, url: str, cache_name: str = None, refresh: bool = False) -> str:
+        if cache_name and not refresh:
             cached = CACHE / cache_name
             if cached.exists() and cached.stat().st_size > 2000:
                 return cached.read_text(encoding="utf-8")
@@ -136,7 +136,45 @@ def program_course_ids(ydir: Path) -> dict:
     return out
 
 
-def collect_courses(cat, year: str, catoid: int, deadline: float, added: list) -> bool:
+COMPARED = ("title", "credits", "offered", "prerequisites", "corequisites", "description")
+
+
+def refresh_courses(cat, year: str, catoid: int, data: dict, count: int,
+                    deadline: float, added: list) -> int:
+    """Re-download a rotating slice of `count` courses (whole year every few
+    days, no stored state) and keep any that changed. Returns changes."""
+    codes = sorted(c for c in data["courses"] if data["courses"][c].get("coid"))
+    if not codes or count <= 0:
+        return 0
+    chunks = max(1, -(-len(codes) // count))
+    day = int(time.time() // 86400)
+    part = codes[(day % chunks) * count:(day % chunks + 1) * count]
+    print(f"{year}: re-checking {len(part)} of {len(codes)} courses (slice {day % chunks + 1}/{chunks})",
+          flush=True)
+    changed = 0
+    for code in part:
+        if time.time() > deadline:
+            break
+        old = data["courses"][code]
+        url = old.get("url") or f"{BASE}preview_course_nopop.php?catoid={catoid}&coid={old['coid']}"
+        try:
+            new = parse_course_html(cat.get(url, f"course_{catoid}_{old['coid']}.html", refresh=True),
+                                    catoid, old["coid"], url)
+        except Exception as e:
+            print(f"  re-check {code} failed: {e}", flush=True)
+            continue
+        diff = [k for k in COMPARED if (new.get(k) or "") != (old.get(k) or "")]
+        if new.get("code") == code and diff:
+            data["courses"][code] = new
+            data.setdefault("changes", []).append({"date": now()[:10], "course": code, "fields": diff})
+            data["changes"] = data["changes"][-200:]
+            added.append(f"{year}: updated {code} ({', '.join(diff)})")
+            changed += 1
+    return changed
+
+
+def collect_courses(cat, year: str, catoid: int, deadline: float, added: list,
+                    refresh: int = 0) -> bool:
     """Fetch the course page of every course the programs use. Resumes from
     the courses.json already saved; stops at the deadline. True when done."""
     ydir = DOCS / year
@@ -164,9 +202,11 @@ def collect_courses(cat, year: str, catoid: int, deadline: float, added: list) -
         if i % 50 == 0:
             print(f"  [{i}/{len(todo)}] courses", flush=True)
             _save_courses(cf, data, year, catoid, wanted)
-    complete = _save_courses(cf, data, year, catoid, wanted)
     if new:
         added.append(f"{year}: {new} course(s)")
+    if refresh and time.time() < deadline:
+        refresh_courses(cat, year, catoid, data, refresh, deadline, added)
+    complete = _save_courses(cf, data, year, catoid, wanted)
     return complete
 
 
@@ -232,6 +272,9 @@ def main():
     ap.add_argument("--courses", action="store_true",
                     help="also collect the course page (prerequisites) of every course "
                          "the programs use, into <year>/courses.json")
+    ap.add_argument("--refresh-courses", type=int, default=0, metavar="N",
+                    help="re-check N already-saved courses of the newest catalog year "
+                         "for changes (rotating; whole year every few days)")
     ap.add_argument("--max-minutes", type=float, default=0,
                     help="stop collecting after this many minutes (resume next run)")
     ap.add_argument("--new-only", action="store_true",
@@ -260,6 +303,7 @@ def main():
     deadline = time.time() + (args.max_minutes * 60 if args.max_minutes else 10 ** 9)
     try:
         catalogs = list_catalogs(cat)
+        all_catalogs = list(catalogs)
         if args.years:
             catalogs = [c for c in catalogs if c[0] in args.years]
         if args.new_only:
@@ -305,7 +349,9 @@ def main():
                     failures.append(f"{year} {title}: {e}")
                     print(f"  [{i}/{len(programs)}] FAILED {title}: {e}", flush=True)
             if args.courses and time.time() < deadline:
-                collect_courses(cat, year, catoid, deadline, added)
+                newest_year = (year, catoid) == all_catalogs[-1]
+                collect_courses(cat, year, catoid, deadline, added,
+                                refresh=args.refresh_courses if newest_year else 0)
     except KeyboardInterrupt:
         print("\nstopped; run again to resume", flush=True)
     finally:

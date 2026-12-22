@@ -31,6 +31,9 @@ Each program file has `sections` in page order. A section has its `heading`,
                "corequisites": "", "description": "...", "coid": 43449}}}
 ```
 
+`changes` in each courses.json lists the courses whose catalog entry changed
+(date, course, fields), found by the daily re-check of the newest catalog year.
+
 Every prerequisite group must be met; within a group any one course is enough;
 `"alt": true` means the catalog also allows a non-course route (placement,
 consent of instructor, an equivalent course).
@@ -48,6 +51,7 @@ python scrape.py                          # all undergraduate catalogs (~1 hour 
 python scrape.py --years 2026-2027        # one year
 python scrape.py --limit 3 --headed       # quick test, browser visible
 python scrape.py --courses --max-minutes 60   # also collect course prerequisites (resumes)
+python scrape.py --new-only --courses --refresh-courses 150   # what the daily job runs
 python scrape.py --reparse                # rebuild JSON from cache/ after a parser change
 python -m pytest tests                    # parser tests (offline)
 ```

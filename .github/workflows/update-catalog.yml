@@ -2,7 +2,8 @@
 # in the newest year), and collects the course pages (prerequisites) of every
 # course the programs use into <year>/courses.json. Only new pages are
 # downloaded; the first course collection spreads over a few runs (5-hour
-# budget each) and nothing changes on most days after that. Run it by hand from the Actions tab with "Run workflow".
+# budget each). Every day it also re-checks 150 courses of the newest catalog
+# year (the whole year every few days) and commits only real changes. Run it by hand from the Actions tab with "Run workflow".
 # If the catalog's bot filter blocks GitHub's runner, run
 #   python scrape.py --new-only
 # locally and push docs/ instead.
@@ -42,7 +43,7 @@ jobs:
       - run: python -m pytest -q tests
       - name: Look for new catalogs / programs
         run: |
-          if [ "${{ inputs.full }}" = "true" ]; then python scrape.py --courses --max-minutes 300 --delay 3; else python scrape.py --new-only --courses --max-minutes 300 --delay 3; fi
+          if [ "${{ inputs.full }}" = "true" ]; then python scrape.py --courses --max-minutes 300 --delay 3; else python scrape.py --new-only --courses --refresh-courses 150 --max-minutes 300 --delay 3; fi
         continue-on-error: true
       - name: Commit what was added
         run: |
