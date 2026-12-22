@@ -1,6 +1,6 @@
 {
   "source": "https://catalog.bowiestate.edu/",
-  "updated": "2026-12-22T06:49:50Z",
+  "updated": "2026-12-22T11:40:49Z",
   "parser_version": 1,
   "catalogs": [
     {
@@ -62,15 +62,18 @@
       "catoid": 29,
       "programs": 110,
       "index": "2025-2026/index.json",
-      "courses": 304,
+      "courses": 943,
       "courses_file": "2025-2026/courses.json",
-      "courses_complete": false
+      "courses_complete": true
     },
     {
       "catalog_year": "2026-2027",
       "catoid": 35,
       "programs": 110,
-      "index": "2026-2027/index.json"
+      "index": "2026-2027/index.json",
+      "courses": 950,
+      "courses_file": "2026-2027/courses.json",
+      "courses_complete": true
     }
   ]
 }

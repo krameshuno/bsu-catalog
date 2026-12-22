@@ -1,0 +1,134 @@
+{
+  "source": "https://www.bowiestate.edu/about/administration-and-governance/division-of-academic-affairs/academic-advisement-center/general-education-course-list.php",
+  "updated": "2026-12-22T10:01:02Z",
+  "categories": {
+    "English Composition": {
+      "credit_hours": "6",
+      "courses": [
+        "ENGL 101",
+        "ENGL 102"
+      ]
+    },
+    "Arts & Humanities": {
+      "credit_hours": "6",
+      "courses": [
+        "ART 101",
+        "ART 110",
+        "ART 111",
+        "ART 200",
+        "ART 230",
+        "ART 299",
+        "COMM 101",
+        "COMM 103",
+        "COMM 205",
+        "ENGL 210",
+        "ENGL 211",
+        "ENGL 212",
+        "ENGL 213",
+        "ENGL 236",
+        "ENGL 239",
+        "ENGL 250",
+        "ENGL 253",
+        "ENGL 254",
+        "FREN 101",
+        "FREN 102",
+        "MUSC 101",
+        "MUSC 110",
+        "MUSC 302",
+        "PHIL 101",
+        "PHIL 103",
+        "SPAN 101",
+        "SPAN 102",
+        "THEA 105",
+        "THEA 110",
+        "VCDM 230"
+      ]
+    },
+    "Social & Behavioral Sciences": {
+      "credit_hours": "6",
+      "courses": [
+        "ANTH 102",
+        "CAAS 101",
+        "CAAS 282",
+        "CRJU 201",
+        "ECON 211",
+        "ECON 212",
+        "FINA 222",
+        "GEOG 101",
+        "GOVT 130",
+        "GOVT 140",
+        "GOVT 231",
+        "GOVT 240",
+        "HIST 111",
+        "HIST 114",
+        "HIST 115",
+        "HIST 202",
+        "HIST 210",
+        "PSYC 101",
+        "PSYC 200",
+        "SOCI 101",
+        "SOCI 203",
+        "SOWK 200"
+      ]
+    },
+    "Natural Science": {
+      "credit_hours": "7-8",
+      "courses": [
+        "BIOL 101",
+        "BIOL 203",
+        "BIOL 210",
+        "CHEM 107",
+        "PHSC 100",
+        "PHSC 101",
+        "PHYS 271",
+        "PHYS 272"
+      ]
+    },
+    "Mathematics": {
+      "credit_hours": "3-4",
+      "courses": [
+        "MATH 118",
+        "MATH 125",
+        "MATH 127",
+        "MATH 141",
+        "MATH 150",
+        "MATH 215",
+        "MATH 225"
+      ]
+    },
+    "Technology": {
+      "credit_hours": "3-4",
+      "courses": [
+        "BUIS 260",
+        "COSC 110",
+        "COSC 111",
+        "COSC 112",
+        "COSC 113",
+        "COSC 190",
+        "CTEC 111",
+        "CTEC 114",
+        "CTEC 125",
+        "DANL 280"
+      ]
+    },
+    "Health & Wellness": {
+      "credit_hours": "3",
+      "courses": [
+        "HEED 102",
+        "HEED 200",
+        "IDIS 210"
+      ]
+    },
+    "Freshman Seminar": {
+      "credit_hours": "3",
+      "courses": [
+        "FRSE 101"
+      ]
+    },
+    "Free General Education Electives": {
+      "credit_hours": "9",
+      "courses": []
+    }
+  },
+  "changes": []
+}
