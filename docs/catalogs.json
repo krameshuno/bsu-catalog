@@ -1,49 +1,70 @@
 {
   "source": "https://catalog.bowiestate.edu/",
-  "updated": "2026-12-21T19:52:02Z",
+  "updated": "2026-12-22T06:49:50Z",
   "parser_version": 1,
   "catalogs": [
     {
       "catalog_year": "2019-2020",
       "catoid": 9,
       "programs": 92,
-      "index": "2019-2020/index.json"
+      "index": "2019-2020/index.json",
+      "courses": 759,
+      "courses_file": "2019-2020/courses.json",
+      "courses_complete": true
     },
     {
       "catalog_year": "2020-2021",
       "catoid": 10,
       "programs": 94,
-      "index": "2020-2021/index.json"
+      "index": "2020-2021/index.json",
+      "courses": 779,
+      "courses_file": "2020-2021/courses.json",
+      "courses_complete": true
     },
     {
       "catalog_year": "2021-2022",
       "catoid": 15,
       "programs": 99,
-      "index": "2021-2022/index.json"
+      "index": "2021-2022/index.json",
+      "courses": 798,
+      "courses_file": "2021-2022/courses.json",
+      "courses_complete": true
     },
     {
       "catalog_year": "2022-2023",
       "catoid": 17,
       "programs": 105,
-      "index": "2022-2023/index.json"
+      "index": "2022-2023/index.json",
+      "courses": 878,
+      "courses_file": "2022-2023/courses.json",
+      "courses_complete": true
     },
     {
       "catalog_year": "2023-2024",
       "catoid": 20,
       "programs": 104,
-      "index": "2023-2024/index.json"
+      "index": "2023-2024/index.json",
+      "courses": 875,
+      "courses_file": "2023-2024/courses.json",
+      "courses_complete": true
     },
     {
       "catalog_year": "2024-2025",
       "catoid": 28,
       "programs": 105,
-      "index": "2024-2025/index.json"
+      "index": "2024-2025/index.json",
+      "courses": 889,
+      "courses_file": "2024-2025/courses.json",
+      "courses_complete": true
     },
     {
       "catalog_year": "2025-2026",
       "catoid": 29,
       "programs": 110,
-      "index": "2025-2026/index.json"
+      "index": "2025-2026/index.json",
+      "courses": 304,
+      "courses_file": "2025-2026/courses.json",
+      "courses_complete": false
     },
     {
       "catalog_year": "2026-2027",
