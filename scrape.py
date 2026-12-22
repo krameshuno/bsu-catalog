@@ -137,6 +137,44 @@ def program_course_ids(ydir: Path) -> dict:
 
 
 COMPARED = ("title", "credits", "offered", "prerequisites", "corequisites", "description")
+PROGRAM_COMPARED = ("title", "total_credits", "courses", "sections")
+
+
+def refresh_programs(cat, year: str, catoid: int, count: int, deadline: float, added: list) -> int:
+    """Re-download a rotating slice of `count` saved programs of this year and
+    keep the ones whose requirements changed (dates are not compared)."""
+    files = sorted(f for f in (DOCS / year).glob("*.json") if f.name not in NOT_PROGRAMS)
+    if not files or count <= 0:
+        return 0
+    chunks = max(1, -(-len(files) // count))
+    day = int(time.time() // 86400)
+    part = files[(day % chunks) * count:(day % chunks + 1) * count]
+    print(f"{year}: re-checking {len(part)} of {len(files)} programs (slice {day % chunks + 1}/{chunks})",
+          flush=True)
+    changed = 0
+    for f in part:
+        if time.time() > deadline:
+            break
+        old = json.loads(f.read_text(encoding="utf-8"))
+        url = old.get("source_url")
+        if not url:
+            continue
+        try:
+            html = cat.get(url, f"program_{catoid}_{old.get('poid')}.html", refresh=True)
+            new = parse_program_html(html, year, catoid, old.get("poid"), url)
+        except Exception as e:
+            print(f"  re-check {old.get('title')} failed: {e}", flush=True)
+            continue
+        diff = [k for k in PROGRAM_COMPARED if new.get(k) != old.get(k)]
+        if diff and new.get("sections"):
+            write_json(f, new)
+            gone = sorted(set(old.get("courses", [])) - set(new.get("courses", [])))
+            came = sorted(set(new.get("courses", [])) - set(old.get("courses", [])))
+            detail = "; ".join(x for x in (f"added {', '.join(came)}" if came else "",
+                                           f"removed {', '.join(gone)}" if gone else "") if x)
+            added.append(f"{year}: updated program {new['title']}" + (f" ({detail})" if detail else ""))
+            changed += 1
+    return changed
 
 
 def refresh_courses(cat, year: str, catoid: int, data: dict, count: int,
@@ -272,6 +310,9 @@ def main():
     ap.add_argument("--courses", action="store_true",
                     help="also collect the course page (prerequisites) of every course "
                          "the programs use, into <year>/courses.json")
+    ap.add_argument("--refresh-programs", type=int, default=0, metavar="N",
+                    help="re-check N saved programs of the newest catalog year for changes "
+                         "(rotating; whole year every few days)")
     ap.add_argument("--refresh-courses", type=int, default=0, metavar="N",
                     help="re-check N already-saved courses of the newest catalog year "
                          "for changes (rotating; whole year every few days)")
@@ -348,8 +389,10 @@ def main():
                 except Exception as e:
                     failures.append(f"{year} {title}: {e}")
                     print(f"  [{i}/{len(programs)}] FAILED {title}: {e}", flush=True)
+            newest_year = (year, catoid) == all_catalogs[-1]
+            if newest_year and args.refresh_programs and time.time() < deadline:
+                refresh_programs(cat, year, catoid, args.refresh_programs, deadline, added)
             if args.courses and time.time() < deadline:
-                newest_year = (year, catoid) == all_catalogs[-1]
                 collect_courses(cat, year, catoid, deadline, added,
                                 refresh=args.refresh_courses if newest_year else 0)
     except KeyboardInterrupt:

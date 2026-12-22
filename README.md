@@ -51,7 +51,7 @@ python scrape.py                          # all undergraduate catalogs (~1 hour 
 python scrape.py --years 2026-2027        # one year
 python scrape.py --limit 3 --headed       # quick test, browser visible
 python scrape.py --courses --max-minutes 60   # also collect course prerequisites (resumes)
-python scrape.py --new-only --courses --refresh-courses 150   # what the daily job runs
+python scrape.py --new-only --courses --refresh-programs 20 --refresh-courses 150   # what the daily job runs
 python scrape.py --reparse                # rebuild JSON from cache/ after a parser change
 python -m pytest tests                    # parser tests (offline)
 ```
