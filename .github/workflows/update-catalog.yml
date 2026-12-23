@@ -1,9 +1,10 @@
-# Daily: checks catalog.bowiestate.edu for a new catalog year (and new programs
+# Hourly (triggered by cron-job.org; the schedule below is a daily backup):
+# checks catalog.bowiestate.edu for a new catalog year (and new programs
 # in the newest year), and collects the course pages (prerequisites) of every
 # course the programs use into <year>/courses.json. Only new pages are
 # downloaded; the first course collection spreads over a few runs (5-hour
-# budget each). Every day it also re-checks 20 programs and 150 courses of the
-# newest catalog year (the whole year every few days) and commits only real
+# budget each). Every run it also re-checks 3 programs and 20 courses of the
+# newest catalog year (a new slice each hour, the whole year about every 1-2 days) and commits only real
 # changes. It also refreshes docs/gen_ed_courses.json from BSU's General
 # Education Course List when that list changes. Run it by hand from the Actions tab with "Run workflow".
 # If the catalog's bot filter blocks GitHub's runner, run
@@ -12,7 +13,7 @@
 name: Check for new catalog
 on:
   schedule:
-    - cron: "23 10 * * *"     # daily 10:23 UTC (5:23 am Eastern)
+    - cron: "23 10 * * *"     # daily backup; cron-job.org triggers it every hour
   workflow_dispatch:
     inputs:
       full:
@@ -27,7 +28,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 345
+    timeout-minutes: 345   # a manual "full" run can take hours; hourly runs stop at 45 min
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -45,7 +46,7 @@ jobs:
       - run: python -m pytest -q tests
       - name: Look for new catalogs / programs
         run: |
-          if [ "${{ inputs.full }}" = "true" ]; then python scrape.py --gened --courses --max-minutes 300 --delay 3; else python scrape.py --new-only --gened --courses --refresh-programs 20 --refresh-courses 150 --max-minutes 300 --delay 3; fi
+          if [ "${{ inputs.full }}" = "true" ]; then python scrape.py --gened --courses --max-minutes 300 --delay 3; else python scrape.py --new-only --gened --courses --refresh-programs 3 --refresh-courses 20 --max-minutes 45 --delay 3; fi
         continue-on-error: true
       - name: Commit what was added
         run: |

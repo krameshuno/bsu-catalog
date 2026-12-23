@@ -148,7 +148,7 @@ def refresh_programs(cat, year: str, catoid: int, count: int, deadline: float, a
     if not files or count <= 0:
         return 0
     chunks = max(1, -(-len(files) // count))
-    day = int(time.time() // 86400)
+    day = int(time.time() // 3600)   # hourly runs: a new slice each hour
     part = files[(day % chunks) * count:(day % chunks + 1) * count]
     print(f"{year}: re-checking {len(part)} of {len(files)} programs (slice {day % chunks + 1}/{chunks})",
           flush=True)
@@ -186,7 +186,7 @@ def refresh_courses(cat, year: str, catoid: int, data: dict, count: int,
     if not codes or count <= 0:
         return 0
     chunks = max(1, -(-len(codes) // count))
-    day = int(time.time() // 86400)
+    day = int(time.time() // 3600)   # hourly runs: a new slice each hour
     part = codes[(day % chunks) * count:(day % chunks + 1) * count]
     print(f"{year}: re-checking {len(part)} of {len(codes)} courses (slice {day % chunks + 1}/{chunks})",
           flush=True)
