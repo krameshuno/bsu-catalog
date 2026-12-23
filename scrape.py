@@ -259,6 +259,10 @@ def _save_courses(cf, data, year, catoid, wanted) -> bool:
     return data["complete"]
 
 
+def _gened_status(msg: str):
+    Path("gened_status.txt").write_text(f"{now()[:16].replace('T', ' ')} UTC - {msg}\n", encoding="utf-8")
+
+
 def update_gened(cat, added: list) -> bool:
     """BSU's General Education Course List -> docs/gen_ed_courses.json.
     Written only when the list changed; a page that reads as nearly empty
@@ -269,16 +273,19 @@ def update_gened(cat, added: list) -> bool:
         cats = parse_gened_html(cat.page.content())
     except Exception as e:
         print(f"gen-ed list: could not read the page ({e})", flush=True)
+        _gened_status(f"could not read the BSU page ({type(e).__name__}); kept the saved list")
         return False
     total = sum(len(c["courses"]) for c in cats.values())
     if len(cats) < 6 or total < 30:
         print(f"gen-ed list: page read as {len(cats)} categories / {total} courses; kept the saved list",
               flush=True)
+        _gened_status(f"BSU page read as {len(cats)} categories / {total} courses; kept the saved list")
         return False
     out = DOCS / "gen_ed_courses.json"
     old = json.loads(out.read_text(encoding="utf-8")) if out.exists() else {}
     if old.get("categories") == cats:
         print(f"gen-ed list: unchanged ({total} courses)", flush=True)
+        _gened_status(f"checked, unchanged ({total} courses in {len(cats)} categories)")
         return False
     before = {c for v in old.get("categories", {}).values() for c in v["courses"]}
     after = {c for v in cats.values() for c in v["courses"]}
@@ -293,6 +300,7 @@ def update_gened(cat, added: list) -> bool:
     added.append(f"gen-ed list: {'updated' if old else 'saved'} ({total} courses)"
                  + (f" - {detail}" if detail and old else ""))
     print(added[-1], flush=True)
+    _gened_status(added[-1].replace("gen-ed list: ", ""))
     return True
 
 

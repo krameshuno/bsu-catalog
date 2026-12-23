@@ -53,6 +53,12 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # only commit when programs were added (index files carry a date
           # stamp that changes every run)
+          if [ -s gened_status.txt ]; then
+            echo "**Gen-ed course list:** $(cat gened_status.txt)" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "**Gen-ed course list:** not checked in this run" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          rm -f gened_status.txt
           if [ ! -s added.txt ]; then
             echo "No new catalog data today." >> "$GITHUB_STEP_SUMMARY"
             exit 0
@@ -63,8 +69,12 @@ jobs:
             exit 0
           fi
           n=$(grep -c . added.txt || true)
-          { echo "### Added $n program(s)"; sed 's/^/- /' added.txt | head -200; } >> "$GITHUB_STEP_SUMMARY"
-          git commit -q -m "Catalog data: add $n program(s) $(date -u +%Y-%m-%d)" -m "$(head -50 added.txt)"
+          { echo "### $n change(s)"; sed 's/^/- /' added.txt | head -200; } >> "$GITHUB_STEP_SUMMARY"
+          what="catalog data"
+          if grep -q "^gen-ed list:" added.txt; then
+            if [ "$(grep -vc '^gen-ed list:' added.txt)" = "0" ]; then what="gen-ed course list"; else what="catalog data and gen-ed course list"; fi
+          fi
+          git commit -q -m "Update $what $(date -u +%Y-%m-%d)" -m "$(head -50 added.txt)"
           # GitHub's network occasionally drops a connection; retry the push
           for i in 1 2 3 4 5; do
             git push && exit 0
